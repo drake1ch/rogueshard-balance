@@ -13882,6 +13882,17 @@
      }
     }
    ]
+  },
+  "table_recipes_craft": {
+   "cells": {
+    "bandage": {
+     "Recipe1": "rs_bandage_worn, rag, fragment_cloth02"
+    },
+    "splint": {
+     "Recipe2": "stick_oak, plank",
+     "Recipe3": "stick_oak, plank"
+    }
+   }
   }
  },
  "rooms": {
