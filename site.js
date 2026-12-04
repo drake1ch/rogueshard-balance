@@ -221,8 +221,9 @@
     if (typeof window.balanceFlush === 'function') await window.balanceFlush();
     let token = store.get(KEY.token);
     if (!token) {
-      token = prompt('Ключ GitHub (fine-grained token) с правом Contents: Read and write на репозиторий ' + REPO
-        + '. Он сохранится только в этом браузере.');
+      token = prompt('Ключ GitHub: Settings, Developer settings, Personal access tokens, Tokens (classic), '
+        + 'Generate new token (classic), галочка public_repo. Аккаунт должен быть соавтором ' + REPO
+        + '. Ключ сохранится только в этом браузере.');
       if (!token) return;
       store.set(KEY.token, token.trim());
     }

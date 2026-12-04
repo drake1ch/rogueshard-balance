@@ -23,11 +23,15 @@
 
 При первой отправке сайт попросит ключ GitHub.
 
-1. Нужен аккаунт GitHub, добавленный в соавторы этого репозитория.
-2. GitHub, Settings, Developer settings, Personal access tokens, **Fine-grained tokens**,
-   Generate new token.
-3. Repository access: Only select repositories, выбрать `drake1ch/rogueshard-balance`.
-4. Permissions, Repository permissions, **Contents: Read and write**.
-5. Скопировать ключ и вставить в окно сайта.
+1. Нужен аккаунт GitHub, добавленный в соавторы этого репозитория (приглашение приходит на
+   почту и в github.com/notifications, его надо принять).
+2. GitHub, Settings, Developer settings, Personal access tokens, **Tokens (classic)**,
+   Generate new token (classic).
+3. Expiration на свой вкус, в Select scopes поставить одну галочку **public_repo**.
+4. Generate token, скопировать ключ и вставить в окно сайта.
 
-Ключ хранится только в вашем браузере и даёт доступ только к этому репозиторию.
+Fine-grained token тут не подходит: GitHub даёт его только на репозитории своего аккаунта или
+организации, а этот репозиторий чужой, в Resource owner его просто нет.
+
+Ключ хранится только в вашем браузере. Он даёт запись во все публичные репозитории, куда ваш
+аккаунт может писать, поэтому никому его не показывайте.
