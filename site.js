@@ -19,11 +19,53 @@
   const KEY = { draft: 'site.draft', base: 'site.base', token: 'site.token', presets: 'site.presets', who: 'site.who' };
 
   const realFetch = window.fetch.bind(window);
+  // Мелочи (ключ, пресеты) - в localStorage. Черновик и базовый файл - по мегабайту, а
+  // localStorage у сайтов на drake1ch.github.io общий с вики и мал (запись молча не проходила),
+  // поэтому они в IndexedDB.
   const store = {
     get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
     set: (k, v) => { try { localStorage.setItem(k, v); return true; } catch { return false; } },
     del: (k) => { try { localStorage.removeItem(k); } catch { /* nothing */ } },
   };
+  let dbPromise = null;
+  const db = () => dbPromise || (dbPromise = new Promise((resolve, reject) => {
+    const req = indexedDB.open('rogueshard-balance', 1);
+    req.onupgradeneeded = () => req.result.createObjectStore('kv');
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+  }));
+  const big = {
+    async get(k) {
+      const d = await db();
+      return new Promise((resolve, reject) => {
+        const r = d.transaction('kv').objectStore('kv').get(k);
+        r.onsuccess = () => resolve(r.result === undefined ? null : r.result);
+        r.onerror = () => reject(r.error);
+      });
+    },
+    async set(k, v) {
+      const d = await db();
+      return new Promise((resolve, reject) => {
+        const t = d.transaction('kv', 'readwrite');
+        t.objectStore('kv').put(v, k);
+        t.oncomplete = () => resolve(true);
+        t.onerror = () => reject(t.error);
+      });
+    },
+    async del(k) {
+      const d = await db();
+      return new Promise((resolve) => {
+        const t = d.transaction('kv', 'readwrite');
+        t.objectStore('kv').delete(k);
+        t.oncomplete = () => resolve(true);
+        t.onerror = () => resolve(false);
+      });
+    },
+  };
+  let dirty = false;
+  // Первая версия сайта (04.12.2026) пробовала держать их в localStorage - убрать остатки.
+  store.del(KEY.draft);
+  store.del(KEY.base);
   const reply = (body, status = 200) =>
     new Response(typeof body === 'string' ? body : JSON.stringify(body), {
       status, headers: { 'Content-Type': 'application/json; charset=utf-8' },
@@ -88,21 +130,23 @@
   const pretty = (doc) => JSON.stringify(doc, null, 1) + '\n';
 
   // Черновик на свежий файл. Возвращает текст для редактора.
-  function rebase(remote) {
-    const draft = store.get(KEY.draft);
-    const base = store.get(KEY.base);
+  async function rebase(remote) {
+    const draft = await big.get(KEY.draft);
+    const base = await big.get(KEY.base);
     if (!draft || !base) {
-      store.set(KEY.base, remote.text);
-      store.del(KEY.draft);
+      await big.set(KEY.base, remote.text);
+      await big.del(KEY.draft);
+      dirty = false;
       return { text: remote.text, conflicts: [] };
     }
+    dirty = true;
     if (base === remote.text) return { text: draft, conflicts: [] };
     const conflicts = [];
     const merged = merge3(JSON.parse(base), JSON.parse(draft), JSON.parse(remote.text), '', conflicts);
     const text = pretty(merged);
-    store.set(KEY.base, remote.text);
-    if (same(JSON.parse(text), JSON.parse(remote.text))) store.del(KEY.draft);
-    else store.set(KEY.draft, text);
+    await big.set(KEY.base, remote.text);
+    if (same(JSON.parse(text), JSON.parse(remote.text))) { await big.del(KEY.draft); dirty = false; }
+    else await big.set(KEY.draft, text);
     return { text, conflicts };
   }
 
@@ -114,26 +158,26 @@
   async function getBalance() {
     try {
       const remote = await remoteFile();
-      const r = rebase(remote);
+      const r = await rebase(remote);
       current = r.text;
       if (r.conflicts.length)
         note = 'Пока вы правили, файл в репозитории поменялся там же, где и у вас: ' + r.conflicts.slice(0, 8).join(', ')
           + (r.conflicts.length > 8 ? ' и ещё ' + (r.conflicts.length - 8) : '') + '. Оставлены ваши значения.';
-      else if (store.get(KEY.draft)) note = 'Неотправленные правки на месте, свежий файл из репозитория учтён.';
+      else if (dirty) note = 'Неотправленные правки на месте, свежий файл из репозитория учтён.';
     } catch (err) {
       // Нет сети: работаем с тем, что есть в браузере.
-      current = store.get(KEY.draft) || store.get(KEY.base);
+      current = (await big.get(KEY.draft)) || (await big.get(KEY.base));
       note = 'Не удалось получить файл из репозитория (' + err.message + '). ' + (current ? 'Открыт сохранённый в браузере.' : '');
       if (!current) return reply('null');
     }
     return reply(current);
   }
 
-  function postBalance(body) {
+  async function postBalance(body) {
     current = body;
-    const base = store.get(KEY.base);
-    if (base && same(JSON.parse(body), JSON.parse(base))) store.del(KEY.draft);
-    else store.set(KEY.draft, body);
+    const base = await big.get(KEY.base);
+    if (base && same(JSON.parse(body), JSON.parse(base))) { await big.del(KEY.draft); dirty = false; }
+    else { await big.set(KEY.draft, body); dirty = true; }
     showState();
     return reply({ ok: true });
   }
@@ -142,7 +186,7 @@
     const url = typeof input === 'string' ? input : input.url;
     const path = url.replace(location.origin, '');
     const method = ((init && init.method) || 'GET').toUpperCase();
-    if (path.startsWith('/api/balance')) return method === 'POST' ? Promise.resolve(postBalance(init.body)) : getBalance();
+    if (path.startsWith('/api/balance')) return method === 'POST' ? postBalance(init.body) : getBalance();
     if (path.startsWith('/api/presets')) {
       if (method === 'POST') { store.set(KEY.presets, init.body); return Promise.resolve(reply({ ok: true })); }
       return Promise.resolve(reply(store.get(KEY.presets) || '{"presets":[]}'));
@@ -156,7 +200,7 @@
   // ---- кнопки -----------------------------------------------------------------
 
   function download() {
-    const text = current || store.get(KEY.draft) || store.get(KEY.base);
+    const text = current;
     if (!text) return;
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' }));
@@ -178,7 +222,6 @@
   function showState() {
     const b = document.getElementById('siteSend');
     if (!b) return;
-    const dirty = !!store.get(KEY.draft);
     b.textContent = dirty ? 'Отправить' : 'Отправлено';
     b.disabled = !dirty;
   }
@@ -199,10 +242,10 @@
       // Файл в репозитории мог поменяться, пока сайт открыт: сначала слить.
       for (let attempt = 0; attempt < 3; attempt++) {
         const remote = await remoteFile();
-        const r = rebase(remote);
+        const r = await rebase(remote);
         current = r.text;
         if (r.conflicts.length) siteToast('Совпали правки в репозитории и ваши: ' + r.conflicts.slice(0, 8).join(', ') + '. Отправляются ваши.');
-        const text = store.get(KEY.draft);
+        const text = await big.get(KEY.draft);
         if (!text) { siteToast('Отправлять нечего: всё уже в репозитории.'); break; }
         const who = store.get(KEY.who) || '';
         const blob = await gh(`/repos/${REPO}/git/blobs`, { method: 'POST', body: { content: text, encoding: 'utf-8' } });
@@ -218,8 +261,9 @@
           if (err.status === 422) continue;   // кто-то успел раньше: слить ещё раз
           throw err;
         }
-        store.set(KEY.base, text);
-        store.del(KEY.draft);
+        await big.set(KEY.base, text);
+        await big.del(KEY.draft);
+        dirty = false;
         siteToast('Отправлено в репозиторий.');
         break;
       }
