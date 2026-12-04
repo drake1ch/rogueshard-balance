@@ -596,7 +596,7 @@ function statLine(ctx, col, opts = {}) {
   const { name, key } = ctx;
   const v = valueOf(name, key, col);
   const van = vanillaValue(name, key, col);
-  const changed = B.t[name].index.has(key) && v !== van;
+  const changed = hasBase(name, key) && v !== van;
   const valueCls = 'gc-val' + (opts.colors ? ' ' + tone(col, v) : '');
   const value = el('span', { class: valueCls, title: 'Click to change' }, formatValue(col, v, opts.signed));
   const line = el('div', { class: 'gc-line' + (changed ? ' changed' : '') + (opts.cls ? ' ' + opts.cls : '') },
@@ -763,7 +763,7 @@ const ITEM_CARD_COLS = ['Price', 'MaxDuration'];
 
 function renderCardPage(spec, key) {
   const name = spec.name;
-  if (!B.t[name].index.has(key) && !addedRow(edoc(name), name, key)) {
+  if (!hasBase(name, key) && !addedRow(edoc(name), name, key)) {
     $('#view').replaceChildren(el('div', { class: 'empty-state', text: 'No such row: ' + key }));
     return;
   }
@@ -789,7 +789,7 @@ function renderCardPage(spec, key) {
       removed
         ? el('button', { class: 'btn small', onclick: () => { restoreRow(name, key); ctx.redraw(); } }, 'Restore')
         : el('button', { class: 'btn small danger', onclick: () => confirmDelete(spec, key, ctx) }, 'Delete'),
-      B.t[name].index.has(key) && rowState(name, key).mod
+      hasBase(name, key) && rowState(name, key).mod
         ? el('button', { class: 'btn small ghost', onclick: () => { if (confirm('Put every characteristic of this row back to the game\'s values?')) { resetRow(name, key); ctx.redraw(); } } }, 'Reset to the game')
         : null,
       el('a', { class: 'btn small ghost', href: '#/table/' + spec.route + '/' + encodeURIComponent(key) }, 'In the table')));

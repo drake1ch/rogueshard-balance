@@ -288,6 +288,13 @@ function tdoc(doc, name, create) {
   return td;
 }
 
+// A row the current mode compares with: the game's, or in the Dungeons mode also a row the
+// normal game adds (the mod's new mobs, 04.12.2026): the mode edits it cell by cell like a game
+// row, and its base - "as in the game", reset - is the normal game's value.
+function hasBase(name, key) {
+  return B.t[name].index.has(key) || (isDc(name) && !!addedRow(B.doc, name, key));
+}
+
 function addedRow(doc, name, key) {
   const td = doc.tables[name];
   return td && td.rows ? td.rows.find((r) => r.key === key) : undefined;
@@ -333,7 +340,7 @@ function isRemoved(doc, name, key) {
 
 // 'mod' — differs from the game (or the row is the mod's own); '' — as in the game.
 function cellState(name, key, col) {
-  if (!B.t[name].index.has(key) || valueOf(name, key, col) !== vanillaValue(name, key, col)) return 'mod';
+  if (!hasBase(name, key) || valueOf(name, key, col) !== vanillaValue(name, key, col)) return 'mod';
   return '';
 }
 
@@ -528,7 +535,9 @@ function visibleColumns(name) {
 function displayRows(name) {
   const t = B.t[name];
   const td = tdoc(edoc(name), name) || {};
-  const added = (td.rows || []).slice();
+  // In the Dungeons mode the normal game's new rows come first, then the mode's own.
+  const shared = isDc(name) ? ((tdoc(B.doc, name) || {}).rows || []) : [];
+  const added = shared.concat(td.rows || []);
   const out = [];
   const placeAfter = (key) => {
     for (let i = 0; i < added.length; i++) {
@@ -1087,7 +1096,7 @@ function openRow(spec, key, redraw) {
   const name = spec.name;
   const t = B.t[name];
   const added = !!addedRow(edoc(name), name, key);
-  if (!t.index.has(key) && !added) { toast('No such row: ' + key); location.hash = '#/table/' + spec.route; return; }
+  if (!hasBase(name, key) && !added) { toast('No such row: ' + key); location.hash = '#/table/' + spec.route; return; }
   closeRow();
   const close = () => { closeRow(); history.replaceState(null, '', '#/table/' + spec.route); };
   const icon = iconOf(name, key);
@@ -1104,9 +1113,9 @@ function openRow(spec, key, redraw) {
         const s = cellState(name, key, c);
         const input = el('input', { type: 'text', value: v, spellcheck: 'false' });
         input.addEventListener('change', () => { setValue(name, key, c, input.value); draw(); redraw(); });
-        const changed = v !== van && t.index.has(key);
+        const changed = v !== van && hasBase(name, key);
         box.append(el('label', { class: 'bal-field' + (s ? ' ' + s : '') },
-          el('span', { class: 'bal-field-name', text: c.replace(/_/g, ' '), title: c + (t.index.has(key) ? `\nin the game: ${van || '(empty)'}` : '') }),
+          el('span', { class: 'bal-field-name', text: c.replace(/_/g, ' '), title: c + (hasBase(name, key) ? `\nin the game: ${van || '(empty)'}` : '') }),
           input,
           el('span', { class: 'bal-field-reset' },
             changed ? el('button', { class: 'linkish', title: 'back to the game: ' + (van || '(empty)'), onclick: () => { resetCell(name, key, c); draw(); redraw(); } }, 'game: ' + (van || '—')) : null)));
@@ -1121,7 +1130,7 @@ function openRow(spec, key, redraw) {
     removed
       ? el('button', { class: 'btn small', onclick: () => { restoreRow(name, key); closeRow(); redraw(); openRow(spec, key, redraw); } }, 'Restore')
       : el('button', { class: 'btn small danger', onclick: () => { deleteRow(name, key); close(); redraw(); } }, 'Delete'),
-    t.index.has(key) ? el('button', { class: 'btn small ghost', onclick: () => { resetRow(name, key); draw(); redraw(); } }, 'Reset row to vanilla') : null);
+    hasBase(name, key) ? el('button', { class: 'btn small ghost', onclick: () => { resetRow(name, key); draw(); redraw(); } }, 'Reset row to vanilla') : null);
 
   let pic = null;
   if (icon && (icon.t || icon.i)) {
@@ -1171,10 +1180,10 @@ function duplicateRow(spec, key, redraw) {
   const t = B.t[name];
   let base = key + ' Copy';
   let n = 2;
-  while (t.index.has(base) || addedRow(edoc(name), name, base)) base = key + ' Copy ' + n++;
+  while (t.index.has(base) || addedRow(edoc(name), name, base) || addedRow(B.doc, name, base)) base = key + ' Copy ' + n++;
   const newKey = (window.prompt(`Key of the new ${spec.noun} (first column, must be unique):`, base) || '').trim();
   if (!newKey) return;
-  if (t.index.has(newKey) || addedRow(edoc(name), name, newKey)) { toast('That key is taken'); return; }
+  if (t.index.has(newKey) || addedRow(edoc(name), name, newKey) || addedRow(B.doc, name, newKey)) { toast('That key is taken'); return; }
   const cells = {};
   const cols = t.header.filter((c, i) => c && i > 0).concat(extraColumns(name));
   for (const c of cols) { const v = valueOf(name, key, c); if (v !== '') cells[c] = v; }
