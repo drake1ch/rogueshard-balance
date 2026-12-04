@@ -14750,50 +14750,6 @@
      }
     }
    },
-   "table_dungeons_spawn": {
-    "cells": {
-     "4": {
-      "Enemy2": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "6": {
-      "Enemy2": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "7": {
-      "Enemy3": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "8": {
-      "Enemy3": "Fighter, Mage, Ranger, Assassin, Tank",
-      "Enemy4": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "15": {
-      "Enemy3": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "17": {
-      "Enemy3": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "19": {
-      "Enemy4": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "40": {
-      "Enemy3": "Fighter, Tank, Assassin"
-     },
-     "41": {
-      "Enemy2": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "42": {
-      "Enemy2": "Fighter, Mage, Ranger, Assassin, Tank"
-     },
-     "104": {
-      "Enemy5": "o_spiderling",
-      "Enemy6": "o_spiderling",
-      "Name": "o_spiderling",
-      "Enemy3": "o_crawler"
-     },
-     "105": {
-      "Enemy2": "o_wolf"
-     }
-    }
-   },
    "table_items_stats": {
     "columns": [
      {
