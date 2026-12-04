@@ -189,10 +189,22 @@ function mergeSharedTables() {
   setTimeout(() => toast('Shared by both modes now: the Dungeons edits of ' + merged.join(', ') + ' moved into the shared tables'), 0);
 }
 
-// A line under a shared table's title while the switch is on Dungeons.
+// A line under a table's title. A table split by mode (mobs with their loot and skills, chests,
+// items) says in both modes where an edit goes (04.12.2026, the user's request): the Dungeons take
+// the normal game's values as their base. A shared table says so while the switch is on Dungeons.
 function sharedNote(name) {
-  if (B.mode !== 'dc' || !SHARED_TABLES.includes(name)) return null;
   const ru = typeof C !== 'undefined' && C.lang === 'ru';
+  if (DC_TABLES.includes(name)) {
+    const what = name === 'table_mobs_stats'
+      ? (ru ? 'статы, добыча и умения' : 'stats, loot and skills')
+      : (ru ? 'правки' : 'edits');
+    return el('div', { class: 'bal-shared', text: B.mode === 'dc'
+      ? (ru ? `Режим «Подземелья»: ${what} отсюда идут только в «Подземелья», обычная игра не меняется`
+            : `Dungeons: ${what} here go into the Dungeons only, the normal game stays as it is`)
+      : (ru ? `Обычный режим: ${what} отсюда идут в оба режима, и в обычную игру, и в «Подземелья» (кроме того, что в «Подземельях» поменяно отдельно)`
+            : `Normal: ${what} here go into both modes, the normal game and the Dungeons (except what the Dungeons changed on their own)`) });
+  }
+  if (B.mode !== 'dc' || !SHARED_TABLES.includes(name)) return null;
   return el('div', { class: 'bal-shared', text: ru
     ? 'Общее для обоих режимов: правки здесь идут и в обычную игру, и в «Подземелья»'
     : 'Shared by both modes: edits here go into the normal game and the Dungeons alike' });
