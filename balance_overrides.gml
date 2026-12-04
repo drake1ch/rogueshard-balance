@@ -13759,9 +13759,6 @@
     },
     "recipe_honey_azurecap": {
      "Price": "150"
-    },
-    "pear": {
-     "Price": "779"
     }
    },
    "rows": [
