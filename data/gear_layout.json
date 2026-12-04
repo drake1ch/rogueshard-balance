@@ -1,0 +1,3749 @@
+{
+ "groups": [
+  {
+   "en": "One-Handed",
+   "ru": "Одноручное",
+   "pages": [
+    {
+     "en": "Swords",
+     "ru": "Мечи",
+     "tab": "Одноруч Мечи (Swords)",
+     "rule": [
+      "weapons",
+      "sword"
+     ]
+    },
+    {
+     "en": "Axes",
+     "ru": "Топоры",
+     "tab": "Одноруч Топоры (Axes)",
+     "rule": [
+      "weapons",
+      "axe"
+     ]
+    },
+    {
+     "en": "Maces",
+     "ru": "Булавы",
+     "tab": "Одноручны Булавы(Maces)",
+     "rule": [
+      "weapons",
+      "mace"
+     ]
+    },
+    {
+     "en": "Daggers",
+     "ru": "Кинжалы",
+     "tab": "Кинжалы (Daggers)",
+     "rule": [
+      "weapons",
+      "dagger"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Two-Handed",
+   "ru": "Двуручное",
+   "pages": [
+    {
+     "en": "Two-Handed Swords",
+     "ru": "Двуручные мечи",
+     "tab": "Дв Мечи (Greatswords)",
+     "rule": [
+      "weapons",
+      "2hsword"
+     ]
+    },
+    {
+     "en": "Two-Handed Axes",
+     "ru": "Двуручные топоры",
+     "tab": "Дв Топоры (Great Axes)",
+     "rule": [
+      "weapons",
+      "2haxe"
+     ]
+    },
+    {
+     "en": "Two-Handed Maces",
+     "ru": "Двуручные булавы",
+     "tab": "Дв Булавы (Twohanded Maces)",
+     "rule": [
+      "weapons",
+      "2hmace"
+     ]
+    },
+    {
+     "en": "Spears",
+     "ru": "Копья",
+     "tab": "Копья (Spears)",
+     "rule": [
+      "weapons",
+      "spear"
+     ]
+    },
+    {
+     "en": "Staves",
+     "ru": "Посохи",
+     "tab": null,
+     "rule": [
+      "weapons",
+      "2hStaff"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Ranged",
+   "ru": "Дальний бой",
+   "pages": [
+    {
+     "en": "Bows",
+     "ru": "Луки",
+     "tab": "Луки",
+     "rule": [
+      "weapons",
+      "bow"
+     ]
+    },
+    {
+     "en": "Crossbows",
+     "ru": "Арбалеты",
+     "tab": "Арбалеты",
+     "rule": [
+      "weapons",
+      "crossbow"
+     ]
+    },
+    {
+     "en": "Slings",
+     "ru": "Пращи",
+     "tab": "Пращи",
+     "rule": [
+      "weapons",
+      "sling"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Body Armor",
+   "ru": "Доспехи",
+   "pages": [
+    {
+     "en": "Light Armor",
+     "ru": "Лёгкая броня",
+     "tab": "Легкие доспехи (Light Armor)",
+     "rule": [
+      "armor",
+      "Chest",
+      "Light"
+     ]
+    },
+    {
+     "en": "Medium Armor",
+     "ru": "Средняя броня",
+     "tab": "Средние доспехи (Medium Armor)",
+     "rule": [
+      "armor",
+      "Chest",
+      "Medium"
+     ]
+    },
+    {
+     "en": "Heavy Armor",
+     "ru": "Тяжёлая броня",
+     "tab": "Тяжелые доспехи (Heavy Armor)",
+     "rule": [
+      "armor",
+      "Chest",
+      "Heavy"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Armor Pieces",
+   "ru": "Экипировка",
+   "pages": [
+    {
+     "en": "Helmets",
+     "ru": "Шлемы",
+     "tab": "Шлема (Helmets)",
+     "rule": [
+      "armor",
+      "Head"
+     ]
+    },
+    {
+     "en": "Gloves",
+     "ru": "Перчатки",
+     "tab": "Перчатки (Gloves)",
+     "rule": [
+      "armor",
+      "Arms"
+     ]
+    },
+    {
+     "en": "Boots",
+     "ru": "Сапоги",
+     "tab": "Сапоги (Boots)",
+     "rule": [
+      "armor",
+      "Legs"
+     ]
+    },
+    {
+     "en": "Belts",
+     "ru": "Пояса",
+     "tab": "Пояса (Belts)",
+     "rule": [
+      "armor",
+      "Waist"
+     ]
+    },
+    {
+     "en": "Cloaks",
+     "ru": "Плащи",
+     "tab": "Плащи (Cloaks)",
+     "rule": [
+      "armor",
+      "Back"
+     ]
+    }
+   ]
+  },
+  {
+   "en": "Shields & Jewelry",
+   "ru": "Щиты и украшения",
+   "pages": [
+    {
+     "en": "Shields",
+     "ru": "Щиты",
+     "tab": "Щиты (Shields)",
+     "rule": [
+      "armor",
+      "shield"
+     ]
+    },
+    {
+     "en": "Amulets",
+     "ru": "Амулеты",
+     "tab": "Амулеты (Jewelry)",
+     "rule": [
+      "armor",
+      "Amulet"
+     ]
+    },
+    {
+     "en": "Rings",
+     "ru": "Кольца",
+     "tab": "Амулеты (Jewelry)",
+     "rule": [
+      "armor",
+      "Ring"
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": {
+  "Одеяния": [
+   "Garments",
+   "Одеяния"
+  ],
+  "Дублеты": [
+   "Doublets",
+   "Дублеты"
+  ],
+  "Гамбезоны": [
+   "Gambesons",
+   "Гамбезоны"
+  ],
+  "Кольчуги": [
+   "Mail",
+   "Кольчуги"
+  ],
+  "Бригантины": [
+   "Brigandines",
+   "Бригантины"
+  ],
+  "Кирасы": [
+   "Cuirasses",
+   "Кирасы"
+  ],
+  "Тяжелые Бригантины": [
+   "Heavy Brigandines",
+   "Тяжёлые бригантины"
+  ],
+  "Облегченный тяж доспех": [
+   "Lightened Heavy Armor",
+   "Облегчённые тяжёлые доспехи"
+  ],
+  "Латные доспехи": [
+   "Plate Armor",
+   "Латные доспехи"
+  ],
+  "Легкие перчатки": [
+   "Light Gloves",
+   "Лёгкие перчатки"
+  ],
+  "Наручи": [
+   "Bracers",
+   "Наручи"
+  ],
+  "Средние перчатки": [
+   "Medium Gloves",
+   "Средние перчатки"
+  ],
+  "Тяжелые перчатки": [
+   "Heavy Gauntlets",
+   "Тяжёлые перчатки"
+  ],
+  "Удобные сапоги": [
+   "Comfortable Footwear",
+   "Удобная обувь"
+  ],
+  "Легкие сапоги": [
+   "Light Boots",
+   "Лёгкие сапоги"
+  ],
+  "Средние сапоги": [
+   "Medium Boots",
+   "Средние сапоги"
+  ],
+  "Тяжелые сапоги": [
+   "Heavy Boots",
+   "Тяжёлые сапоги"
+  ],
+  "Легкие крит шапки": [
+   "Light Crit Hats",
+   "Лёгкие шапки на криты"
+  ],
+  "Шапки стрелка": [
+   "Archer Hats",
+   "Шапки стрелка"
+  ],
+  "Койфы": [
+   "Coifs",
+   "Койфы"
+  ],
+  "Облегченные шлема": [
+   "Light Helmets",
+   "Облегчённые шлемы"
+  ],
+  "Средние Шлема": [
+   "Medium Helmets",
+   "Средние шлемы"
+  ],
+  "Средне тяж": [
+   "Medium-Heavy Helmets",
+   "Средне-тяжёлые шлемы"
+  ],
+  "Латные шлема": [
+   "Plate Helmets",
+   "Латные шлемы"
+  ],
+  "Уклон пояса": [
+   "Dodge Belts",
+   "Пояса на уклонение"
+  ],
+  "Блок пояса": [
+   "Block Belts",
+   "Пояса на блок"
+  ],
+  "Крит пояса": [
+   "Crit Belts",
+   "Пояса на криты"
+  ],
+  "Магические пояса": [
+   "Magic Belts",
+   "Магические пояса"
+  ],
+  "Физ Плащи": [
+   "Physical Cloaks",
+   "Плащи на физическую защиту"
+  ],
+  "Маг Плащи": [
+   "Mage Cloaks",
+   "Магические плащи"
+  ],
+  "Бижа на Выживание": [
+   "Survival",
+   "На выживание"
+  ],
+  "Бижа на Энергию": [
+   "Energy",
+   "На энергию"
+  ],
+  "Бижа на Криты": [
+   "Crits",
+   "На криты"
+  ],
+  "Бижутерия на силу Магии": [
+   "Magic Power",
+   "На силу магии"
+  ],
+  "Бижа на Резисты": [
+   "Resistances",
+   "На сопротивления"
+  ],
+  "Уник Бижа": [
+   "Unique",
+   "Уникальные"
+  ],
+  "Защитные мечи": [
+   "Defensive Swords",
+   "Защитные мечи"
+  ],
+  "Клинки": [
+   "Blades",
+   "Клинки"
+  ],
+  "Тесаки": [
+   "Cleavers",
+   "Тесаки"
+  ],
+  "Сабли": [
+   "Sabers",
+   "Сабли"
+  ],
+  "Кровоток топорики": [
+   "Bleed Hatchets",
+   "Топорики на кровотечение"
+  ],
+  "Крит топорики": [
+   "Crit Hatchets",
+   "Топорики на криты"
+  ],
+  "Бродаксы": [
+   "Broadaxes",
+   "Бродаксы"
+  ],
+  "Блок топоры": [
+   "Block Axes",
+   "Топоры на блок"
+  ],
+  "Моргенштерны": [
+   "Morning Stars",
+   "Моргенштерны"
+  ],
+  "Палицы": [
+   "Clubs",
+   "Палицы"
+  ],
+  "Фланцевые булавы": [
+   "Flanged Maces",
+   "Фланцевые булавы"
+  ],
+  "Боевые молотки": [
+   "Warhammers",
+   "Боевые молотки"
+  ],
+  "Цепы": [
+   "Flails",
+   "Цепы"
+  ],
+  "Кровоток кинжалы": [
+   "Bleed Daggers",
+   "Кинжалы на кровотечение"
+  ],
+  "Крит кинжалы": [
+   "Crit Daggers",
+   "Кинжалы на криты"
+  ],
+  "Блок кинжалы": [
+   "Block Daggers",
+   "Кинжалы на блок"
+  ],
+  "Полеаксы": [
+   "Poleaxes",
+   "Полэксы"
+  ],
+  "Крит топоры": [
+   "Crit Axes",
+   "Топоры на криты"
+  ],
+  "Глефы": [
+   "Glaives",
+   "Глефы"
+  ],
+  "Секиры": [
+   "Longaxes",
+   "Секиры"
+  ],
+  "Длинные мечи": [
+   "Longswords",
+   "Длинные мечи"
+  ],
+  "Рубящие мечи": [
+   "Cutting Swords",
+   "Рубящие мечи"
+  ],
+  "Большие мечи": [
+   "Greatswords",
+   "Большие мечи"
+  ],
+  "Дуэльные мечи": [
+   "Dueling Swords",
+   "Дуэльные мечи"
+  ],
+  "Крит копья": [
+   "Crit Spears",
+   "Копья на криты"
+  ],
+  "Обездвиж Отталкивание": [
+   "Immobilize & Knockback",
+   "Обездвиживание и отталкивание"
+  ],
+  "Обездвиж Кровоток": [
+   "Immobilize & Bleed",
+   "Обездвиживание и кровотечение"
+  ],
+  "Блок Отталкивание": [
+   "Block & Knockback",
+   "Блок и отталкивание"
+  ],
+  "Блок Контрудар": [
+   "Block & Counter",
+   "Блок и контрудар"
+  ],
+  "Polemace (крит)": [
+   "Polemaces - Crit",
+   "Древковые булавы - криты"
+  ],
+  "Polehammer (блок, контроль)": [
+   "Polehammers - Block, Control",
+   "Древковые молоты - блок, контроль"
+  ],
+  "War Maul (Стан, травмы)": [
+   "War Mauls - Stun, Injuries",
+   "Боевые молоты - оглушение, травмы"
+  ],
+  "Flail (контроль)": [
+   "Flails - Control",
+   "Цепы - контроль"
+  ],
+  "Укрепленные легкие щиты": [
+   "Reinforced Light Shields",
+   "Укреплённые лёгкие щиты"
+  ],
+  "Баклеры": [
+   "Bucklers",
+   "Баклеры"
+  ],
+  "Средние щиты": [
+   "Medium Shields",
+   "Средние щиты"
+  ],
+  "Облегченные средние щиты": [
+   "Lightened Medium Shields",
+   "Облегчённые средние щиты"
+  ],
+  "Тяжелые щиты": [
+   "Heavy Shields",
+   "Тяжёлые щиты"
+  ],
+  "Короткие луки": [
+   "Shortbows",
+   "Короткие луки"
+  ],
+  "Средние луки": [
+   "Medium Bows",
+   "Средние луки"
+  ],
+  "Длинные луки": [
+   "Longbows",
+   "Длинные луки"
+  ],
+  "Легкие арбалеты": [
+   "Light Crossbows",
+   "Лёгкие арбалеты"
+  ],
+  "Арбалеты с механизмом": [
+   "Geared Crossbows",
+   "Арбалеты с механизмом"
+  ],
+  "Осадные Арбалеты": [
+   "Siege Crossbows",
+   "Осадные арбалеты"
+  ],
+  "Контроль пращи": [
+   "Control Slings",
+   "Пращи на контроль"
+  ],
+  "Тяжелые Фустибалы": [
+   "Heavy Staff Slings",
+   "Тяжёлые фустибалы"
+  ]
+ },
+ "aliases": {
+  "Velmir's Caftan": "Velmir Caftan",
+  "Lammelar Gambeson": "Lamellar Quilted Coat",
+  "Royal Guard Gambeson": "Royal Ranger Gambeson",
+  "Vehement Mail Mail Jacket": "Vehement Mail",
+  "Veteran Bridandine": "Veteran Brigandine",
+  "Sergant Heavy Brigandine": "Sergeant Brigandine",
+  "Old Fashion Boots": "Old Fashioned Boots",
+  "Mercenary Captain Headwear": "Mercenary Hat",
+  "Gamekeeper Hat": "Forester Hat",
+  "Raider Helm": "Fjall Helmet",
+  "Open Bacinet": "Open Bascinet",
+  "Elven Gridle": "Elven Girdle",
+  "Spellweaver Gridle": "Spellweaver Girdle",
+  "Silver Aquamarin Ring": "Silver Aquamarine Ring",
+  "Topaz Amulet": "Carved Topaz Pendant",
+  "Ruby Amulet": "Ruby Pendant",
+  "Coin Pendant": "Lucky Talisman",
+  "Venemist's Pendant": "Venemist Talisman",
+  "Waring Hand Amulet": "Warding Hand Amulet",
+  "Heilroom Sword": "Heirloom Sword",
+  "Elven Saver": "Elven Saber",
+  "Vault Rider Hatchet": "Vault Raider Hatchet",
+  "Albrecht the Beastslayer's Shield": "Beast Slayer Shield",
+  "Woodwight Staff Sling": "Woodsman Staff Sling"
+ },
+ "extra": {
+  "Heater Shield": [
+   "Heater Shield A",
+   "Heater Shield B",
+   "Heater Shield C"
+  ]
+ },
+ "buildNames": {
+  "AOE": "CRIT",
+  "POLEAXE - AOE": "POLEAXE - CRIT"
+ },
+ "buildRu": {
+  "DEFENSIVE": "Защита",
+  "OFFENSIVE": "Атака",
+  "CLEAVERS": "Тесаки",
+  "SABERS": "Сабли",
+  "FLAVOR": "Особые",
+  "HATCHETS - OFFENSIVE": "Топорики - атака",
+  "HATCHETS - DEFENSIVE": "Топорики - защита",
+  "HANDAXES - OFFENSIVE": "Ручные топоры - атака",
+  "HANDAXES - ANTI-ARMOR": "Ручные топоры - против брони",
+  "CONTROL": "Контроль",
+  "HAMMERS": "Молоты",
+  "FLAILS": "Цепы",
+  "DUEL": "Дуэль",
+  "CRIT": "Криты",
+  "COUNTER": "Контратака",
+  "FORKS": "Вилы",
+  "HALBERDS - AXE": "Алебарды - топор",
+  "HALBERDS - SPEAR": "Алебарды - копьё",
+  "POLEAXE - DEFENSIVE": "Полэкс - защита",
+  "POLEAXE - CRIT": "Полэкс - криты",
+  "GLAIVE": "Глефы",
+  "LONGAXES": "Длинные топоры",
+  "POLEMACES": "Древковые булавы",
+  "POLEHAMMERS": "Древковые молоты",
+  "CLUBS": "Дубины",
+  "HEAVY FLAILS": "Тяжёлые цепы",
+  "SKIRMISH": "Стычки",
+  "SHORTBOW": "Короткие луки",
+  "LONGBOW": "Длинные луки",
+  "LIGHT": "Лёгкие",
+  "MEDIUM": "Средние",
+  "HEAVY": "Тяжёлые",
+  "UTILITY": "Вспомогательные",
+  "WARLOCK": "Чернокнижник",
+  "MAGE": "Маг",
+  "SKIRMISHER SHIELDS": "Щиты застрельщика",
+  "BUCKLERS": "Баклеры",
+  "MEDIUM SHIELDS": "Средние щиты",
+  "RIDER SHIELDS": "Всаднические щиты",
+  "STORM SHIELDS": "Штурмовые щиты",
+  "TOWER SHIELDS": "Ростовые щиты",
+  "LIGHT OFFENSIVE": "Лёгкие - атака",
+  "LIGHT DEFENSIVE": "Лёгкие - защита",
+  "COIFS": "Койфы",
+  "MEDIUM LIGHT": "Средние облегчённые",
+  "MEDIUM HEAVY": "Средние утяжелённые",
+  "HEAVY LIGHT": "Тяжёлые облегчённые",
+  "BUDGET": "Дешёвые",
+  "COWLS": "Капюшоны",
+  "CIRCLETS": "Обручи",
+  "CHESTPIECES": "Нагрудники",
+  "LIGHT - UTILITY": "Лёгкие - вспомогательные",
+  "LIGHT - DOUBLETS": "Лёгкие - дублеты",
+  "LIGHT - DEFENSIVE": "Лёгкие - защита",
+  "MEDIUM - CUIRASSES": "Средние - кирасы",
+  "MEDIUM - MAILS & BRIGANDINES": "Средние - кольчуги и бригантины",
+  "HEAVY - BRIGANDINES": "Тяжёлые - бригантины",
+  "HEAVY - PLATE": "Тяжёлые - латы",
+  "MAGE BRACERS": "Наручи мага",
+  "MAGE GLOVES": "Перчатки мага",
+  "LIGHT UTILITY": "Лёгкие вспомогательные",
+  "DODGE": "Уклонение",
+  "UNIVERSAL": "Универсальные",
+  "WARRIOR": "Воин",
+  "HYBRID": "Гибрид",
+  "UTILITY STAFFS": "Вспомогательные посохи",
+  "WAR STAFFS": "Боевые посохи",
+  "MAGE STAFFS": "Магические посохи"
+ },
+ "sheet": [
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Old Shirt"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Linen Shirt"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Fine Shirt"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Dirwin,s Vest"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Velmir's Caftan"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Merchant Vest"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Elven Garment"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Skarhogg Garment"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Norrheim Garment"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Jarl Garment"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Одеяния",
+   "Hermit Garment"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Leather Vest"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Leosthene's Doublet"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Padded Leather Vest"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Fur Vest"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Padded Doublet"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Fencer Doublet"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Duelist Doublet"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Pourpoint"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Aristocrat Doublet"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Дублеты",
+   "Blademaster Doublet"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Sentian Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Vehement Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Lammelar Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Long Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Battlemage Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Mirror Plate Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Captain Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Magehunter Gambeson"
+  ],
+  [
+   "Легкие доспехи (Light Armor)",
+   "Гамбезоны",
+   "Royal Guard Gambeson"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кольчуги",
+   "Recruit Mail"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кольчуги",
+   "Vehement Mail Mail Jacket"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кольчуги",
+   "Footman Mail"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кольчуги",
+   "Skadian Yushman"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кольчуги",
+   "Mail Mantle"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Бригантины",
+   "Road Guard Armor"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Бригантины",
+   "Footman Brigandine"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Бригантины",
+   "Veteran Bridandine"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Бригантины",
+   "Captain Brigandine"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Бригантины",
+   "Duelist Brigandine"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Бригантины",
+   "Border Guard Brigandine"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кирасы",
+   "Arna Cuirass"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кирасы",
+   "Soldier Cuirass"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кирасы",
+   "Mercenary Cuirass"
+  ],
+  [
+   "Средние доспехи (Medium Armor)",
+   "Кирасы",
+   "Captain Cuirass"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Тяжелые Бригантины",
+   "Mercenary Heavy Brigandine"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Тяжелые Бригантины",
+   "Sergant Heavy Brigandine"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Тяжелые Бригантины",
+   "Knight Heavy Brigandine"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Тяжелые Бригантины",
+   "Elven Heavy Brigandine"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Тяжелые Бригантины",
+   "Vehement Heavy Brigandine"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Тяжелые Бригантины",
+   "Ceremonial Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Облегченный тяж доспех",
+   "Fjall Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Облегченный тяж доспех",
+   "Scaled Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Облегченный тяж доспех",
+   "Flagbearer Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Облегченный тяж доспех",
+   "Jousting Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Латные доспехи",
+   "Old-Fashioned Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Латные доспехи",
+   "Knight Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Латные доспехи",
+   "Noble Armor"
+  ],
+  [
+   "Тяжелые доспехи (Heavy Armor)",
+   "Латные доспехи",
+   "Vagabond Knight's Armor"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Легкие перчатки",
+   "Work Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Легкие перчатки",
+   "Leather Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Легкие перчатки",
+   "Falconeer Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Легкие перчатки",
+   "Tied Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Легкие перчатки",
+   "Duelist Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Легкие перчатки",
+   "Blademaster Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Наручи",
+   "Blacksmith Mittens"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Наручи",
+   "Leather Bracers"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Наручи",
+   "Leosthene's Bracers"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Наручи",
+   "Splint Bracers"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Наручи",
+   "Steel Bracers"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Наручи",
+   "Mail Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Наручи",
+   "Guardsman Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Средние перчатки",
+   "Soldier Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Средние перчатки",
+   "Riveted Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Средние перчатки",
+   "Veteran Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Средние перчатки",
+   "Captain Gloves"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Тяжелые перчатки",
+   "Plate Mittens"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Тяжелые перчатки",
+   "Plate Gauntlets"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Тяжелые перчатки",
+   "Knight Gauntlets"
+  ],
+  [
+   "Перчатки (Gloves)",
+   "Тяжелые перчатки",
+   "Gilded Plate Gauntlets"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Удобные сапоги",
+   "Pointy Shoes"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Удобные сапоги",
+   "Traveling Shoes"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Удобные сапоги",
+   "Mahir's Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Удобные сапоги",
+   "Town Shoes"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Удобные сапоги",
+   "Riding Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Удобные сапоги",
+   "Fancy Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Удобные сапоги",
+   "Court Mage Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Peasant Shoes"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Hide Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Tanned Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Norse Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Elven Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Duelist Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Magehunter Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Blademaster Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Легкие сапоги",
+   "Battlemage Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Средние сапоги",
+   "Splint Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Средние сапоги",
+   "Recruit Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Средние сапоги",
+   "Mail Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Средние сапоги",
+   "Veteran Greaves"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Средние сапоги",
+   "Captain Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Средние сапоги",
+   "Sardar Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Средние сапоги",
+   "Engraved Greaves"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Тяжелые сапоги",
+   "Old Fashion Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Тяжелые сапоги",
+   "Sergeant Sabatons"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Тяжелые сапоги",
+   "Scaled Boots"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Тяжелые сапоги",
+   "Aldwynn Sabatons"
+  ],
+  [
+   "Сапоги (Boots)",
+   "Тяжелые сапоги",
+   "Noble Sabatons"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Легкие крит шапки",
+   "Peasant Hat"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Легкие крит шапки",
+   "Hired Blade Cowl"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Легкие крит шапки",
+   "Hood"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Легкие крит шапки",
+   "Mercenary Captain Headwear"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Легкие крит шапки",
+   "Blademaster Bonnet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Легкие крит шапки",
+   "Berserker Bear Cowl"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Легкие крит шапки",
+   "Noble Beret"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Шапки стрелка",
+   "Broad-Brimmed Hat"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Шапки стрелка",
+   "Gamekeeper Hat"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Шапки стрелка",
+   "Fjall Hunter Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Шапки стрелка",
+   "Norrheim Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Шапки стрелка",
+   "Royal Ranger Hat"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Peasant Cap"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Arming Cap"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Padded Coif"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Closed Coif"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Knight Coif"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Freeholder Coif"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Mail Coif"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Койфы",
+   "Squire Mail Coif"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Cervelliere"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Cone Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Skadian Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Mail Cervelliere"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Kettle Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Cervelliere with Ear Guards"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Open Sentinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "War Hat"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Sallet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Barbute"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Облегченные шлема",
+   "Bounty Hunter War Hat"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Pot Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Guard Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Raider Helm"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Open Bacinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Wolf Ribs Bascinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Reinforced Sentinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Klappvisor Bascinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Captain Barbute"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Ornate Barbute"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средние Шлема",
+   "Jousting Bascinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Visored Cervelliere"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Bellows-Visored Sallet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Visored Sallet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Visored Barbute"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Ornate Sallet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Visored Sentinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Gryphon Sallet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Luxurious Sallet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Ceremonial Sentinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Средне тяж",
+   "Vagabond Knight's Sentinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Латные шлема",
+   "Visored Pot Helmet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Латные шлема",
+   "Topfhelm"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Латные шлема",
+   "Hounskull Bascinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Латные шлема",
+   "Jousting Topfhelm"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Латные шлема",
+   "Pig-Faced Bascinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Латные шлема",
+   "Visored Grand Bascinet"
+  ],
+  [
+   "Шлема (Helmets)",
+   "Латные шлема",
+   "Radiant Topfhelm"
+  ],
+  [
+   "Пояса (Belts)",
+   "Уклон пояса",
+   "Rope Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Уклон пояса",
+   "Embroidered Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Уклон пояса",
+   "Nomad Girdle"
+  ],
+  [
+   "Пояса (Belts)",
+   "Уклон пояса",
+   "Duelist Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Уклон пояса",
+   "Aristocrat Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Уклон пояса",
+   "Gilded Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Блок пояса",
+   "Leather Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Блок пояса",
+   "Chain Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Блок пояса",
+   "Footman Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Блок пояса",
+   "Veteran Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Блок пояса",
+   "Mercenary belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Блок пояса",
+   "Knight Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Блок пояса",
+   "Royal Champion Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Peasant Sash"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Norse Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Jorgrim's Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Fur Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Skirmisher Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Captain Waistband"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Wolfbrother Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Крит пояса",
+   "Voivod Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Braided Girdle"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Ornate Girdle"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Luxurious Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Elven Gridle"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Mystic Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Ruby Sash"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Court Mage Belt"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Spellweaver Gridle"
+  ],
+  [
+   "Пояса (Belts)",
+   "Магические пояса",
+   "Brotherhood of the Asp's Belt"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Worn Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Traveling Cape"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Azure Cape"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Wanderer Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Vigilante Cape"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Jibean Cape"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Nistrian Noble Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Физ Плащи",
+   "Jousting Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Маг Плащи",
+   "Academy Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Маг Плащи",
+   "Battlemage Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Маг Плащи",
+   "Velvet Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Маг Плащи",
+   "Court Mage Cloak"
+  ],
+  [
+   "Плащи (Cloaks)",
+   "Маг Плащи",
+   "Occult Cloak"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Copper Chain"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Copper Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Amber Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Ancient Copper Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Silver Amethyst Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Bronze Amethyst Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Silver Amethyst Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Jade Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Silver Jade Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Silver Emerald Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Выживание",
+   "Silver Emerald Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Lazurite Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Silver insert Gold Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Silver Aquamarine Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Silver Aquamarin Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Sapphire Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Gold Aquamarine Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Crescent Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Энергию",
+   "Silver Sapphire Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Fang Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Bow Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Steel Signet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Trophy Necklace"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Berserk Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Topaz Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Silver Topaz Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Ruby Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Silver Ruby Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Gold Ruby Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Gold Diamond Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Exquisite Ruby Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Криты",
+   "Gold Diamond Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Gold Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Gold Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Jibean Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Carved Gold Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Oracle Star"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Mastercrafted Gold ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Gold Sapphire Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижутерия на силу Магии",
+   "Gold Sapphire Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Crude Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Brass Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Coin Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Brass Signet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Silver Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Runic Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Brass Agate Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Pearl Necklace"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Mastercrafted Silver ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Everflaming Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Бижа на Резисты",
+   "Morion Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Hilda Amulet"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Velmir's Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Jorgrim's Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Hermit Ring"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Hexer Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Phylactery Talisman"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Venemist's Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Pagan Pendant"
+  ],
+  [
+   "Амулеты (Jewelry)",
+   "Уник Бижа",
+   "Waring Hand Amulet"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Arna's Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Drifter Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Footman Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Veteran Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Heilroom Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Skonfert Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Knight Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Защитные мечи",
+   "Radiant Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Homemade Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Guard Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Brigand Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Recruit Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Norse Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Guild Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Katzbalger"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Templar Sword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Jarl Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Royal Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Клинки",
+   "Theurgist Blade"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Тесаки",
+   "Battle Cleaver"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Тесаки",
+   "Militia Falchion"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Тесаки",
+   "Jagged Falchion"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Тесаки",
+   "Mercenary Falchion"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Тесаки",
+   "Captain Messer"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Тесаки",
+   "Guardsman Broadsword"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Сабли",
+   "Nomad Saber"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Сабли",
+   "Elven Saver"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Сабли",
+   "Jibean Scimitar"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Сабли",
+   "Ancient Scimitar"
+  ],
+  [
+   "Одноруч Мечи (Swords)",
+   "Сабли",
+   "Ornate Saber"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Peasant Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Bearded Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Skadian Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Vault Rider Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Sergeant Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Knight Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Ancestral Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Кровоток топорики",
+   "Haakon's Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Hunter Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Naval Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Nomad Sagaris"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Siege Engineer Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Boarding Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Noble Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Brynn Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Крит топорики",
+   "Honorary Hatchet"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Makeshift Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Felling Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Norse Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Broadaxe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Dwarven Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Heavy Broadaxe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Noble Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Exquisite Tabar"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Бродаксы",
+   "Gilded Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Блок топоры",
+   "Footman Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Блок топоры",
+   "Raider Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Блок топоры",
+   "Mercenary Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Блок топоры",
+   "Knight Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Блок топоры",
+   "Aldwynn Axe"
+  ],
+  [
+   "Одноруч Топоры (Axes)",
+   "Блок топоры",
+   "Baron Axe"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Моргенштерны",
+   "Spiked Club"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Моргенштерны",
+   "Militia Morgenstern"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Моргенштерны",
+   "Morgenstern"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Моргенштерны",
+   "Veteran Morgenstern"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Моргенштерны",
+   "Knight Morgenstern"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Моргенштерны",
+   "Baron Morgenstern"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Cudgel"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Reinforced Club"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Militia Club"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Recruit Club"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Skadian Bludgeon"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Druzhyna Bludgeon"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Chervenian Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Палицы",
+   "Voivod Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Flanged Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Shishpar"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Reinforced Flanged Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Bozdogan"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Noble Flanged Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Knight Flanged Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Ghazi Flanged Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Фланцевые булавы",
+   "Ornate Flanged Mace"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Footman Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Brynn Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Chekan"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Mercenary Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Fisted Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Knight Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Captain Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Ornate Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Боевые молотки",
+   "Fish Warhammer"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Peasant Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Rebel Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Militia Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Recruit Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Vehement Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Footman Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Nistrian Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Veteran Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Knight Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Three-Headed Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Elven Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Emir Flail"
+  ],
+  [
+   "Одноручны Булавы(Maces)",
+   "Цепы",
+   "Grandmaster Flail"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Кровоток кинжалы",
+   "Commoner Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Кровоток кинжалы",
+   "Dirk"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Кровоток кинжалы",
+   "Merchant Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Кровоток кинжалы",
+   "Jambiya"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Кровоток кинжалы",
+   "Assassin Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Кровоток кинжалы",
+   "Ceremonial Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Крит кинжалы",
+   "Shiv"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Крит кинжалы",
+   "Bollock Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Крит кинжалы",
+   "Rondel"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Крит кинжалы",
+   "Misericorde"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Крит кинжалы",
+   "Stiletto"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Крит кинжалы",
+   "Ornate Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Recruit Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Baselard"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Soldier Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Duelist Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Veteran Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Gilded Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Parrying Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Quillon Dagger"
+  ],
+  [
+   "Кинжалы (Daggers)",
+   "Блок кинжалы",
+   "Ducal Dagger"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Полеаксы",
+   "Militia Poleaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Полеаксы",
+   "Soldier Poleaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Полеаксы",
+   "Veteran Poleaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Полеаксы",
+   "Sergeant Poleaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Полеаксы",
+   "Knight Poleaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Полеаксы",
+   "Captain Poleaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Полеаксы",
+   "Labyrinth Warden Poleaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Крит топоры",
+   "Recruit Heavy Broadaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Крит топоры",
+   "Soldier Heavy Broadaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Крит топоры",
+   "Nistrian Bardiche"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Крит топоры",
+   "Eederax"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Крит топоры",
+   "Skadian Bardiche"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Крит топоры",
+   "Garrison Eederax"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Doloire"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Voulge"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Militia Bill"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Glaive"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Jagged Voulge"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Skadian Sovnya"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Forholt Staff"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Глефы",
+   "Ornate Voulge"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Lumberjack Axe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Militia Longaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Footman Longaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Veteran Longaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Orient Longaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Double-Headed Longaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Elven Longaxe"
+  ],
+  [
+   "Дв Топоры (Great Axes)",
+   "Секиры",
+   "Exquisite Longaxe"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Длинные мечи",
+   "Crude Longsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Длинные мечи",
+   "Footman Longsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Длинные мечи",
+   "Mercenary Longsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Длинные мечи",
+   "Sergeant Longsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Длинные мечи",
+   "Noble Longsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Длинные мечи",
+   "Ornate Longsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Рубящие мечи",
+   "War Scythe"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Рубящие мечи",
+   "Warbrand"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Рубящие мечи",
+   "Nistrian Rhomphaia"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Рубящие мечи",
+   "Grossmesser"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Рубящие мечи",
+   "Flamberge"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Большие мечи",
+   "Recruit Bastard Sword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Большие мечи",
+   "Footman Bastard Sword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Большие мечи",
+   "Claymore"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Большие мечи",
+   "Captain Greatsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Большие мечи",
+   "Blademaster Greatsword"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Дуэльные мечи",
+   "Vanguard Two-Hander"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Дуэльные мечи",
+   "Dueling Two-Hander"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Дуэльные мечи",
+   "Sergeant Two-Hander"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Дуэльные мечи",
+   "Knight Two-Hander"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Дуэльные мечи",
+   "Exquisite Two-Hander"
+  ],
+  [
+   "Дв Мечи (Greatswords)",
+   "Дуэльные мечи",
+   "Espadon"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Peasant Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Hilda's Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Hunting Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Goedendag"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Ox Tongue Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Awl Pike"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Spontoon"
+  ],
+  [
+   "Копья (Spears)",
+   "Крит копья",
+   "Radiant Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Отталкивание",
+   "Militia Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Отталкивание",
+   "Footman Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Отталкивание",
+   "Norse Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Отталкивание",
+   "Veteran Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Отталкивание",
+   "Partizan"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Отталкивание",
+   "Castellier Spear"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Кровоток",
+   "Peasant Pitchfork"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Кровоток",
+   "War Pitchfork"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Кровоток",
+   "Mancatcher"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Кровоток",
+   "Brandistock"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Кровоток",
+   "Fauchard Fork"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Кровоток",
+   "Spetum"
+  ],
+  [
+   "Копья (Spears)",
+   "Обездвиж Кровоток",
+   "Ornate Fork"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Отталкивание",
+   "Guard Halberd"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Отталкивание",
+   "Footman Halberd"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Отталкивание",
+   "Mercenary Halberd"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Отталкивание",
+   "Sabre Halberd"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Отталкивание",
+   "Ceremonial Halberd"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Контрудар",
+   "Recruit Billhook"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Контрудар",
+   "Guisarme"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Контрудар",
+   "Sergeant Billhook"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Контрудар",
+   "Scorpion Halberd"
+  ],
+  [
+   "Копья (Spears)",
+   "Блок Контрудар",
+   "Spear of the Faceless"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polemace (крит)",
+   "Recruit Polemace"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polemace (крит)",
+   "Soldier Polemace"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polemace (крит)",
+   "Nistrian Polemace"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polemace (крит)",
+   "Veteran Polemace"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polemace (крит)",
+   "Knight Polemace"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polemace (крит)",
+   "Exquisite Polemace"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Militia Polehammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Kriegshammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Mercenary Polehammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Veteran Polehammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Hawk's Beak"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Knight Polehammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Brynn Polehammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Honorary Polehammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Polehammer (блок, контроль)",
+   "Ornate Polehammer"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "War Maul (Стан, травмы)",
+   "Large Club"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "War Maul (Стан, травмы)",
+   "Heavy Warclub"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "War Maul (Стан, травмы)",
+   "Reinforced Warclub"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "War Maul (Стан, травмы)",
+   "Spiked Warclub"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "War Maul (Стан, травмы)",
+   "Veteran War Maul"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "War Maul (Стан, травмы)",
+   "Knight War Maul"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "War Maul (Стан, травмы)",
+   "Elven War Maul"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Peasant Longflail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Long Flail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Soldier Longflail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Woodwight Longflail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Maen Heavy Flail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Veteran Longflail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Knight Longflail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Noble Longflail"
+  ],
+  [
+   "Дв Булавы (Twohanded Maces)",
+   "Flail (контроль)",
+   "Ordermarshal Longflail"
+  ],
+  [
+   "Щиты (Shields)",
+   "Укрепленные легкие щиты",
+   "Board Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Укрепленные легкие щиты",
+   "Oaken Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Укрепленные легкие щиты",
+   "Round Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Укрепленные легкие щиты",
+   "Dwarven Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Укрепленные легкие щиты",
+   "Kalkan"
+  ],
+  [
+   "Щиты (Shields)",
+   "Укрепленные легкие щиты",
+   "Reinforced Kalkan"
+  ],
+  [
+   "Щиты (Shields)",
+   "Укрепленные легкие щиты",
+   "Orient Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Баклеры",
+   "Fist Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Баклеры",
+   "Leather Targe"
+  ],
+  [
+   "Щиты (Shields)",
+   "Баклеры",
+   "Recruit Buckler"
+  ],
+  [
+   "Щиты (Shields)",
+   "Баклеры",
+   "Buckler"
+  ],
+  [
+   "Щиты (Shields)",
+   "Баклеры",
+   "Rondache"
+  ],
+  [
+   "Щиты (Shields)",
+   "Баклеры",
+   "Aristocrat Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Баклеры",
+   "Maaf Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Heater Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Skadian Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Kite Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Huscarl Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Raven Heater Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Long Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Brotherhood of Ouroboros' Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Средние щиты",
+   "Ald Chieftain Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Облегченные средние щиты",
+   "Nomad Adarga"
+  ],
+  [
+   "Щиты (Shields)",
+   "Облегченные средние щиты",
+   "Rider Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Облегченные средние щиты",
+   "Squire Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Облегченные средние щиты",
+   "Skirmisher Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Облегченные средние щиты",
+   "Knight Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Облегченные средние щиты",
+   "Albrecht the Beastslayer's Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Облегченные средние щиты",
+   "Jousting Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Footman Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Nistrian Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Assault Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Mercenary Tower Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Tower Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Brynn Pavise"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Shield of Truth's Eternal Sun"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Guardsman Shield"
+  ],
+  [
+   "Щиты (Shields)",
+   "Тяжелые щиты",
+   "Orient Tower Shield"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Training Shortbow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Dirwin's Shortbow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Hunting Shortbow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Yew Shortbow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Nomad Shortbow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Skirmisher Shortbow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Nistrian Bow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Curved Shortbow"
+  ],
+  [
+   "Луки",
+   "Короткие луки",
+   "Ornate Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Peasant Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Guard Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Soldier Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Norse Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Veteran Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Firn Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Aldorian Bow"
+  ],
+  [
+   "Луки",
+   "Средние луки",
+   "Relict Bow"
+  ],
+  [
+   "Луки",
+   "Длинные луки",
+   "Soldier Longbow"
+  ],
+  [
+   "Луки",
+   "Длинные луки",
+   "Eeders Longbow"
+  ],
+  [
+   "Луки",
+   "Длинные луки",
+   "Sharpshooter Bow"
+  ],
+  [
+   "Луки",
+   "Длинные луки",
+   "Carved Longbow"
+  ],
+  [
+   "Луки",
+   "Длинные луки",
+   "Sand Guard Bow"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Training Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Hunting Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Soldier Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Maen Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Piercing: 25 Armor Penetration: +10% Immobilization Chance: +25% Bleed Chance: +15% Fumble Chance: +10% Range: 6 Skills Energy Cost: +10% Durability: 80 Price: 750",
+   "Для выкачки ветки"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Aldwynn Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Piercing: 25 Armor Penetration: +10% Immobilization Chance: +25% Bleed Chance: +15% Fumble Chance: +10% Range: 6 Skills Energy Cost: +10% Durability: 80 Price: 750",
+   "Для просто стрельбы"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Blessed Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Orient Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Piercing: 23 Sacred: 5 Armor Penetration: +15% Armor Damage: +15% Bleed Chance: +30% Immobilization Chance: +30% Fumble Chance: +10% Range: 6 Skills Energy Cost: +15% Durability: 110 Price: 3500",
+   "Для выкачки ветки"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Brynn Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Piercing: 23 Sacred: 5 Armor Penetration: +15% Armor Damage: +15% Bleed Chance: +30% Immobilization Chance: +30% Fumble Chance: +10% Range: 6 Skills Energy Cost: +15% Durability: 110 Price: 3500",
+   "Для просто стрельбы"
+  ],
+  [
+   "Арбалеты",
+   "Легкие арбалеты",
+   "Carved Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Арбалеты с механизмом",
+   "Belt Hook Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Арбалеты с механизмом",
+   "Cranequin Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Арбалеты с механизмом",
+   "Mercenary Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Арбалеты с механизмом",
+   "Garrison Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Арбалеты с механизмом",
+   "Royal Huntmaster Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Арбалеты с механизмом",
+   "Guardsman Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Осадные Арбалеты",
+   "Guard Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Осадные Арбалеты",
+   "Pull-Lever Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Осадные Арбалеты",
+   "Windlass Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Осадные Арбалеты",
+   "Siege Crossbow"
+  ],
+  [
+   "Арбалеты",
+   "Осадные Арбалеты",
+   "Citadel Defender Crossbow"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Makeshift Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Wilder Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Militia Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Hunting Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Raider Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Nomad Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Mercenary Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Skirmisher Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Sentian Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Beastslayer Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Ornate Sling"
+  ],
+  [
+   "Пращи",
+   "Контроль пращи",
+   "Scout Sling"
+  ],
+  [
+   "Пращи",
+   "Тяжелые Фустибалы",
+   "Peasant Staff Sling"
+  ],
+  [
+   "Пращи",
+   "Тяжелые Фустибалы",
+   "Militia Staff Sling"
+  ],
+  [
+   "Пращи",
+   "Тяжелые Фустибалы",
+   "Soldier Staff Sling"
+  ],
+  [
+   "Пращи",
+   "Тяжелые Фустибалы",
+   "Veteran Staff Sling"
+  ],
+  [
+   "Пращи",
+   "Тяжелые Фустибалы",
+   "Highlander Staff Sling"
+  ],
+  [
+   "Пращи",
+   "Тяжелые Фустибалы",
+   "Theobrand's Staff Sling"
+  ],
+  [
+   "Пращи",
+   "Тяжелые Фустибалы",
+   "Woodwight Staff Sling"
+  ]
+ ]
+}

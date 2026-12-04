@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rogueshard Balance Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">⚔</span>
+    <span class="brand-text">Balance Editor<em>Rogueshard</em></span>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <a href="#/t/mobs" data-tab="mobs">Mobs</a>
+    <a href="#/t/weapons" data-tab="weapons">Weapons</a>
+    <a href="#/t/armor" data-tab="armor">Armor</a>
+    <a href="#/t/items" data-tab="items">Items</a>
+    <a href="#/t/chests" data-tab="chests">Chests</a>
+    <a href="#/t/spawns" data-tab="spawns">Spawn groups</a>
+    <a href="#/rooms" data-tab="rooms">Rooms</a>
+    <a href="#/traders" data-tab="traders">Traders</a>
+  </nav>
+
+  <div class="topbar-tools"></div>
+
+  <div class="topbar-right">
+    <span id="modeSwitch" class="lang-switch mode-switch" title="Whose balance every tab edits: the normal game or the Dungeons mode (its own section of balance_overrides.gml)"><button data-mode="normal">Normal</button><button data-mode="dc">Dungeons</button></span>
+    <span id="langSwitch" class="lang-switch" title="Language of the game's names on the cards"><button data-lang="ru">RU</button><button data-lang="en">EN</button></span>
+    <span id="saveState" class="save-state">ready</span>
+    <button id="revealBtn" class="btn ghost" title="Reveal the file that goes into the mod">Mod file</button>
+  </div>
+</header>
+
+<main id="view"></main>
+
+<!-- Item picker -->
+<div class="modal" id="picker" hidden>
+  <div class="modal-card">
+    <div class="modal-head">
+      <input id="pickerSearch" type="search" placeholder="Find an item…" autocomplete="off" spellcheck="false">
+      <button class="btn ghost" data-close>Close</button>
+    </div>
+    <div class="picker-cats" id="pickerCats"></div>
+    <div class="picker-grid" id="pickerGrid"></div>
+    <div class="modal-foot"><span id="pickerCount"></span></div>
+  </div>
+</div>
+
+<!-- Presets -->
+<div class="modal" id="presetModal" hidden>
+  <div class="modal-card narrow">
+    <div class="modal-head">
+      <h2 id="presetTitle">Presets</h2>
+      <button class="btn ghost" data-close>Close</button>
+    </div>
+    <div class="preset-body" id="presetBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" hidden></div>
+
+<script src="site.js"></script>
+<script src="app.js"></script>
+<script src="balance.js"></script>
+<script src="rooms.js"></script>
+<script src="cards.js"></script>
+<script src="traders.js"></script>
+</body>
+</html>
