@@ -54,6 +54,9 @@ function recipeTokens() {
     }
   }
   for (const n of ['table_weapons', 'table_armor']) if (B.t[n]) for (const key of B.t[n].index.keys()) k.add(key);
+  // The mod's own items (plank, cow deed...): new rows of the balance file, both modes.
+  for (const doc of [B.doc, B.doc && B.doc.dungeon_crawl])
+    for (const r of (doc && doc.tables && doc.tables.table_items_stats && doc.tables.table_items_stats.rows) || []) k.add(r.key);
   for (const n of RECIPE_TABLES) {
     const t = B.t[n];
     if (!t) continue;
@@ -707,6 +710,7 @@ function renderTable(spec, openKey) {
 
   function drawGrid() {
     hidePreview();
+    recipeKnown = null;   // a new item row may have been added since
     const cols = visibleColumns(name);
     const needle = v.search.trim().toLowerCase();
     let rows = displayRows(name);
