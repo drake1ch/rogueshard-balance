@@ -9,7 +9,7 @@
 //    местах сливаются сами; если одно и то же место поменяли и мы, и он, остаётся его значение,
 //    а сайт показывает, где это было;
 //  - «Отправить» записывает файл в репозиторий коммитом от имени дизайнера (его ключ GitHub с
-//    правом записи в этот репозиторий хранится только в его браузере); «Скачать» отдаёт файл.
+//    правом записи в этот репозиторий хранится только в его браузере).
 (() => {
   'use strict';
 
@@ -193,22 +193,11 @@
     }
     if (path === '/api/legacy-loot') return Promise.resolve(reply('null'));
     if (path.startsWith('/api/legacy-loot/retire')) return Promise.resolve(reply({ ok: true }));
-    if (path.startsWith('/api/reveal')) { download(); return Promise.resolve(reply({ ok: true })); }
+    if (path.startsWith('/api/reveal')) return Promise.resolve(reply({ ok: true }));
     return realFetch(input, init);
   };
 
   // ---- кнопки -----------------------------------------------------------------
-
-  function download() {
-    const text = current;
-    if (!text) return;
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' }));
-    a.download = FILE;
-    document.body.append(a);
-    a.click();
-    a.remove();
-  }
 
   function siteToast(text) {
     const t = document.getElementById('toast');
@@ -278,10 +267,9 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     const reveal = document.getElementById('revealBtn');
-    if (reveal) {
-      reveal.textContent = 'Скачать';
-      reveal.title = 'Скачать balance_overrides.gml';
-    }
+    // Кнопка «Mod file» локального редактора на сайте не нужна (просьба пользователя: только
+    // «Отправить»). Прячется, а не удаляется: app.js уже повесил на неё обработчик.
+    if (reveal) reveal.hidden = true;
     const b = document.createElement('button');
     b.id = 'siteSend';
     b.className = 'btn';
