@@ -18,7 +18,64 @@ const BAL_TABLES = [
   { route: 'items', name: 'table_items_stats', title: 'Items', noun: 'item' },
   { route: 'chests', name: 'table_drops', title: 'Chests', noun: 'chest' },
   { route: 'spawns', name: 'table_dungeons_spawn', title: 'Spawn groups', noun: 'spawn group' },
+  // Рецепты (04.12.2026): одна вкладка, две таблицы игры - готовка и мастерство.
+  { route: 'recipes', name: 'table_recipes_cook', title: 'Recipes', noun: 'recipe', tab: 'recipes', sub: 'Cooking' },
+  { route: 'schematics', name: 'table_recipes_craft', title: 'Recipes', noun: 'recipe', tab: 'recipes', sub: 'Crafting' },
 ];
+// The nav tab a route lights up (app.js, setActiveTab).
+window.TAB_OF = { schematics: 'recipes' };
+
+/* Recipes. The game reads both tables at start into maps by column name and builds every
+ * text from them: the recipe item's hover lists Recipe1..6 by the items' own names
+ * (scr_crafting_recipe_get_components_data), the crafting window checks the same cells
+ * (scr_crafting_recipe_components_check). So an edited recipe needs no text of its own.
+ * A component cell is "-" (no component) or alternatives joined by ", " - the game splits on
+ * exactly ", ", so the editor writes them that way. An alternative is an item id, a category
+ * of items (vegetable, meat...) or a mark a mod item carries (rs_bandage_worn). */
+const RECIPE_TABLES = ['table_recipes_cook', 'table_recipes_craft'];
+const isRecipeCol = (name, col) => RECIPE_TABLES.includes(name) && (/^Recipe\d+$/.test(col) || col === 'ADDITIVES');
+function normalizeRecipeCell(name, col, value) {
+  if (!isRecipeCol(name, col)) return value;
+  const v = String(value).trim();
+  if (col === 'ADDITIVES' && /^[VXvx]$/.test(v)) return v.toUpperCase();
+  const parts = v.split(',').map((x) => x.trim()).filter((x) => x && x !== '-');
+  return parts.length ? parts.join(', ') : '-';
+}
+let recipeKnown = null;
+function recipeTokens() {
+  if (recipeKnown) return recipeKnown;
+  const k = recipeKnown = new Set(['rs_bandage_worn']);
+  const it = B.t.table_items_stats;
+  if (it) {
+    for (const key of it.index.keys()) k.add(key);
+    for (const col of ['Cat', 'Subcat', 'tags']) {
+      const i = it.colIndex.get(col);
+      if (i !== undefined) for (const r of it.rows) for (const x of String(r[i] || '').split(',')) if (x.trim()) k.add(x.trim());
+    }
+  }
+  for (const n of ['table_weapons', 'table_armor']) if (B.t[n]) for (const key of B.t[n].index.keys()) k.add(key);
+  for (const n of RECIPE_TABLES) {
+    const t = B.t[n];
+    if (!t) continue;
+    for (const [c, i] of t.colIndex) if (isRecipeCol(n, c)) for (const r of t.rows) if (r[0]) for (const x of String(r[i] || '').split(',')) k.add(x.trim());
+  }
+  return k;
+}
+// What a component cell reads as: the game's names of its alternatives, and the ones the game
+// would not find (shown in red: such a slot can never be filled).
+function recipeCellInfo(name, col, value) {
+  if (!isRecipeCol(name, col) || !value || value === '-' || /^[VX]$/.test(value)) return null;
+  const known = recipeTokens();
+  const lang = typeof C !== 'undefined' ? C.lang : 'ru';
+  const names = B.names.table_items_stats || {};
+  const out = [], bad = [];
+  for (const x of value.split(',').map((y) => y.trim()).filter(Boolean)) {
+    const n = names[x];
+    out.push(n ? (n[lang] || n.en || n.ru) + ' (' + x + ')' : x);
+    if (!known.has(x)) bad.push(x);
+  }
+  return { title: out.join(' / ') + (bad.length ? '\nNot in the game: ' + bad.join(', ') : ''), bad: bad.length > 0 };
+}
 
 // Column groups are the game's own: an empty header cell separates them. A group is
 // named after its first column, so a group a game update adds still gets a label.
@@ -42,6 +99,8 @@ const GROUP_NAMES_BY_TABLE = {
     Physical_Resistance: 'Resistances', Nausea_Chance: 'Nausea & poisoning', sling_ammo: 'Ammo & liquids',
     purse: 'Flags & tags',
   },
+  table_recipes_cook: { CAT: 'Recipe' },
+  table_recipes_craft: { CAT: 'Recipe' },
 };
 // Which groups a table opens with.
 const DEFAULT_GROUPS = {
@@ -51,6 +110,8 @@ const DEFAULT_GROUPS = {
   table_items_stats: ['Identity', 'Food', 'Hunger', 'Flags & tags'],
   table_drops: ['Tier & slot 1', 'Slot 2', 'Slot 3', 'Equipment 1', 'Equipment 2'],
   table_dungeons_spawn: ['Group'],
+  table_recipes_cook: ['Recipe'],
+  table_recipes_craft: ['Recipe'],
 };
 
 const B = {
@@ -171,7 +232,8 @@ function normalizeDoc(doc) {
 const DC_TABLES = ['table_mobs_stats', 'table_drops', 'table_items_stats'];
 // Общие для обоих режимов: оружие и броня с 26.11.2026, группы спавна с 04.12.2026 (просьба
 // пользователя: одни и те же пачки в обычной игре и в «Подземельях»).
-const SHARED_TABLES = ['table_weapons', 'table_armor', 'table_dungeons_spawn'];
+// Рецепты - общие с самого начала (04.12.2026).
+const SHARED_TABLES = ['table_weapons', 'table_armor', 'table_dungeons_spawn', 'table_recipes_cook', 'table_recipes_craft'];
 B.mode = (() => { try { return localStorage.getItem('bal.mode') === 'dc' ? 'dc' : 'normal'; } catch { return 'normal'; } })();
 
 const isDc = (name) => B.mode === 'dc' && DC_TABLES.includes(name);
@@ -274,6 +336,7 @@ function cellState(name, key, col) {
 
 function setValue(name, key, col, value) {
   value = String(value ?? '').replace(/;/g, ',');   // a ";" would split the row
+  value = normalizeRecipeCell(name, col, value);
   const td = tdoc(edoc(name), name, true);
   const added = addedRow(edoc(name), name, key);
   if (added) {
@@ -505,7 +568,7 @@ function rowState(name, key) {
 // The game's name of a row, in the cards' language. A new row of the mod has none of its
 // own; one made by Duplicate shows the original's.
 function rowNames(name, key) {
-  const names = B.names[name];
+  const names = B.names[ICONS_FROM[name] || name];
   if (!names) return null;
   if (names[key]) return names[key];
   const a = addedRow(edoc(name), name, key);
@@ -519,8 +582,11 @@ function rowName(name, key) {
   return n[lang] || n.en || n.ru || '';
 }
 
+// A recipe's row is the item it makes: its picture and name are the item's.
+const ICONS_FROM = { table_recipes_cook: 'table_items_stats', table_recipes_craft: 'table_items_stats' };
+
 function iconOf(name, key) {
-  const icons = B.icons[name] || {};
+  const icons = B.icons[ICONS_FROM[name] || name] || {};
   const ic = icons[key];
   return typeof ic === 'string' ? { i: ic } : ic || null;
 }
@@ -529,7 +595,7 @@ function iconOf(name, key) {
 // their box is wide and short; mobs and armour are upright.
 function thumbBox(name, big) {
   if (name === 'table_weapons') return big ? [228, 84] : [116, 38];
-  if (name === 'table_items_stats') return big ? [96, 96] : [40, 40];
+  if (name === 'table_items_stats' || ICONS_FROM[name]) return big ? [96, 96] : [40, 40];
   return big ? [132, 124] : [66, 58];
 }
 
@@ -617,10 +683,12 @@ function renderTable(spec, openKey) {
     try { localStorage.setItem('bal.bigIcons', big.checked ? '1' : '0'); } catch { /* fine */ }
     drawGrid();
   });
-  const hasIcons = Object.keys(B.icons[name] || {}).length > 0;
+  const hasIcons = Object.keys(B.icons[ICONS_FROM[name] || name] || {}).length > 0;
 
   view.append(el('div', { class: 'bal-head' },
     el('h1', { text: spec.title }),
+    spec.tab ? el('div', { class: 'bal-sub' }, ...BAL_TABLES.filter((s) => s.tab === spec.tab).map((s) =>
+      el('a', { href: '#/t/' + s.route, class: s === spec ? 'on' : '', text: s.sub }))) : null,
     sharedNote(name),
     el('div', { class: 'bal-tools' }, search, filter, count,
       hasIcons ? el('label', { class: 'check' }, big, 'Large icons') : null,
@@ -654,7 +722,7 @@ function renderTable(spec, openKey) {
     }
     const keyTitle = t.header[0] || 'id';
     const box = thumbBox(name, bigIcons());
-    const withIcons = Object.keys(B.icons[name] || {}).length > 0;
+    const withIcons = Object.keys(B.icons[ICONS_FROM[name] || name] || {}).length > 0;
     const parts = ['<table class="bal-grid"><thead><tr><th class="bal-key">', esc(keyTitle), '</th>'];
     for (const c of cols) {
       const sorted = v.sort && v.sort.col === c ? (v.sort.dir > 0 ? ' ▲' : ' ▼') : '';
@@ -681,7 +749,10 @@ function renderTable(spec, openKey) {
         rowName(name, r.key) ? '<span class="bal-game-name">' + esc(rowName(name, r.key)) + '</span>' : '', '</span></th>');
       for (const c of cols) {
         const s = cellState(name, r.key, c);
-        parts.push('<td data-col="', esc(c), '"', s ? ' class="' + s + '"' : '', '>', esc(valueOf(name, r.key, c)), '</td>');
+        const val = valueOf(name, r.key, c);
+        const ri = recipeCellInfo(name, c, val);
+        const cls = [s, ri && ri.bad ? 'bad' : ''].filter(Boolean).join(' ');
+        parts.push('<td data-col="', esc(c), '"', cls ? ' class="' + cls + '"' : '', ri ? ' title="' + esc(ri.title) + '"' : '', '>', esc(val), '</td>');
       }
       parts.push('</tr>');
     }
@@ -914,8 +985,11 @@ function editCell(name, td, redraw) {
     done = true;
     if (commit && input.value !== before) setValue(name, key, col, input.value);
     const s = cellState(name, key, col);
-    td.className = s;
-    td.textContent = valueOf(name, key, col);
+    const val = valueOf(name, key, col);
+    const ri = recipeCellInfo(name, col, val);
+    td.className = [s, ri && ri.bad ? 'bad' : ''].filter(Boolean).join(' ');
+    if (ri) td.title = ri.title; else td.removeAttribute('title');
+    td.textContent = val;
     td.dispatchEvent(new CustomEvent('baledited', { bubbles: true }));
     const keyTh = tr.querySelector('th.bal-key');
     const st = rowState(name, key);

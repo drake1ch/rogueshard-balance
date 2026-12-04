@@ -771,3 +771,9 @@ body.mode-dc header { box-shadow: inset 0 -3px 0 #c97b2a; }
 .tr-term .tr-input.wide { width: 360px; }
 .tr-item .tr-input { width: 170px; }
 .bal-shared { color: #c97b2a; font-size: 12px; }
+
+/* Recipes: the Cooking / Crafting switch, a component the game would not find. */
+.bal-sub { display: inline-flex; gap: 2px; margin: 0 12px; vertical-align: middle; }
+.bal-sub a { padding: 3px 10px; border: 1px solid var(--line, #3a3326); border-radius: 4px; color: inherit; text-decoration: none; font-size: 12px; }
+.bal-sub a.on { background: var(--gold, #d4aa50); color: #1a160f; border-color: var(--gold, #d4aa50); }
+.bal-grid td.bad { color: #e0604a; text-decoration: underline wavy #e0604a; }

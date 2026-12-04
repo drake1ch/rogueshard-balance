@@ -185,7 +185,8 @@ window.addEventListener('hashchange', route);
 
 function setActiveTab(hash) {
   const m = hash.match(/^#\/(?:t|table)\/([a-z]+)/);
-  const tab = m ? m[1] : hash.startsWith('#/rooms') ? 'rooms' : hash.startsWith('#/traders') ? 'traders' : 'mobs';
+  const tab0 = m ? m[1] : hash.startsWith('#/rooms') ? 'rooms' : hash.startsWith('#/traders') ? 'traders' : 'mobs';
+  const tab = (window.TAB_OF || {})[tab0] || tab0;
   for (const a of document.querySelectorAll('#tabs a')) a.classList.toggle('on', a.dataset.tab === tab);
 }
 
