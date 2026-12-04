@@ -122,7 +122,7 @@ function mergeSharedTables() {
   }
   if (!merged.length) return;
   balanceSave();
-  setTimeout(() => toast('Weapons and armour are shared by both modes now: the Dungeons edits of ' + merged.join(', ') + ' moved into them'), 0);
+  setTimeout(() => toast('Shared by both modes now: the Dungeons edits of ' + merged.join(', ') + ' moved into the shared tables'), 0);
 }
 
 // A line under a shared table's title while the switch is on Dungeons.
@@ -168,8 +168,10 @@ function normalizeDoc(doc) {
  * into the shared section when the file is opened (mergeSharedTables, the mode's value wins:
  * it was the newer edit). Items stay split: the mode's item edits are its own. */
 
-const DC_TABLES = ['table_mobs_stats', 'table_drops', 'table_items_stats', 'table_dungeons_spawn'];
-const SHARED_TABLES = ['table_weapons', 'table_armor'];
+const DC_TABLES = ['table_mobs_stats', 'table_drops', 'table_items_stats'];
+// Общие для обоих режимов: оружие и броня с 26.11.2026, группы спавна с 04.12.2026 (просьба
+// пользователя: одни и те же пачки в обычной игре и в «Подземельях»).
+const SHARED_TABLES = ['table_weapons', 'table_armor', 'table_dungeons_spawn'];
 B.mode = (() => { try { return localStorage.getItem('bal.mode') === 'dc' ? 'dc' : 'normal'; } catch { return 'normal'; } })();
 
 const isDc = (name) => B.mode === 'dc' && DC_TABLES.includes(name);
@@ -700,12 +702,192 @@ function renderTable(spec, openKey) {
       openRow(spec, k, drawGrid);
       return;
     }
-    const td = e.target.closest('tbody td[data-col]');
-    if (td) editCell(name, td, drawGrid);
   });
+  gridSelection(name, wrap, drawGrid);
 
   drawGrid();
   if (openKey) openRow(spec, openKey, drawGrid);
+}
+
+/* ------------------------------------------------------------------ selection */
+
+// Выделение и копирование, как в таблицах (просьба дизайнера, 04.12.2026): щелчок выделяет
+// клетку, протяжка или Shift+щелчок - диапазон, стрелки двигают (с Shift - растягивают).
+// Двойной щелчок, Enter, F2 или ввод с клавиатуры - правка клетки. Ctrl+C копирует диапазон
+// текстом с табуляциями (вставляется в Excel и Google Таблицы), Ctrl+V вставляет такой текст
+// от верхнего левого угла выделения, а одно значение - во все выделенные клетки. Delete
+// возвращает выделенным клеткам значение игры. Ctrl+Z отменяет последнюю правку или вставку.
+// Строки и столбцы - те, что видны сейчас (поиск, фильтр, группы столбцов, сортировка).
+const balUndo = [];
+
+function gridSelection(name, wrap, redraw) {
+  let sel = null;        // { r0, c0, r1, c1 } - концы диапазона, индексы видимых строк и столбцов
+  let dragging = false;
+  const keys = () => B.visibleKeys || [];
+  const cols = () => visibleColumns(name);
+  const cellAt = (r, c) => {
+    const k = keys()[r], col = cols()[c];
+    if (k === undefined || col === undefined) return null;
+    return wrap.querySelector(`tr[data-key="${CSS.escape(k)}"] td[data-col="${CSS.escape(col)}"]`);
+  };
+  const posOf = (td) => {
+    const r = keys().indexOf(td.parentElement.dataset.key);
+    const c = cols().indexOf(td.dataset.col);
+    return r < 0 || c < 0 ? null : { r, c };
+  };
+  const box = () => sel && ({
+    top: Math.min(sel.r0, sel.r1), bottom: Math.max(sel.r0, sel.r1),
+    left: Math.min(sel.c0, sel.c1), right: Math.max(sel.c0, sel.c1),
+  });
+  function paint() {
+    for (const td of wrap.querySelectorAll('td.sel, td.sel-focus')) td.classList.remove('sel', 'sel-focus');
+    const b = box();
+    if (!b) return;
+    for (let r = b.top; r <= b.bottom; r++)
+      for (let c = b.left; c <= b.right; c++) { const td = cellAt(r, c); if (td) td.classList.add('sel'); }
+    const f = cellAt(sel.r1, sel.c1);
+    if (f) { f.classList.add('sel-focus'); f.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+  }
+  const active = () => document.body.contains(wrap) && sel && !wrap.querySelector('.bal-input')
+    && !document.activeElement?.matches('input, textarea, select');
+
+  // Перерисовка сетки (поиск, фильтр, правка) стирает классы: вернуть.
+  new MutationObserver(() => { if (sel) paint(); }).observe(wrap, { childList: true });
+
+  wrap.addEventListener('mousedown', (e) => {
+    const td = e.target.closest('tbody td[data-col]');
+    if (!td || e.button !== 0 || td.querySelector('.bal-input')) return;
+    const p = posOf(td);
+    if (!p) return;
+    e.preventDefault();
+    if (document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
+    if (e.shiftKey && sel) { sel.r1 = p.r; sel.c1 = p.c; }
+    else sel = { r0: p.r, c0: p.c, r1: p.r, c1: p.c };
+    dragging = true;
+    paint();
+  });
+  wrap.addEventListener('mouseover', (e) => {
+    if (!dragging) return;
+    const td = e.target.closest('tbody td[data-col]');
+    const p = td && posOf(td);
+    if (!p || (p.r === sel.r1 && p.c === sel.c1)) return;
+    sel.r1 = p.r; sel.c1 = p.c;
+    paint();
+  });
+  document.addEventListener('mouseup', () => { dragging = false; });
+  wrap.addEventListener('dblclick', (e) => {
+    const td = e.target.closest('tbody td[data-col]');
+    if (td && !td.querySelector('.bal-input')) editCell(name, td, redraw);
+  });
+  wrap.addEventListener('baledited', (e) => {
+    const p = posOf(e.target);
+    if (p) { sel = { r0: p.r, c0: p.c, r1: p.r, c1: p.c }; requestAnimationFrame(paint); }
+  });
+
+  function apply(changes) {
+    // changes: [{ key, col, value }]; одна запись отмены на всю пачку
+    const undo = [];
+    for (const ch of changes) {
+      const before = valueOf(name, ch.key, ch.col);
+      const value = String(ch.value ?? '').replace(/;/g, ',');
+      if (before === value) continue;
+      undo.push({ key: ch.key, col: ch.col, value: before });
+      setValue(name, ch.key, ch.col, value);
+    }
+    if (undo.length) { balUndo.push({ name, changes: undo }); if (balUndo.length > 100) balUndo.shift(); }
+    redraw();
+    return undo.length;
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (!active()) return;
+    const ctrl = e.ctrlKey || e.metaKey;
+    const n = keys().length, m = cols().length;
+    const move = (dr, dc) => {
+      e.preventDefault();
+      const r = Math.max(0, Math.min(n - 1, sel.r1 + dr)), c = Math.max(0, Math.min(m - 1, sel.c1 + dc));
+      if (e.shiftKey) { sel.r1 = r; sel.c1 = c; } else sel = { r0: r, c0: c, r1: r, c1: c };
+      paint();
+    };
+    if (e.key === 'ArrowDown') return move(1, 0);
+    if (e.key === 'ArrowUp') return move(-1, 0);
+    if (e.key === 'ArrowRight') return move(0, 1);
+    if (e.key === 'ArrowLeft') return move(0, -1);
+    if (e.key === 'Tab') return move(0, e.shiftKey ? -1 : 1);
+    if (ctrl && (e.key === 'z' || e.key === 'Z' || e.key === 'я' || e.key === 'Я')) {
+      e.preventDefault();
+      const last = balUndo.pop();
+      if (!last) return;
+      for (const ch of last.changes) setValue(last.name, ch.key, ch.col, ch.value);
+      redraw();
+      toast('Undone: ' + last.changes.length + (last.changes.length === 1 ? ' cell' : ' cells'));
+      return;
+    }
+    if (ctrl && (e.key === 'a' || e.key === 'A' || e.key === 'ф' || e.key === 'Ф')) {
+      e.preventDefault();
+      sel = { r0: 0, c0: 0, r1: n - 1, c1: m - 1 };
+      paint();
+      return;
+    }
+    if (ctrl || e.altKey) return;
+    if (e.key === 'Delete' || e.key === 'Backspace') {
+      e.preventDefault();
+      const b = box(), changes = [];
+      for (let r = b.top; r <= b.bottom; r++)
+        for (let c = b.left; c <= b.right; c++) changes.push({ key: keys()[r], col: cols()[c], value: vanillaValue(name, keys()[r], cols()[c]) });
+      const k = apply(changes);
+      if (k) toast('Reset to the game: ' + k + (k === 1 ? ' cell' : ' cells') + ' (Ctrl+Z to undo)');
+      return;
+    }
+    const f = cellAt(sel.r1, sel.c1);
+    if (!f) return;
+    if (e.key === 'Enter' || e.key === 'F2') { e.preventDefault(); sel = { r0: sel.r1, c0: sel.c1, r1: sel.r1, c1: sel.c1 }; editCell(name, f, redraw); return; }
+    if (e.key.length === 1) {
+      // Начать печатать - правка клетки с этого символа, как в таблицах.
+      e.preventDefault();
+      sel = { r0: sel.r1, c0: sel.c1, r1: sel.r1, c1: sel.c1 };
+      editCell(name, f, redraw);
+      const input = f.querySelector('.bal-input');
+      if (input) { input.value = e.key; input.setSelectionRange(1, 1); }
+    }
+  });
+
+  document.addEventListener('copy', (e) => {
+    if (!active()) return;
+    const b = box(), lines = [];
+    for (let r = b.top; r <= b.bottom; r++) {
+      const row = [];
+      for (let c = b.left; c <= b.right; c++) row.push(valueOf(name, keys()[r], cols()[c]));
+      lines.push(row.join('\t'));
+    }
+    e.clipboardData.setData('text/plain', lines.join('\r\n'));
+    e.preventDefault();
+    const cells = (b.bottom - b.top + 1) * (b.right - b.left + 1);
+    toast('Copied ' + cells + (cells === 1 ? ' cell' : ' cells'));
+  });
+
+  document.addEventListener('paste', (e) => {
+    if (!active()) return;
+    const text = (e.clipboardData && e.clipboardData.getData('text/plain')) || '';
+    e.preventDefault();
+    const grid = text.replace(/\r/g, '').replace(/\n$/, '').split('\n').map((l) => l.split('\t'));
+    if (!grid.length) return;
+    const b = box(), changes = [];
+    if (grid.length === 1 && grid[0].length === 1) {
+      // Одно значение - во все выделенные клетки.
+      for (let r = b.top; r <= b.bottom; r++)
+        for (let c = b.left; c <= b.right; c++) changes.push({ key: keys()[r], col: cols()[c], value: grid[0][0] });
+    } else {
+      for (let i = 0; i < grid.length; i++)
+        for (let j = 0; j < grid[i].length; j++) {
+          const r = b.top + i, c = b.left + j;
+          if (r < keys().length && c < cols().length) changes.push({ key: keys()[r], col: cols()[c], value: grid[i][j] });
+        }
+      sel = { r0: b.top, c0: b.left, r1: Math.min(keys().length - 1, b.top + grid.length - 1), c1: Math.min(cols().length - 1, b.left + Math.max(...grid.map((l) => l.length)) - 1) };
+    }
+    const k = apply(changes);
+    toast('Pasted ' + k + (k === 1 ? ' cell' : ' cells') + (k ? ' (Ctrl+Z to undo)' : ''));
+  });
 }
 
 function editCell(name, td, redraw) {
@@ -734,6 +916,7 @@ function editCell(name, td, redraw) {
     const s = cellState(name, key, col);
     td.className = s;
     td.textContent = valueOf(name, key, col);
+    td.dispatchEvent(new CustomEvent('baledited', { bubbles: true }));
     const keyTh = tr.querySelector('th.bal-key');
     const st = rowState(name, key);
     keyTh.className = 'bal-key' + (st.mod ? ' mod' : '');

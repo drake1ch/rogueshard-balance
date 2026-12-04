@@ -423,6 +423,9 @@ img.sm { image-rendering: auto; }
 .bal-grid tbody th.bal-key.mod { box-shadow: inset 3px 0 0 var(--blue); }
 .bal-grid td { cursor: text; min-width: 46px; max-width: 300px; overflow: hidden; text-overflow: ellipsis; }
 .bal-grid td:hover { background: #262119; }
+.bal-grid td { user-select: none; }
+.bal-grid td.sel { background: rgba(212,170,80,.22); box-shadow: inset 0 0 0 1px rgba(212,170,80,.45); }
+.bal-grid td.sel-focus { box-shadow: inset 0 0 0 2px var(--gold, #d4aa50); }
 .bal-grid td.mod { background: rgba(91,127,166,.2); }
 .bal-grid tr.removed th, .bal-grid tr.removed td { opacity: .45; text-decoration: line-through; }
 .bal-grid tr.bal-label td {
