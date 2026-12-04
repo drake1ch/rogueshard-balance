@@ -93,7 +93,8 @@
 
   // Последний коммит ветки и файл в нём (по номеру коммита: CDN не отдаст старую копию).
   async function remoteFile() {
-    const head = await gh(`/repos/${REPO}/commits/${BRANCH}`);
+    // Метка времени в адресе: без неё CDN GitHub отдаёт ответ до минуты старым.
+    const head = await gh(`/repos/${REPO}/commits/${BRANCH}?t=${Date.now()}`);
     const r = await realFetch(`https://raw.githubusercontent.com/${REPO}/${head.sha}/${FILE}`, { cache: 'no-store' });
     if (!r.ok) throw new Error('файл баланса не скачался: ' + r.status);
     return { text: await r.text(), commit: head.sha, tree: head.commit.tree.sha };
