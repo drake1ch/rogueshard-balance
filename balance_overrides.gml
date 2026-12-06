@@ -2559,31 +2559,23 @@
       "matter": "bones",
       "VIS": "7",
       "XP": "40",
-      "HP": "75",
-      "MP": "50",
-      "Hit_Chance": "74",
+      "HP": "65",
+      "MP": "40",
+      "Hit_Chance": "69",
       "EVS": "-10",
-      "PRR": "10",
-      "Block_Power": "16",
-      "Block_Recovery": "10",
-      "Crit_Avoid": "5",
-      "CRT": "4",
-      "CTA": "3",
-      "FMB": "30",
+      "FMB": "33",
       "MP_Restoration": "5",
       "Cooldown_Reduction": "33",
-      "Knockback_Resistance": "10",
-      "Stun_Resistance": "20",
       "Pain_Resistance": "100",
       "Bleeding_Immunity": "1",
-      "Daze_Chance": "20",
+      "Daze_Chance": "5",
       "STR k": "0.3",
       "AGL k": "0.15",
       "Vitality k": "0.2",
       "PRC k": "0.1",
       "WIL k": "0.1",
       "Checksum": "0.9",
-      "STR": "18",
+      "STR": "13",
       "AGL": "9",
       "Vitality": "12",
       "PRC": "6",
@@ -2594,17 +2586,14 @@
       "Right_Leg": "1",
       "Left_Hand": "1",
       "Right_Hand": "1",
-      "IP": "85",
+      "IP": "75",
       "Morale": "0",
-      "Bodypart_Damage": "5",
-      "Armor_Piercing": "15",
-      "Total Damage": "18",
-      "Blunt_Damage": "18",
+      "Armor_Piercing": "5",
+      "Total Damage": "14",
+      "Blunt_Damage": "13",
       "Unholy_Damage": "1",
-      "Physical_Resistance": "5",
       "Unholy_Resistance": "100",
       "Sacred_Resistance": "-50",
-      "canBlock": "1",
       "night_vision": "1",
       "Swimming_Cost": "1",
       "is_hostile": "1"
@@ -2626,32 +2615,24 @@
       "size": "medium",
       "matter": "bones",
       "VIS": "7",
-      "XP": "40",
-      "HP": "75",
-      "MP": "50",
-      "Hit_Chance": "74",
+      "XP": "25",
+      "HP": "65",
+      "MP": "40",
+      "Hit_Chance": "69",
       "EVS": "-10",
-      "PRR": "10",
-      "Block_Power": "16",
-      "Block_Recovery": "10",
-      "Crit_Avoid": "5",
-      "CRT": "4",
-      "CTA": "5",
-      "FMB": "28",
+      "FMB": "33",
       "MP_Restoration": "5",
       "Cooldown_Reduction": "33",
-      "Knockback_Resistance": "10",
-      "Stun_Resistance": "20",
       "Pain_Resistance": "100",
       "Bleeding_Immunity": "1",
-      "Bleeding_Chance": "20",
+      "Bleeding_Chance": "5",
       "STR k": "0.3",
       "AGL k": "0.15",
       "Vitality k": "0.2",
       "PRC k": "0.1",
       "WIL k": "0.1",
       "Checksum": "0.9",
-      "STR": "18",
+      "STR": "13",
       "AGL": "9",
       "Vitality": "12",
       "PRC": "6",
@@ -2662,17 +2643,13 @@
       "Right_Leg": "1",
       "Left_Hand": "1",
       "Right_Hand": "1",
-      "IP": "85",
+      "IP": "75",
       "Morale": "0",
-      "Bodypart_Damage": "5",
-      "Armor_Piercing": "5",
-      "Total Damage": "18",
-      "Slashing_Damage": "18",
+      "Total Damage": "14",
+      "Slashing_Damage": "13",
       "Unholy_Damage": "1",
-      "Physical_Resistance": "5",
       "Unholy_Resistance": "100",
       "Sacred_Resistance": "-50",
-      "canBlock": "1",
       "night_vision": "1",
       "Swimming_Cost": "1",
       "is_hostile": "1"
@@ -2694,33 +2671,24 @@
       "size": "medium",
       "matter": "bones",
       "VIS": "7",
-      "XP": "40",
-      "HP": "75",
-      "MP": "50",
-      "Hit_Chance": "74",
+      "XP": "25",
+      "HP": "65",
+      "MP": "40",
+      "Hit_Chance": "69",
       "EVS": "-10",
-      "PRR": "10",
-      "Block_Power": "16",
-      "Block_Recovery": "10",
-      "Crit_Avoid": "5",
-      "CRT": "4",
       "CRTD": "10",
-      "CTA": "3",
-      "FMB": "32",
+      "FMB": "33",
       "MP_Restoration": "5",
       "Cooldown_Reduction": "33",
-      "Knockback_Resistance": "10",
-      "Stun_Resistance": "20",
       "Pain_Resistance": "100",
       "Bleeding_Immunity": "1",
-      "Stagger_Chance": "20",
       "STR k": "0.3",
       "AGL k": "0.15",
       "Vitality k": "0.2",
       "PRC k": "0.1",
       "WIL k": "0.1",
       "Checksum": "0.9",
-      "STR": "18",
+      "STR": "13",
       "AGL": "9",
       "Vitality": "12",
       "PRC": "6",
@@ -2731,17 +2699,15 @@
       "Right_Leg": "1",
       "Left_Hand": "1",
       "Right_Hand": "1",
-      "IP": "85",
+      "IP": "75",
       "Morale": "0",
-      "Bodypart_Damage": "15",
-      "Armor_Piercing": "10",
-      "Total Damage": "19",
-      "Slashing_Damage": "19",
+      "Bodypart_Damage": "10",
+      "Armor_Piercing": "5",
+      "Total Damage": "14",
+      "Slashing_Damage": "13",
       "Unholy_Damage": "1",
-      "Physical_Resistance": "5",
       "Unholy_Resistance": "100",
       "Sacred_Resistance": "-50",
-      "canBlock": "1",
       "night_vision": "1",
       "Swimming_Cost": "1",
       "is_hostile": "1"
@@ -14391,135 +14357,6 @@
     ]
    }
   },
-  "game_rooms": {
-   "r_Banditfortress04entersteppe": {
-    "removed": [
-     "id_131082",
-     "id_131081"
-    ]
-   },
-   "r_Banditfortress05entersteppe": {
-    "moved": {
-     "id_176540": [
-      1092,
-      1222
-     ],
-     "id_176548": [
-      1196,
-      1092
-     ],
-     "id_176541": [
-      1274,
-      1170
-     ]
-    },
-    "removed": [
-     "id_176542",
-     "id_176543",
-     "id_176549",
-     "id_176544",
-     "id_176545",
-     "id_176546",
-     "id_176547"
-    ]
-   },
-   "r_Banditfortress02entermid": {
-    "added": [
-     {
-      "name": "inst_RS_DE41C08C",
-      "obj": "o_mob_dungeon_entrance_spawner",
-      "x": 1248,
-      "y": 1144,
-      "layer": "Mobs"
-     },
-     {
-      "name": "inst_RS_E8DF029D",
-      "obj": "o_mob_dungeon_entrance_spawner",
-      "x": 1170,
-      "y": 1092,
-      "layer": "Mobs"
-     }
-    ]
-   },
-   "r_Banditfortress02enterpine": {
-    "added": [
-     {
-      "name": "inst_RS_C004A93C",
-      "obj": "o_mob_dungeon_entrance_spawner",
-      "x": 1144,
-      "y": 1118,
-      "layer": "Mobs"
-     },
-     {
-      "name": "inst_RS_2653437A",
-      "obj": "o_mob_dungeon_entrance_spawner",
-      "x": 1248,
-      "y": 1118,
-      "layer": "Mobs"
-     }
-    ]
-   },
-   "r_Banditfortress01enterpine": {
-    "moved": {
-     "id_305632": [
-      1066,
-      1196
-     ],
-     "id_305629": [
-      1118,
-      1170
-     ]
-    },
-    "removed": [
-     "id_305633",
-     "id_305638",
-     "id_305636",
-     "id_305637",
-     "id_305635",
-     "id_305634"
-    ]
-   },
-   "r_Banditfortress07entermid": {
-    "moved": {
-     "id_306248": [
-      1222,
-      1092
-     ],
-     "id_306250": [
-      1170,
-      1014
-     ],
-     "id_306251": [
-      1040,
-      1092
-     ]
-    },
-    "removed": [
-     "id_306249",
-     "id_306246"
-    ]
-   },
-   "r_Banditfortress07enterpine": {
-    "moved": {
-     "id_306635": [
-      1222,
-      1092
-     ],
-     "id_306636": [
-      1196,
-      1040
-     ],
-     "id_306637": [
-      1092,
-      1066
-     ]
-    },
-    "removed": [
-     "id_306632",
-     "id_306634"
-    ]
-   }
-  },
   "scr_preset_caves": {
    "r_prcav_spiders_enter01": {
     "removed": [
@@ -15686,6 +15523,12 @@
     ]
    },
    "o_npc_alchemist_brynn": {
+    "create": {
+     "gold": [
+      3000,
+      3500
+     ]
+    },
     "stock": [
      {
       "t": "inherited"
@@ -16262,13 +16105,6 @@
         ]
        },
        {
-        "i": "o_inv_repkit",
-        "n": [
-         1,
-         1
-        ]
-       },
-       {
         "i": "o_inv_craftkit",
         "n": [
          1,
@@ -16360,13 +16196,6 @@
         ]
        },
        {
-        "i": "o_inv_recipe_repkit",
-        "n": [
-         1,
-         1
-        ]
-       },
-       {
         "i": "o_inv_recipe_smokebomb",
         "n": [
          1,
@@ -16397,15 +16226,15 @@
        {
         "i": "o_inv_bomb_acid",
         "n": [
-         2,
-         2
+         3,
+         3
         ]
        },
        {
         "i": "o_inv_bomb_fire",
         "n": [
-         2,
-         2
+         3,
+         3
         ]
        },
        {
@@ -18023,6 +17852,84 @@
       "t": "single"
      }
     ]
+   },
+   "o_npc_artisan_tailor01gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_tailor03gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_smith03gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    },
+    "stock": []
+   },
+   "o_npc_artisan_carpenter04gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_tailor02gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_smith04gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_carpenter01gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_carpenter03gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_carpenter02gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_smith02gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
+   },
+   "o_npc_artisan_tailor04gq": {
+    "create": {
+     "settings": {
+      "Repair_Prices_Base": 0.7
+     }
+    }
    }
   },
   "enemies": {
@@ -42394,6 +42301,282 @@
      "goldLooseMax": 0,
      "gml": "",
      "special": ""
+    }
+   ]
+  },
+  "o_skeleton_risen_club": {
+   "rows": [
+    {
+     "kind": "weapon",
+     "chance": 100,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "mace"
+     ],
+     "tierMin": 1,
+     "tierMax": 1,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 5,
+     "durMax": 35,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    },
+    {
+     "kind": "weapon",
+     "chance": 2,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "Ring"
+     ],
+     "tierMin": 1,
+     "tierMax": 2,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 0,
+     "durMax": 0,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    },
+    {
+     "kind": "weapon",
+     "chance": 2,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "Amulet"
+     ],
+     "tierMin": 1,
+     "tierMax": 2,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 0,
+     "durMax": 0,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    }
+   ],
+   "skills": [
+    {
+     "kind": "active",
+     "id": "Armor_Break",
+     "set": 0
+    }
+   ]
+  },
+  "o_skeleton_risen_hatchet": {
+   "skills": [
+    {
+     "kind": "active",
+     "id": "Cut_Through",
+     "set": 0
+    }
+   ],
+   "rows": [
+    {
+     "kind": "weapon",
+     "chance": 100,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "axe"
+     ],
+     "tierMin": 1,
+     "tierMax": 1,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 5,
+     "durMax": 35,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    },
+    {
+     "kind": "weapon",
+     "chance": 2,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "Ring"
+     ],
+     "tierMin": 1,
+     "tierMax": 2,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 0,
+     "durMax": 0,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    },
+    {
+     "kind": "weapon",
+     "chance": 2,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "Amulet"
+     ],
+     "tierMin": 1,
+     "tierMax": 2,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 0,
+     "durMax": 0,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    }
+   ]
+  },
+  "o_skeleton_risen_sickle": {
+   "rows": [
+    {
+     "kind": "weapon",
+     "chance": 2,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "Ring"
+     ],
+     "tierMin": 1,
+     "tierMax": 2,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 0,
+     "durMax": 0,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    },
+    {
+     "kind": "weapon",
+     "chance": 2,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "Amulet"
+     ],
+     "tierMin": 1,
+     "tierMax": 2,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 0,
+     "durMax": 0,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    },
+    {
+     "kind": "weapon",
+     "chance": 100,
+     "chanceMode": "flat",
+     "condition": "",
+     "items": [],
+     "countMin": 1,
+     "countMax": 1,
+     "goldMin": 0,
+     "goldMax": 0,
+     "weaponMode": "random",
+     "weaponName": "",
+     "weaponTypes": [
+      "sword"
+     ],
+     "tierMin": 1,
+     "tierMax": 1,
+     "materials": [],
+     "tags": [],
+     "quality": 0,
+     "durMin": 5,
+     "durMax": 25,
+     "goldLooseMin": 0,
+     "goldLooseMax": 0,
+     "gml": "",
+     "special": ""
+    }
+   ],
+   "skills": [
+    {
+     "kind": "active",
+     "id": "Cleave",
+     "set": 0
     }
    ]
   }
