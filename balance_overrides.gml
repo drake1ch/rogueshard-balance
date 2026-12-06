@@ -14357,6 +14357,163 @@
     ]
    }
   },
+  "game_rooms": {
+   "r_Banditfortress04entersteppe": {
+    "removed": [
+     "id_131082",
+     "id_131081"
+    ]
+   },
+   "r_Banditfortress01entermid": {
+    "moved": {
+     "id_160727": [
+      1014,
+      1118
+     ],
+     "id_160722": [
+      1118,
+      1196
+     ],
+     "id_160724": [
+      1118,
+      1118
+     ],
+     "id_160723": [
+      1040,
+      1170
+     ]
+    },
+    "removed": [
+     "id_160731",
+     "id_160729",
+     "id_160730",
+     "id_160725",
+     "id_160726",
+     "id_160728"
+    ]
+   },
+   "r_Banditfortress05entersteppe": {
+    "moved": {
+     "id_176540": [
+      1092,
+      1222
+     ],
+     "id_176548": [
+      1196,
+      1092
+     ],
+     "id_176541": [
+      1274,
+      1170
+     ]
+    },
+    "removed": [
+     "id_176542",
+     "id_176543",
+     "id_176549",
+     "id_176544",
+     "id_176545",
+     "id_176546",
+     "id_176547"
+    ]
+   },
+   "r_Banditfortress02entermid": {
+    "added": [
+     {
+      "name": "inst_RS_DE41C08C",
+      "obj": "o_mob_dungeon_entrance_spawner",
+      "x": 1248,
+      "y": 1144,
+      "layer": "Mobs"
+     },
+     {
+      "name": "inst_RS_E8DF029D",
+      "obj": "o_mob_dungeon_entrance_spawner",
+      "x": 1170,
+      "y": 1092,
+      "layer": "Mobs"
+     }
+    ]
+   },
+   "r_Banditfortress02enterpine": {
+    "added": [
+     {
+      "name": "inst_RS_C004A93C",
+      "obj": "o_mob_dungeon_entrance_spawner",
+      "x": 1144,
+      "y": 1118,
+      "layer": "Mobs"
+     },
+     {
+      "name": "inst_RS_2653437A",
+      "obj": "o_mob_dungeon_entrance_spawner",
+      "x": 1248,
+      "y": 1118,
+      "layer": "Mobs"
+     }
+    ]
+   },
+   "r_Banditfortress01enterpine": {
+    "moved": {
+     "id_305632": [
+      1066,
+      1196
+     ],
+     "id_305629": [
+      1118,
+      1170
+     ]
+    },
+    "removed": [
+     "id_305633",
+     "id_305638",
+     "id_305636",
+     "id_305637",
+     "id_305635",
+     "id_305634"
+    ]
+   },
+   "r_Banditfortress07entermid": {
+    "moved": {
+     "id_306248": [
+      1222,
+      1092
+     ],
+     "id_306250": [
+      1170,
+      1014
+     ],
+     "id_306251": [
+      1040,
+      1092
+     ]
+    },
+    "removed": [
+     "id_306249",
+     "id_306246"
+    ]
+   },
+   "r_Banditfortress07enterpine": {
+    "moved": {
+     "id_306635": [
+      1222,
+      1092
+     ],
+     "id_306636": [
+      1196,
+      1040
+     ],
+     "id_306637": [
+      1092,
+      1066
+     ]
+    },
+    "removed": [
+     "id_306632",
+     "id_306634"
+    ]
+   }
+  },
   "scr_preset_caves": {
    "r_prcav_spiders_enter01": {
     "removed": [
