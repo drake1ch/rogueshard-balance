@@ -7579,7 +7579,7 @@
      "Tier": "2",
      "Price": "75",
      "Markup": "1.",
-     "MaxDuration": "50",
+     "MaxDuration": "60",
      "EVS": "",
      "FMB": "-2",
      "Hit_Chance": "2",
@@ -7592,7 +7592,7 @@
      "Tier": "2",
      "Price": "100",
      "Markup": "1.",
-     "MaxDuration": "50",
+     "MaxDuration": "60",
      "EVS": "4",
      "CRT": "2",
      "MP_Restoration": "",
@@ -7605,7 +7605,7 @@
     "Hood": {
      "Tier": "3",
      "Price": "650",
-     "MaxDuration": "50",
+     "MaxDuration": "70",
      "DEF": "4",
      "EVS": "6",
      "FMB": "",
@@ -7617,7 +7617,7 @@
     },
     "Hired Blade Cowl": {
      "Price": "100",
-     "MaxDuration": "50",
+     "MaxDuration": "60",
      "DEF": "2",
      "EVS": "4",
      "FMB": "",
@@ -7626,7 +7626,7 @@
     },
     "Forester Hat": {
      "Price": "650",
-     "MaxDuration": "60",
+     "MaxDuration": "70",
      "DEF": "3",
      "EVS": "",
      "FMB": "-4",
@@ -7636,7 +7636,7 @@
     },
     "Mercenary Hat": {
      "Price": "1900",
-     "MaxDuration": "70",
+     "MaxDuration": "80",
      "EVS": "8",
      "FMB": "",
      "CTA": "4",
@@ -7665,7 +7665,7 @@
     "Blademaster Bonnet": {
      "id": "head09",
      "Price": "3750",
-     "MaxDuration": "80",
+     "MaxDuration": "90",
      "PRR": "",
      "EVS": "10",
      "Armor_Piercing": "5",
@@ -7694,7 +7694,6 @@
     "Peasant Cap": {
      "id": "head08",
      "Price": "15",
-     "MaxDuration": "50",
      "DEF": "2",
      "EVS": "",
      "Bleeding_Resistance": "6",
@@ -7705,7 +7704,6 @@
     "Arming Cap": {
      "id": "head09",
      "Price": "300",
-     "MaxDuration": "70",
      "Bleeding_Resistance": "8",
      "Stun_Resistance": "8",
      "Blunt_Resistance": ""
@@ -7719,7 +7717,6 @@
      "Tier": "2",
      "id": "head11",
      "Price": "400",
-     "MaxDuration": "80",
      "DEF": "5",
      "EVS": "",
      "MP": "-1",
@@ -7731,7 +7728,7 @@
      "Tier": "4",
      "id": "head11",
      "Price": "1900",
-     "MaxDuration": "70",
+     "MaxDuration": "80",
      "EVS": "",
      "Crit_Avoid": "",
      "FMB": "-6",
@@ -7749,7 +7746,7 @@
     "Freeholder Coif": {
      "rarity": "Unique",
      "Price": "3000",
-     "DEF": "9",
+     "DEF": "10",
      "EVS": "6",
      "Hit_Chance": "3",
      "MP_Restoration": "3",
@@ -7758,14 +7755,15 @@
      "Physical_Resistance": "18",
      "Slashing_Resistance": "5",
      "Blunt_Resistance": "5",
-     "tags": "unique"
+     "tags": "unique",
+     "MaxDuration": "150"
     },
     "Closed Coif": {
      "Tier": "3",
      "id": "head12",
      "Price": "800",
-     "MaxDuration": "100",
-     "DEF": "6",
+     "MaxDuration": "125",
+     "DEF": "7",
      "MP": "-1",
      "MP_Restoration": "",
      "Bleeding_Resistance": "13",
@@ -7777,7 +7775,7 @@
      "Tier": "5",
      "id": "head13",
      "Price": "3750",
-     "MaxDuration": "70",
+     "MaxDuration": "90",
      "DEF": "5",
      "EVS": "",
      "Crit_Avoid": "",
@@ -7806,14 +7804,14 @@
      "Bleeding_Resistance": "10",
      "Stun_Resistance": "15",
      "Nature_Resistance": "",
-     "Rending_Resistance": ""
+     "Rending_Resistance": "",
+     "MaxDuration": "100"
     },
     "Knightly Coif": {
      "Tier": "4",
      "id": "head14",
      "Price": "2150",
-     "MaxDuration": "110",
-     "DEF": "8",
+     "DEF": "9",
      "MP": "-2",
      "Stun_Resistance": "16",
      "Physical_Resistance": "16",
@@ -7824,8 +7822,8 @@
      "Tier": "5",
      "id": "head15",
      "Price": "4350",
-     "MaxDuration": "125",
-     "DEF": "10",
+     "MaxDuration": "175",
+     "DEF": "11",
      "EVS": "6",
      "CTA": "2",
      "Bleeding_Resistance": "20",
@@ -7839,7 +7837,7 @@
      "id": "head16",
      "rarity": "Unique",
      "Price": "5500",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "EVS": "7",
      "Crit_Avoid": "5",
      "CTA": "3",
@@ -7848,12 +7846,13 @@
      "Physical_Resistance": "22",
      "Slashing_Resistance": "15",
      "Rending_Resistance": "",
-     "tags": "unique"
+     "tags": "unique",
+     "DEF": "11"
     },
     "Cervellier": {
      "id": "head17",
      "Price": "450",
-     "MaxDuration": "100",
+     "MaxDuration": "125",
      "Fortitude": "1",
      "Bleeding_Resistance": "10",
      "Stun_Resistance": "10",
@@ -7862,7 +7861,7 @@
     "Cone Helmet": {
      "id": "head18",
      "Price": "500",
-     "MaxDuration": "120",
+     "MaxDuration": "150",
      "DEF": "7",
      "Fortitude": "1",
      "Bleeding_Resistance": "10",
@@ -7872,7 +7871,7 @@
     "Skadian Helmet": {
      "id": "head19",
      "Price": "500",
-     "MaxDuration": "110",
+     "MaxDuration": "150",
      "Fortitude": "3",
      "Stun_Resistance": "15",
      "Physical_Resistance": "15"
@@ -7881,7 +7880,7 @@
      "Tier": "3",
      "id": "head20",
      "Price": "1100",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "DEF": "11",
      "Crit_Avoid": "",
      "Fortitude": "2",
@@ -7892,7 +7891,7 @@
     "Mail Cervellier": {
      "id": "head21",
      "Price": "950",
-     "MaxDuration": "130",
+     "MaxDuration": "160",
      "DEF": "10",
      "EVS": "1",
      "Fortitude": "2",
@@ -7907,7 +7906,7 @@
      "Tier": "4",
      "id": "head22",
      "Price": "2350",
-     "MaxDuration": "160",
+     "MaxDuration": "200",
      "DEF": "14",
      "EVS": "1",
      "Crit_Avoid": "",
@@ -7920,7 +7919,7 @@
      "Tier": "4",
      "id": "head23",
      "Price": "2200",
-     "MaxDuration": "150",
+     "MaxDuration": "190",
      "DEF": "13",
      "EVS": "2",
      "Fortitude": "4",
@@ -7932,7 +7931,7 @@
     "Eared Cervellier": {
      "id": "head24",
      "Price": "1000",
-     "MaxDuration": "130",
+     "MaxDuration": "160",
      "Crit_Avoid": "",
      "Fortitude": "7",
      "Bleeding_Resistance": "15",
@@ -7946,7 +7945,7 @@
      "id": "head26",
      "rarity": "Unique",
      "Price": "5500",
-     "MaxDuration": "180",
+     "MaxDuration": "225",
      "DEF": "16",
      "EVS": "3",
      "Crit_Avoid": "5",
@@ -7964,7 +7963,7 @@
      "Tier": "5",
      "id": "head25",
      "Price": "4800",
-     "MaxDuration": "170",
+     "MaxDuration": "225",
      "DEF": "15",
      "EVS": "3",
      "Fortitude": "6",
@@ -7981,12 +7980,13 @@
      "MP": "-5",
      "Bleeding_Resistance": "25",
      "Stun_Resistance": "25",
-     "Physical_Resistance": "25"
+     "Physical_Resistance": "25",
+     "MaxDuration": "225"
     },
     "Pot Helm": {
      "id": "head27",
      "Price": "650",
-     "MaxDuration": "150",
+     "MaxDuration": "175",
      "DEF": "9",
      "Fortitude": "3",
      "MP": "-3",
@@ -7999,7 +7999,7 @@
     "Half Bascinet": {
      "id": "head28",
      "Price": "650",
-     "MaxDuration": "150",
+     "MaxDuration": "175",
      "Fortitude": "3",
      "MP": "-3",
      "Bleeding_Resistance": "15",
@@ -8011,7 +8011,7 @@
      "Tier": "4",
      "id": "head29",
      "Price": "2600",
-     "MaxDuration": "190",
+     "MaxDuration": "225",
      "DEF": "15",
      "Crit_Avoid": "4",
      "Fortitude": "7",
@@ -8027,7 +8027,7 @@
     "Open Bascinet": {
      "id": "head30",
      "Price": "1150",
-     "MaxDuration": "160",
+     "MaxDuration": "200",
      "Crit_Avoid": "2",
      "Fortitude": "5",
      "Bleeding_Resistance": "20",
@@ -8039,7 +8039,7 @@
     "Fjall Helmet": {
      "id": "",
      "Price": "1150",
-     "MaxDuration": "160",
+     "MaxDuration": "200",
      "DEF": "12",
      "PRR": "",
      "Crit_Avoid": "2",
@@ -8055,7 +8055,7 @@
     "Bascinet With Grate": {
      "id": "head31",
      "Price": "2600",
-     "MaxDuration": "190",
+     "MaxDuration": "225",
      "Crit_Avoid": "4",
      "Fortitude": "7",
      "MP": "-5",
@@ -8079,7 +8079,8 @@
      "Physical_Resistance": "25",
      "Slashing_Resistance": "15",
      "Piercing_Resistance": "5",
-     "FMB": "4"
+     "FMB": "4",
+     "MaxDuration": "250"
     },
     "Decorated Barbute": {
      "id": "head33",
@@ -8094,7 +8095,8 @@
      "Physical_Resistance": "25",
      "Magic_Resistance": "15",
      "Slashing_Resistance": "15",
-     "Piercing_Resistance": "10"
+     "Piercing_Resistance": "10",
+     "MaxDuration": "250"
     },
     "Visoreal Cervellier": {
      "id": "head34",
@@ -8113,7 +8115,8 @@
      "Magic_Resistance": "-5",
      "Slashing_Resistance": "5",
      "Rending_Resistance": "5",
-     "FMB": "2"
+     "FMB": "2",
+     "MaxDuration": "225"
     },
     "Open Visoreal Cervellier": {
      "Price": "1400",
@@ -8129,12 +8132,13 @@
      "Fatigue_Gain": "-2",
      "Physical_Resistance": "20",
      "Nature_Resistance": "-5",
-     "Magic_Resistance": "-5"
+     "Magic_Resistance": "-5",
+     "MaxDuration": "225"
     },
     "Below Face Sallet": {
      "id": "head35",
      "Price": "2800",
-     "MaxDuration": "240",
+     "MaxDuration": "275",
      "DEF": "18",
      "Hit_Chance": "",
      "Fortitude": "7",
@@ -8166,7 +8170,8 @@
      "Physical_Resistance": "25",
      "Nature_Resistance": "-5",
      "Magic_Resistance": "-5",
-     "MP": "-10"
+     "MP": "-10",
+     "MaxDuration": "275"
     },
     "Sallet With Visor": {
      "id": "head36",
@@ -8207,7 +8212,7 @@
     "Visoreal Barbute": {
      "id": "head37",
      "Price": "3000",
-     "MaxDuration": "260",
+     "MaxDuration": "275",
      "DEF": "19",
      "Crit_Avoid": "8",
      "Fortitude": "8",
@@ -8227,7 +8232,7 @@
     },
     "Open Visoreal Barbute": {
      "Price": "3000",
-     "MaxDuration": "260",
+     "MaxDuration": "275",
      "DEF": "15",
      "Crit_Avoid": "3",
      "Hit_Chance": "",
@@ -8245,7 +8250,7 @@
      "Tier": "4",
      "id": "head38",
      "Price": "3750",
-     "MaxDuration": "260",
+     "MaxDuration": "275",
      "DEF": "19",
      "Crit_Avoid": "10",
      "Hit_Chance": "",
@@ -8313,7 +8318,8 @@
      "Magic_Resistance": "-8",
      "Slashing_Resistance": "15",
      "Rending_Resistance": "15",
-     "FMB": "4"
+     "FMB": "4",
+     "MaxDuration": "300"
     },
     "Open Gryphon Sallet": {
      "Price": "5700",
@@ -8329,12 +8335,13 @@
      "Fatigue_Gain": "-3",
      "Physical_Resistance": "30",
      "Nature_Resistance": "-8",
-     "Magic_Resistance": "-8"
+     "Magic_Resistance": "-8",
+     "MaxDuration": "300"
     },
     "Luxurious Sallet": {
      "id": "head41",
      "Price": "7500",
-     "MaxDuration": "280",
+     "MaxDuration": "300",
      "DEF": "22",
      "EVS": "",
      "Crit_Avoid": "10",
@@ -8367,7 +8374,8 @@
      "Bleeding_Resistance": "40",
      "Physical_Resistance": "30",
      "Nature_Resistance": "-8",
-     "Magic_Resistance": "-8"
+     "Magic_Resistance": "-8",
+     "MaxDuration": "300"
     },
     "Ceremonial Sentinet": {
      "id": "head42",
@@ -8387,7 +8395,8 @@
      "Slashing_Resistance": "15",
      "Rending_Resistance": "15",
      "Piercing_Resistance": "15",
-     "FMB": "4"
+     "FMB": "4",
+     "MaxDuration": "325"
     },
     "Open Ceremonial Sentinet": {
      "rarity": "Unique",
@@ -8405,12 +8414,13 @@
      "Fatigue_Gain": "-4",
      "Physical_Resistance": "33",
      "Nature_Resistance": "-10",
-     "Magic_Resistance": "-10"
+     "Magic_Resistance": "-10",
+     "MaxDuration": "325"
     },
     "Vagabond Knight Sentinet": {
      "id": "head43",
      "Price": "7500",
-     "MaxDuration": "300",
+     "MaxDuration": "325",
      "DEF": "24",
      "Crit_Avoid": "12",
      "Hit_Chance": "",
@@ -8432,7 +8442,7 @@
     "Open Vagabond Knight Sentinet": {
      "rarity": "Unique",
      "Price": "7500",
-     "MaxDuration": "300",
+     "MaxDuration": "325",
      "DEF": "20",
      "Crit_Avoid": "4",
      "Hit_Chance": "",
@@ -8455,7 +8465,7 @@
      "id": "head44",
      "class": "Medium",
      "Price": "6500",
-     "MaxDuration": "210",
+     "MaxDuration": "250",
      "DEF": "19",
      "PRR": "5",
      "Crit_Avoid": "7",
@@ -8477,7 +8487,7 @@
      "class": "Medium",
      "rarity": "Unique",
      "Price": "6500",
-     "MaxDuration": "210",
+     "MaxDuration": "250",
      "DEF": "15",
      "PRR": "5",
      "Crit_Avoid": "4",
@@ -8495,7 +8505,7 @@
      "id": "head45",
      "class": "Medium",
      "Price": "5100",
-     "MaxDuration": "210",
+     "MaxDuration": "250",
      "DEF": "18",
      "Crit_Avoid": "6",
      "Hit_Chance": "",
@@ -8515,7 +8525,7 @@
      "Tier": "5",
      "class": "Medium",
      "Price": "5100",
-     "MaxDuration": "210",
+     "MaxDuration": "250",
      "DEF": "14",
      "Crit_Avoid": "3",
      "Hit_Chance": "",
@@ -8546,7 +8556,8 @@
      "Slashing_Resistance": "5",
      "fragment_leather01": "",
      "fragment_metal01": "5",
-     "DEF": "22"
+     "DEF": "22",
+     "MaxDuration": "325"
     },
     "Open Hounskull Bascinet": {
      "Price": "3600",
@@ -8562,12 +8573,13 @@
      "Fatigue_Gain": "-5",
      "Physical_Resistance": "35",
      "Nature_Resistance": "-10",
-     "Magic_Resistance": "-10"
+     "Magic_Resistance": "-10",
+     "MaxDuration": "325"
     },
     "Pigfaced Bascinet": {
      "id": "head47",
      "Price": "7000",
-     "MaxDuration": "380",
+     "MaxDuration": "350",
      "Crit_Avoid": "12",
      "FMB": "5",
      "Hit_Chance": "-2",
@@ -8584,7 +8596,7 @@
     },
     "Open Pigfaced Bascinet": {
      "Price": "7000",
-     "MaxDuration": "380",
+     "MaxDuration": "350",
      "DEF": "22",
      "Crit_Avoid": "3",
      "Hit_Chance": "",
@@ -8601,7 +8613,7 @@
     "Grand Bascinet": {
      "id": "head48",
      "Price": "7500",
-     "MaxDuration": "400",
+     "MaxDuration": "350",
      "DEF": "26",
      "Crit_Avoid": "16",
      "FMB": "6",
@@ -8620,7 +8632,7 @@
     },
     "Open Grand Bascinet": {
      "Price": "7500",
-     "MaxDuration": "400",
+     "MaxDuration": "350",
      "DEF": "22",
      "Crit_Avoid": "4",
      "Hit_Chance": "",
@@ -8651,12 +8663,13 @@
      "Physical_Resistance": "30",
      "Nature_Resistance": "-8",
      "Magic_Resistance": "-8",
-     "Hit_Chance": "-1"
+     "Hit_Chance": "-1",
+     "MaxDuration": "275"
     },
     "Topfhelm": {
      "id": "head50",
      "Price": "3400",
-     "MaxDuration": "340",
+     "MaxDuration": "325",
      "DEF": "22",
      "Crit_Avoid": "9",
      "FMB": "4",
@@ -8676,7 +8689,7 @@
     "Joust Topfhelm": {
      "id": "head51",
      "Price": "4500",
-     "MaxDuration": "340",
+     "MaxDuration": "325",
      "DEF": "22",
      "PRR": "3",
      "Block_Power": "5",
@@ -8698,7 +8711,6 @@
     "Radiant Topfhelm": {
      "id": "head52",
      "Price": "8500",
-     "MaxDuration": "400",
      "DEF": "26",
      "FMB": "-4",
      "Hit_Chance": "-2",
@@ -8803,7 +8815,7 @@
     },
     "Fine Shirt": {
      "Price": "150",
-     "MaxDuration": "40",
+     "MaxDuration": "60",
      "DEF": "2",
      "EVS": "15",
      "FMB": "-2",
@@ -8816,7 +8828,7 @@
     },
     "Dirwin Cloak": {
      "Price": "200",
-     "MaxDuration": "50",
+     "MaxDuration": "70",
      "DEF": "2",
      "EVS": "15",
      "FMB": "-2",
@@ -8831,7 +8843,7 @@
     },
     "Velmir Caftan": {
      "Price": "200",
-     "MaxDuration": "50",
+     "MaxDuration": "70",
      "DEF": "2",
      "EVS": "15",
      "FMB": "-2",
@@ -8847,7 +8859,7 @@
     },
     "Merchant Garment": {
      "Price": "900",
-     "MaxDuration": "60",
+     "MaxDuration": "80",
      "DEF": "4",
      "EVS": "20",
      "FMB": "-3",
@@ -8861,7 +8873,7 @@
     "Elven Garment": {
      "Price": "3250",
      "Markup": "1.",
-     "MaxDuration": "70",
+     "MaxDuration": "90",
      "DEF": "5",
      "EVS": "25",
      "FMB": "-4",
@@ -8876,13 +8888,13 @@
     },
     "Leather Vest": {
      "Price": "50",
-     "MaxDuration": "40",
+     "MaxDuration": "75",
      "CTA": "4"
     },
     "Fur Vest": {
      "Tier": "2",
      "Price": "200",
-     "MaxDuration": "70",
+     "MaxDuration": "100",
      "DEF": "4",
      "EVS": "5",
      "CRT": "",
@@ -8894,7 +8906,7 @@
     },
     "Leo Doublet": {
      "Price": "230",
-     "MaxDuration": "70",
+     "MaxDuration": "100",
      "DEF": "4",
      "EVS": "6",
      "CTA": "6",
@@ -8905,7 +8917,7 @@
     },
     "Padded Leather Vest": {
      "Price": "200",
-     "MaxDuration": "70",
+     "MaxDuration": "100",
      "DEF": "4",
      "EVS": "8",
      "CTA": "5",
@@ -8913,7 +8925,7 @@
     },
     "Padded Doublet": {
      "Price": "950",
-     "MaxDuration": "90",
+     "MaxDuration": "125",
      "DEF": "7",
      "EVS": "11",
      "FMB": "",
@@ -8923,7 +8935,7 @@
     },
     "Duelist Doublet": {
      "Price": "3250",
-     "MaxDuration": "110",
+     "MaxDuration": "150",
      "DEF": "9",
      "EVS": "13",
      "CRT": "",
@@ -8935,7 +8947,7 @@
     },
     "Pourpoint": {
      "Price": "2950",
-     "MaxDuration": "120",
+     "MaxDuration": "150",
      "DEF": "9",
      "EVS": "8",
      "Crit_Avoid": "",
@@ -8949,7 +8961,7 @@
     "Skaar Garment": {
      "Tier": "5",
      "Price": "7000",
-     "MaxDuration": "80",
+     "MaxDuration": "100",
      "DEF": "6",
      "EVS": "30",
      "FMB": "-5",
@@ -8967,7 +8979,7 @@
     },
     "Blademaster Doublet": {
      "Price": "7250",
-     "MaxDuration": "130",
+     "MaxDuration": "175",
      "DEF": "11",
      "PRR": "",
      "EVS": "10",
@@ -8982,7 +8994,7 @@
     "Fencer Doublet": {
      "Tier": "3",
      "Price": "950",
-     "MaxDuration": "100",
+     "MaxDuration": "125",
      "DEF": "7",
      "EVS": "6",
      "Weapon_Damage": "",
@@ -8992,7 +9004,7 @@
     },
     "Aristocrat Doublet": {
      "Price": "7250",
-     "MaxDuration": "120",
+     "MaxDuration": "175",
      "DEF": "11",
      "EVS": "15",
      "Crit_Avoid": "",
@@ -9003,7 +9015,7 @@
     },
     "Gambeson": {
      "Price": "350",
-     "MaxDuration": "100",
+     "MaxDuration": "125",
      "DEF": "5",
      "PRR": "3",
      "EVS": "3",
@@ -9013,7 +9025,7 @@
     },
     "Gambeson Magistrate": {
      "Price": "350",
-     "MaxDuration": "100",
+     "MaxDuration": "125",
      "DEF": "5",
      "PRR": "3",
      "EVS": "3",
@@ -9024,7 +9036,7 @@
     "Long Gambeson": {
      "Tier": "4",
      "Price": "3500",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "DEF": "10",
      "PRR": "4",
      "EVS": "8",
@@ -9036,7 +9048,7 @@
     },
     "Vehement Gambeson": {
      "Price": "1000",
-     "MaxDuration": "100",
+     "MaxDuration": "150",
      "DEF": "7",
      "PRR": "3",
      "Abilities_Energy_Cost": "",
@@ -9048,7 +9060,7 @@
     },
     "Sentian Gambeson": {
      "Price": "1150",
-     "MaxDuration": "120",
+     "MaxDuration": "150",
      "DEF": "8",
      "PRR": "5",
      "MP": "-2",
@@ -9057,7 +9069,7 @@
     },
     "Lamellar Quilted Coat": {
      "Price": "3500",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "DEF": "11",
      "PRR": "8",
      "Block_Recovery": "3",
@@ -9071,26 +9083,25 @@
     "Hejmdar Garment": {
      "Tier": "5",
      "Price": "7000",
-     "MaxDuration": "90",
-     "DEF": "6",
+     "MaxDuration": "110",
      "PRR": "",
-     "EVS": "35",
+     "EVS": "30",
      "FMB": "-5",
      "Hit_Chance": "5",
      "CRT": "5",
      "CRTD": "10",
-     "Damage_Received": "-10",
      "Skills_Energy_Cost": "-5",
      "Bleeding_Resistance": "10",
      "Fatigue_Gain": "10",
      "Physical_Resistance": "",
      "Nature_Resistance": "",
      "Magic_Resistance": "",
-     "Frost_Resistance": ""
+     "Frost_Resistance": "",
+     "max_hp": "3"
     },
     "Battlemage Gambeson": {
      "Price": "3500",
-     "MaxDuration": "120",
+     "MaxDuration": "175",
      "DEF": "9",
      "PRR": "5",
      "EVS": "5",
@@ -9104,7 +9115,7 @@
     },
     "Mirror Quilted Coat": {
      "Price": "7500",
-     "MaxDuration": "165",
+     "MaxDuration": "200",
      "DEF": "13",
      "PRR": "10",
      "Block_Recovery": "5",
@@ -9119,7 +9130,7 @@
     },
     "Magehunter Gambeson": {
      "Price": "7500",
-     "MaxDuration": "145",
+     "MaxDuration": "200",
      "DEF": "11",
      "PRR": "7",
      "EVS": "7",
@@ -9133,7 +9144,7 @@
     },
     "Captain Gambeson": {
      "Price": "7500",
-     "MaxDuration": "165",
+     "MaxDuration": "200",
      "DEF": "12",
      "PRR": "5",
      "EVS": "10",
@@ -9172,7 +9183,7 @@
     },
     "Royal Ranger Gambeson": {
      "Price": "8500",
-     "MaxDuration": "165",
+     "MaxDuration": "200",
      "DEF": "13",
      "PRR": "10",
      "Block_Recovery": "5",
@@ -9188,7 +9199,7 @@
     },
     "Arna Cuirass": {
      "Price": "1000",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "DEF": "10",
      "EVS": "-3",
      "Crit_Avoid": "5",
@@ -9205,7 +9216,7 @@
     },
     "Soldier Cuirass": {
      "Price": "1800",
-     "MaxDuration": "160",
+     "MaxDuration": "200",
      "DEF": "14",
      "EVS": "",
      "Crit_Avoid": "6",
@@ -9218,7 +9229,7 @@
     },
     "Mercenary Cuirass": {
      "Price": "4000",
-     "MaxDuration": "180",
+     "MaxDuration": "225",
      "DEF": "17",
      "EVS": "",
      "Crit_Avoid": "8",
@@ -9235,7 +9246,7 @@
     },
     "Captain Cuirass": {
      "Price": "7750",
-     "MaxDuration": "200",
+     "MaxDuration": "250",
      "DEF": "20",
      "EVS": "",
      "Crit_Avoid": "10",
@@ -9250,7 +9261,7 @@
     "Recruit Mail": {
      "id": "chest38",
      "Price": "650",
-     "MaxDuration": "105",
+     "MaxDuration": "150",
      "DEF": "8",
      "Fortitude": "",
      "MP": "-2",
@@ -9260,7 +9271,7 @@
     "Road Guard Brigandine": {
      "id": "chest39",
      "Price": "800",
-     "MaxDuration": "125",
+     "MaxDuration": "175",
      "DEF": "9",
      "MP": "-4",
      "MP_Restoration": "-1",
@@ -9274,7 +9285,6 @@
     "Vehement Mail": {
      "id": "chest37",
      "Price": "1400",
-     "MaxDuration": "160",
      "DEF": "11",
      "EVS": "2",
      "Fortitude": "",
@@ -9290,7 +9300,7 @@
     "Soldier Hauberk": {
      "Tier": "4",
      "Price": "3500",
-     "MaxDuration": "180",
+     "MaxDuration": "200",
      "DEF": "14",
      "EVS": "4",
      "CTA": "4",
@@ -9303,7 +9313,7 @@
     "Hauberk Magistrate": {
      "Tier": "4",
      "Price": "3500",
-     "MaxDuration": "180",
+     "MaxDuration": "200",
      "DEF": "14",
      "EVS": "4",
      "CTA": "4",
@@ -9315,7 +9325,7 @@
     },
     "Footman Brigandine": {
      "Price": "1600",
-     "MaxDuration": "140",
+     "MaxDuration": "200",
      "DEF": "12",
      "PRR": "4",
      "MP": "-6",
@@ -9332,7 +9342,7 @@
      "rarity": "Unique",
      "Price": "8000",
      "Markup": "01.05",
-     "MaxDuration": "200",
+     "MaxDuration": "225",
      "DEF": "16",
      "EVS": "6",
      "CTA": "6",
@@ -9349,7 +9359,7 @@
     "Skadian Mail": {
      "Tier": "5",
      "Price": "7250",
-     "MaxDuration": "200",
+     "MaxDuration": "225",
      "DEF": "16",
      "EVS": "6",
      "CTA": "6",
@@ -9363,7 +9373,7 @@
     "Veteran Brigandine": {
      "id": "chest43",
      "Price": "3750",
-     "MaxDuration": "160",
+     "MaxDuration": "225",
      "DEF": "15",
      "PRR": "6",
      "EVS": "2",
@@ -9379,7 +9389,7 @@
      "Tier": "5",
      "rarity": "Unique",
      "Price": "8000",
-     "MaxDuration": "175",
+     "MaxDuration": "225",
      "DEF": "17",
      "PRR": "7",
      "EVS": "7",
@@ -9398,7 +9408,7 @@
      "id": "chest43",
      "rarity": "Unique",
      "Price": "8000",
-     "MaxDuration": "190",
+     "MaxDuration": "250",
      "DEF": "18",
      "PRR": "8",
      "Block_Recovery": "5",
@@ -9420,7 +9430,7 @@
     "Captain Brigandine": {
      "id": "chest47",
      "Price": "7500",
-     "MaxDuration": "180",
+     "MaxDuration": "250",
      "DEF": "17",
      "PRR": "8",
      "Block_Recovery": "5",
@@ -9441,7 +9451,7 @@
      "rarity": "Unique",
      "Price": "5500",
      "Markup": "1.15",
-     "MaxDuration": "250",
+     "MaxDuration": "300",
      "DEF": "23",
      "EVS": "-4",
      "Crit_Avoid": "14",
@@ -9467,7 +9477,7 @@
      "id": "chest49",
      "Price": "3800",
      "Markup": "01.05",
-     "MaxDuration": "240",
+     "MaxDuration": "275",
      "EVS": "-3",
      "Crit_Avoid": "12",
      "Fortitude": "12",
@@ -9487,7 +9497,7 @@
      "Tier": "3",
      "id": "chest50",
      "Price": "1900",
-     "MaxDuration": "200",
+     "MaxDuration": "250",
      "DEF": "16",
      "EVS": "-2",
      "Crit_Avoid": "10",
@@ -9517,12 +9527,13 @@
      "Fatigue_Gain": "-4",
      "Slashing_Resistance": "15",
      "Piercing_Resistance": "15",
-     "Blunt_Resistance": ""
+     "Blunt_Resistance": "",
+     "MaxDuration": "300"
     },
     "Elven Brigandine": {
      "id": "chest52",
      "Price": "8400",
-     "MaxDuration": "280",
+     "MaxDuration": "300",
      "DEF": "23",
      "EVS": "-4",
      "Crit_Avoid": "15",
@@ -9539,7 +9550,6 @@
     },
     "Old Fashioned Armor": {
      "Price": "2300",
-     "MaxDuration": "270",
      "DEF": "20",
      "EVS": "-7",
      "Crit_Avoid": "16",
@@ -9558,7 +9568,7 @@
     "Flagbearer Armor": {
      "Tier": "5",
      "Price": "9000",
-     "MaxDuration": "310",
+     "MaxDuration": "325",
      "DEF": "27",
      "EVS": "-7",
      "Crit_Avoid": "18",
@@ -9578,7 +9588,7 @@
     },
     "Scale Armor": {
      "Price": "4300",
-     "MaxDuration": "270",
+     "MaxDuration": "300",
      "DEF": "24",
      "EVS": "-6",
      "Fortitude": "16",
@@ -9597,7 +9607,7 @@
     "Dwarven Armor": {
      "Tier": "3",
      "Price": "2100",
-     "MaxDuration": "230",
+     "MaxDuration": "275",
      "DEF": "19",
      "EVS": "-5",
      "Crit_Avoid": "14",
@@ -9620,7 +9630,7 @@
     "Joust Armor": {
      "Tier": "5",
      "Price": "10250",
-     "MaxDuration": "310",
+     "MaxDuration": "325",
      "DEF": "28",
      "PRR": "",
      "Block_Recovery": "5",
@@ -9643,7 +9653,7 @@
     "Noble Armor": {
      "Price": "9500",
      "Markup": "01.05",
-     "MaxDuration": "400",
+     "MaxDuration": "350",
      "Block_Power": "7",
      "EVS": "-9",
      "Crit_Avoid": "22",
@@ -9658,12 +9668,12 @@
      "Physical_Resistance": "45",
      "Nature_Resistance": "-20",
      "Magic_Resistance": "-20",
-     "DEF": "28"
+     "DEF": "29"
     },
     "Knightly Armor": {
      "Tier": "4",
      "Price": "5000",
-     "MaxDuration": "330",
+     "MaxDuration": "325",
      "DEF": "25",
      "PRR": "",
      "Block_Power": "5",
@@ -9683,7 +9693,7 @@
     },
     "Ceremonial Armor": {
      "Price": "9000",
-     "MaxDuration": "280",
+     "MaxDuration": "300",
      "DEF": "24",
      "EVS": "-5",
      "Crit_Avoid": "20",
@@ -9703,8 +9713,8 @@
     },
     "Vagabond Knight Armor": {
      "Price": "11500",
-     "MaxDuration": "400",
-     "DEF": "27",
+     "MaxDuration": "350",
+     "DEF": "29",
      "Block_Power": "7",
      "EVS": "-7",
      "Crit_Avoid": "22",
@@ -9778,15 +9788,14 @@
      "id": "chest31",
      "Price": "8000",
      "Markup": "1.25",
-     "MaxDuration": "100",
-     "DEF": "6",
+     "MaxDuration": "110",
      "EVS": "35",
      "Crit_Avoid": "",
      "FMB": "-5",
      "Hit_Chance": "5",
      "CRT": "5",
      "CRTD": "10",
-     "Damage_Received": "-15",
+     "Damage_Received": "-10",
      "MP": "5",
      "MP_Restoration": "",
      "Skills_Energy_Cost": "-10",
@@ -9810,7 +9819,7 @@
     },
     "Blacksmith Mittens": {
      "Price": "35",
-     "MaxDuration": "45",
+     "MaxDuration": "75",
      "PRR": "2",
      "FMB": "2",
      "Skills_Energy_Cost": "",
@@ -9820,7 +9829,6 @@
     },
     "Leather Gloves": {
      "Price": "100",
-     "MaxDuration": "45",
      "DEF": "2",
      "FMB": "",
      "Hit_Chance": "3",
@@ -9832,7 +9840,7 @@
     },
     "Leather Bracers": {
      "Price": "350",
-     "MaxDuration": "60",
+     "MaxDuration": "100",
      "DEF": "5",
      "Hit_Chance": "",
      "CRTD": "",
@@ -9842,7 +9850,7 @@
     },
     "Leo Bracers": {
      "Price": "400",
-     "MaxDuration": "75",
+     "MaxDuration": "100",
      "DEF": "5",
      "PRR": "3",
      "FMB": "-2",
@@ -9855,7 +9863,7 @@
     },
     "Falconeer Gloves": {
      "Price": "650",
-     "MaxDuration": "60",
+     "MaxDuration": "70",
      "FMB": "",
      "Hit_Chance": "4",
      "CRT": "3",
@@ -9866,7 +9874,7 @@
     "Tied Gloves": {
      "Price": "2000",
      "Markup": "1.",
-     "MaxDuration": "75",
+     "MaxDuration": "80",
      "Crit_Avoid": "",
      "FMB": "",
      "Hit_Chance": "5",
@@ -9911,7 +9919,7 @@
      "Tier": "3",
      "class": "Light",
      "Price": "1000",
-     "MaxDuration": "100",
+     "MaxDuration": "125",
      "PRR": "3",
      "FMB": "-3",
      "Hit_Chance": "",
@@ -9923,7 +9931,7 @@
      "Tier": "4",
      "class": "Light",
      "Price": "2400",
-     "MaxDuration": "120",
+     "MaxDuration": "150",
      "DEF": "8",
      "PRR": "4",
      "FMB": "-4",
@@ -9938,7 +9946,7 @@
      "Tier": "5",
      "class": "Light",
      "Price": "4850",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "DEF": "10",
      "PRR": "5",
      "Block_Recovery": "2",
@@ -9952,7 +9960,6 @@
     "Soldier Gloves": {
      "Tier": "2",
      "Price": "600",
-     "MaxDuration": "120",
      "DEF": "8",
      "MP": "-2",
      "MP_Restoration": "",
@@ -9963,7 +9970,7 @@
     "Riveted Gloves": {
      "Tier": "3",
      "Price": "1300",
-     "MaxDuration": "150",
+     "MaxDuration": "175",
      "DEF": "11",
      "PRR": "3",
      "FMB": "",
@@ -9974,7 +9981,7 @@
     },
     "Veteran Gloves": {
      "Price": "2600",
-     "MaxDuration": "180",
+     "MaxDuration": "200",
      "DEF": "14",
      "PRR": "4",
      "Crit_Avoid": "3",
@@ -9993,12 +10000,13 @@
      "MP": "-7",
      "MP_Restoration": "-2",
      "Physical_Resistance": "20",
-     "Slashing_Resistance": "15"
+     "Slashing_Resistance": "15",
+     "MaxDuration": "225"
     },
     "Guardian Gloves": {
      "class": "Light",
      "Price": "5500",
-     "MaxDuration": "150",
+     "MaxDuration": "175",
      "DEF": "12",
      "PRR": "5",
      "Block_Recovery": "3",
@@ -10013,7 +10021,7 @@
     },
     "Plate Mittens": {
      "Price": "1500",
-     "MaxDuration": "200",
+     "MaxDuration": "225",
      "DEF": "17",
      "Crit_Avoid": "3",
      "MP": "-8",
@@ -10027,7 +10035,7 @@
     },
     "Plate Gloves": {
      "Price": "3000",
-     "MaxDuration": "240",
+     "MaxDuration": "250",
      "PRR": "5",
      "Crit_Avoid": "4",
      "Fortitude": "4",
@@ -10043,7 +10051,7 @@
     },
     "Knight Gauntlets": {
      "Price": "6000",
-     "MaxDuration": "300",
+     "MaxDuration": "275",
      "PRR": "7",
      "Block_Power": "3",
      "Crit_Avoid": "5",
@@ -10071,14 +10079,16 @@
      "Physical_Resistance": "40",
      "Nature_Resistance": "-10",
      "Magic_Resistance": "-10",
-     "DEF": "25"
+     "DEF": "25",
+     "MaxDuration": "275"
     },
     "Peasant Shoes": {
      "Price": "30",
      "EVS": "3",
      "CTA": "",
      "Bleeding_Resistance": "5",
-     "Physical_Resistance": "5"
+     "Physical_Resistance": "5",
+     "MaxDuration": "75"
     },
     "Hide Boots": {
      "Price": "400",
@@ -10087,19 +10097,21 @@
      "FMB": "-2",
      "CTA": "",
      "Bleeding_Resistance": "7",
-     "Physical_Resistance": "7"
+     "Physical_Resistance": "7",
+     "MaxDuration": "100"
     },
     "Tanned Boots": {
      "Price": "900",
      "EVS": "5",
      "FMB": "-3",
      "Bleeding_Resistance": "10",
-     "Knockback_Resistance": "10"
+     "Knockback_Resistance": "10",
+     "MaxDuration": "125"
     },
     "Norse Boots": {
      "Tier": "4",
      "Price": "2600",
-     "MaxDuration": "120",
+     "MaxDuration": "150",
      "DEF": "8",
      "EVS": "7",
      "FMB": "-4",
@@ -10113,7 +10125,7 @@
     },
     "Elven Boots": {
      "Price": "2600",
-     "MaxDuration": "120",
+     "MaxDuration": "150",
      "EVS": "7",
      "FMB": "",
      "CTA": "5",
@@ -10127,7 +10139,7 @@
     "Duelist Boots": {
      "Tier": "5",
      "Price": "5200",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "DEF": "9",
      "EVS": "10",
      "CTA": "7",
@@ -10142,7 +10154,7 @@
      "id": "boots14",
      "rarity": "Unique",
      "Price": "6000",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "DEF": "10",
      "EVS": "10",
      "FMB": "-5",
@@ -10161,7 +10173,7 @@
     "Magehunter Boots": {
      "id": "boots08",
      "Price": "5200",
-     "MaxDuration": "140",
+     "MaxDuration": "175",
      "EVS": "10",
      "FMB": "-5",
      "CTA": "",
@@ -10185,7 +10197,8 @@
      "Knockback_Resistance": "25",
      "Fatigue_Gain": "5",
      "Physical_Resistance": "25",
-     "tags": "unique"
+     "tags": "unique",
+     "MaxDuration": "175"
     },
     "Sharp Shoes": {
      "id": "boots09",
@@ -10224,7 +10237,8 @@
      "Bleeding_Resistance": "5",
      "Knockback_Resistance": "5",
      "Fatigue_Gain": "10",
-     "Physical_Resistance": "5"
+     "Physical_Resistance": "5",
+     "MaxDuration": "70"
     },
     "Riding Boots": {
      "id": "boots13",
@@ -10233,7 +10247,8 @@
      "MP": "4",
      "MP_Restoration": "3",
      "Bleeding_Resistance": "6",
-     "Fatigue_Gain": "12"
+     "Fatigue_Gain": "12",
+     "MaxDuration": "70"
     },
     "Fancy Boots": {
      "id": "boots14",
@@ -10244,7 +10259,8 @@
      "Abilities_Energy_Cost": "-5",
      "Bleeding_Resistance": "8",
      "Fatigue_Gain": "16",
-     "Physical_Resistance": "8"
+     "Physical_Resistance": "8",
+     "MaxDuration": "80"
     },
     "Court Wizard Boots": {
      "id": "boots15",
@@ -10259,12 +10275,13 @@
      "Bleeding_Resistance": "10",
      "Physical_Resistance": "10",
      "Nature_Resistance": "10",
-     "Magic_Resistance": "10"
+     "Magic_Resistance": "10",
+     "MaxDuration": "90"
     },
     "Recruit Boots": {
      "id": "boots16",
      "Price": "550",
-     "MaxDuration": "120",
+     "MaxDuration": "150",
      "DEF": "8",
      "EVS": "-1",
      "MP": "-3",
@@ -10276,7 +10293,7 @@
     "Splinted Boots": {
      "id": "boots17",
      "Price": "475",
-     "MaxDuration": "100",
+     "MaxDuration": "135",
      "DEF": "7",
      "EVS": "",
      "MP": "-2",
@@ -10294,7 +10311,8 @@
      "Bleeding_Resistance": "20",
      "Knockback_Resistance": "20",
      "Physical_Resistance": "15",
-     "Slashing_Resistance": "10"
+     "Slashing_Resistance": "10",
+     "MaxDuration": "175"
     },
     "Veteran Greaves": {
      "id": "boots19",
@@ -10306,7 +10324,8 @@
      "Bleeding_Resistance": "25",
      "Knockback_Resistance": "25",
      "Physical_Resistance": "20",
-     "Slashing_Resistance": "10"
+     "Slashing_Resistance": "10",
+     "MaxDuration": "200"
     },
     "Captain Boots": {
      "id": "boots20",
@@ -10317,7 +10336,8 @@
      "MP": "-6",
      "Knockback_Resistance": "30",
      "Physical_Resistance": "20",
-     "Slashing_Resistance": "15"
+     "Slashing_Resistance": "15",
+     "MaxDuration": "225"
     },
     "Sardar Boots": {
      "id": "boots21",
@@ -10329,12 +10349,13 @@
      "Bleeding_Resistance": "35",
      "Knockback_Resistance": "30",
      "Pain_Resistance": "5",
-     "Physical_Resistance": "25"
+     "Physical_Resistance": "25",
+     "MaxDuration": "225"
     },
     "Engraved Boots": {
      "id": "boots22",
      "Price": "6550",
-     "MaxDuration": "220",
+     "MaxDuration": "225",
      "DEF": "19",
      "EVS": "-3",
      "Crit_Avoid": "8",
@@ -10351,7 +10372,6 @@
      "id": "boots23",
      "Price": "1500",
      "Markup": "0.8",
-     "MaxDuration": "220",
      "DEF": "17",
      "Crit_Avoid": "3",
      "MP": "-10",
@@ -10405,13 +10425,14 @@
      "Magic_Resistance": "-12",
      "fragment_metal01": "1",
      "fragment_metal03": "1",
-     "fragment_metal04": "3"
+     "fragment_metal04": "3",
+     "MaxDuration": "275"
     },
     "Noble Sabatons": {
      "id": "boots25",
      "rarity": "Unique",
      "Price": "7500",
-     "MaxDuration": "340",
+     "MaxDuration": "300",
      "DEF": "26",
      "EVS": "-5",
      "Crit_Avoid": "8",
@@ -10445,7 +10466,8 @@
      "Magic_Resistance": "-15",
      "fragment_metal02": "1",
      "fragment_metal03": "1",
-     "fragment_metal04": "4"
+     "fragment_metal04": "4",
+     "MaxDuration": "300"
     },
     "Rope Belt": {
      "Price": "20",
