@@ -14651,10 +14651,12 @@
       "slot7_chance": "22"
      },
      "catacombsCabinet4": {
-      "slot7_chance": "22"
+      "slot7_chance": "22",
+      "tierMod": "3"
      },
      "catacombsCabinet5": {
-      "slot7_chance": "22"
+      "slot7_chance": "22",
+      "tierMod": "4"
      },
      "catacombsShelf1": {
       "slot7_chance": "22"
@@ -14666,10 +14668,12 @@
       "slot7_chance": "22"
      },
      "catacombsShelf4": {
-      "slot7_chance": "22"
+      "slot7_chance": "22",
+      "tierMod": "3"
      },
      "catacombsShelf5": {
-      "slot7_chance": "22"
+      "slot7_chance": "22",
+      "tierMod": "4"
      },
      "caveChest4": {
       "eq3_chance": "100",
@@ -14705,7 +14709,8 @@
       "eq1_dur": "",
       "eq1_rarity": "",
       "eq1_tags": "",
-      "eq1": ""
+      "eq1": "",
+      "tierMod": "2"
      },
      "caveChest2": {
       "eq2_tags": "",
@@ -14737,7 +14742,74 @@
       "eq5": "weapon, Head, Legs, Arms, Chest",
       "eq5_tags": "aldor nistra elven fjall skadia",
       "eq5_rarity": "rare, cursed",
-      "eq5_chance": "100"
+      "eq5_chance": "100",
+      "tierMod": "4"
+     },
+     "cryptTomb4": {
+      "tierMod": "3"
+     },
+     "cryptTomb5": {
+      "tierMod": "4"
+     },
+     "cryptTreasureTomb4": {
+      "tierMod": "3"
+     },
+     "cryptTreasureTomb5": {
+      "tierMod": "4"
+     },
+     "catacombsBookshelf4": {
+      "tierMod": "3"
+     },
+     "catacombsBookshelf5": {
+      "tierMod": "4"
+     },
+     "catacombsScrollshelf4": {
+      "tierMod": "3"
+     },
+     "catacombsScrollshelf5": {
+      "tierMod": "4"
+     },
+     "catacombsMedishelf4": {
+      "tierMod": "3"
+     },
+     "catacombsMedishelf5": {
+      "tierMod": "4"
+     },
+     "bastionShelf4": {
+      "tierMod": "3"
+     },
+     "bastionShelf5": {
+      "tierMod": "4"
+     },
+     "bastionWardrobe4": {
+      "tierMod": "3"
+     },
+     "bastionWardrobe5": {
+      "tierMod": "4"
+     },
+     "bastionChest4": {
+      "tierMod": "3"
+     },
+     "bastionChest5": {
+      "tierMod": "4"
+     },
+     "caveSecretGeneric4": {
+      "tierMod": "5"
+     },
+     "caveSecretGeneric3": {
+      "tierMod": "4"
+     },
+     "caveSecretGeneric2": {
+      "tierMod": "3"
+     },
+     "caveSecretGeneric1": {
+      "tierMod": "2"
+     },
+     "deadBodyCave5": {
+      "tierMod": "4"
+     },
+     "deadBodyCave4": {
+      "tierMod": "3"
      }
     }
    },
@@ -18035,21 +18107,21 @@
    "o_npc_artisan_tailor01gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_tailor03gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_smith03gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     },
     "stock": []
@@ -18057,56 +18129,56 @@
    "o_npc_artisan_carpenter04gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_tailor02gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_smith04gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_carpenter01gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_carpenter03gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_carpenter02gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_smith02gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    },
    "o_npc_artisan_tailor04gq": {
     "create": {
      "settings": {
-      "Repair_Prices_Base": 0.7
+      "Repair_Prices_Base": 1
      }
     }
    }
