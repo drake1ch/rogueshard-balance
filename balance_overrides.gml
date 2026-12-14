@@ -15178,6 +15178,78 @@
      },
      "cleansing_goblet": {
       "tags": "catacombs"
+     },
+     "milk": {
+      "Price": "10"
+     },
+     "chicken_raw": {
+      "Price": "12"
+     },
+     "chicken": {
+      "Price": "12"
+     },
+     "morsel": {
+      "Price": "8"
+     },
+     "morsel_raw": {
+      "Price": "8"
+     },
+     "sinewymeat_raw": {
+      "Price": "8"
+     },
+     "sinewymeat": {
+      "Price": "8"
+     },
+     "tendermeat_raw": {
+      "Price": "18"
+     },
+     "tendermeat": {
+      "Price": "18"
+     },
+     "tendermeat_salted": {
+      "Price": "25"
+     },
+     "tomato": {
+      "Price": "8"
+     },
+     "flour": {
+      "Price": "5"
+     },
+     "mussel_cooked": {
+      "Price": "10"
+     },
+     "mussel": {
+      "Price": "10"
+     },
+     "harpy_egg_raw": {
+      "Price": "70"
+     },
+     "harpy_egg": {
+      "Price": "50"
+     },
+     "egg": {
+      "Price": "5"
+     },
+     "egg_fried": {
+      "Price": "5"
+     },
+     "wildegg": {
+      "Price": "4"
+     },
+     "wildegg_fried": {
+      "Price": "4"
+     },
+     "gulon_liver": {
+      "Price": "100"
+     },
+     "moose_kidney": {
+      "Price": "60"
+     },
+     "truffle": {
+      "Price": "50"
+     },
+     "truffle_cooked": {
+      "Price": "25"
      }
     }
    }
