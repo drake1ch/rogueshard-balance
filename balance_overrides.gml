@@ -14141,6 +14141,153 @@
      "Recipe3": "stick_oak, plank"
     }
    }
+  },
+  "table_recipes_cook": {
+   "cells": {
+    "peasant_soup": {
+     "Recipe4": "-"
+    },
+    "mushroom_stew": {
+     "Recipe4": "mushroom"
+    },
+    "grill_stick": {
+     "Recipe1": "stick_oak, plank"
+    },
+    "fish_stick": {
+     "Recipe1": "stick_oak, plank"
+    },
+    "fish_broth": {
+     "Recipe4": "leek, onion, rhubarb, seaweed",
+     "Recipe5": "leek, onion, rhubarb, seaweed",
+     "Recipe3": "fish"
+    },
+    "daytaler_stew": {
+     "Recipe3": "carrot",
+     "Recipe4": "potato, potato_fried",
+     "Recipe5": "leek, onion"
+    },
+    "fish_herbs": {
+     "Recipe3": "leek, onion, seaweed",
+     "Recipe4": "wine, wine1"
+    },
+    "hunter_drumsticks": {
+     "Recipe1": "chicken_raw, chicken, chicken_salted",
+     "Recipe4": "leek, onion, garlic"
+    },
+    "meatballs": {
+     "Recipe2": "chicken_raw, chicken, chicken_salted",
+     "Recipe5": "leek, onion, garlic",
+     "Recipe4": "bread, baguette",
+     "Recipe3": "tendermeat, tendermeat_raw, tendermeat_salted"
+    },
+    "fish_vegs": {
+     "Recipe2": "redfish_raw, redfish, redfish_salted",
+     "Recipe5": "citrus"
+    },
+    "roast_vegs": {
+     "Recipe3": "carrot",
+     "Recipe4": "potato, potato_fried",
+     "Recipe5": "tomato"
+    },
+    "crockpot_stew": {
+     "Recipe3": "carrot",
+     "Recipe4": "potato, potato_fried",
+     "Recipe5": "ale"
+    },
+    "garlic_cheese": {
+     "Recipe1": "bread, maen_bread",
+     "Recipe2": "cheese, goatcheese",
+     "Recipe3": "garlic"
+    },
+    "basket_stew": {
+     "Recipe3": "bread, maen_bread",
+     "Recipe4": "tomato, carrot"
+    },
+    "stuffed_crab": {
+     "Recipe3": "cheese, goatcheese",
+     "Recipe4": "potato, potato_fried",
+     "Recipe5": "egg, wildegg"
+    },
+    "fondue": {
+     "Recipe2": "cheese",
+     "Recipe5": "bread, baguette",
+     "Recipe3": "goatcheese"
+    },
+    "honey_glazed_ham": {
+     "Recipe2": "meat_fat, meat_fat_raw, meat_fat_salted",
+     "Recipe5": "wine, wine1"
+    },
+    "glazed_wolf_tongue": {
+     "Recipe5": "honey"
+    },
+    "truffle_steak": {
+     "Recipe2": "meat_fat, meat_fat_raw, meat_fat_salted",
+     "Recipe5": "wine, wine1"
+    },
+    "jibean_roast": {
+     "Recipe2": "meat_fat, meat_fat_raw, meat_fat_salted",
+     "Recipe4": "citrus",
+     "Recipe5": "-"
+    },
+    "rassolnik": {
+     "Recipe2": "moose_kidney_salted, moose_kidney",
+     "Recipe3": "cabbage",
+     "Recipe5": "tomato, carrot"
+    },
+    "salad_greens": {
+     "Recipe3": "leek, onion",
+     "Recipe2": "cabbage"
+    },
+    "salad_vegs": {
+     "Recipe2": "tomato, beet, carrot",
+     "Recipe3": "white_radish",
+     "Recipe4": "leek, onion, garlic"
+    },
+    "salad_roots": {
+     "Recipe4": "leek",
+     "Recipe3": "beet",
+     "Recipe2": "carrot"
+    },
+    "salad_fruits": {
+     "Recipe1": "apple, pear",
+     "Recipe2": "apple, pear",
+     "Recipe3": "apple, pear",
+     "Recipe5": "berry",
+     "ADDITIVES": "V"
+    },
+    "pickled_cabbage": {
+     "Recipe5": "honey",
+     "Recipe4": "carrot",
+     "Recipe2": "cabbage"
+    },
+    "mannshire_salad": {
+     "Recipe3": "apple, pear",
+     "Recipe4": "berry",
+     "Recipe5": "honey",
+     "ADDITIVES": "V"
+    },
+    "fruit_pottage": {
+     "Recipe3": "berry",
+     "ADDITIVES": "V"
+    },
+    "riquemanger": {
+     "Recipe3": "apple",
+     "Recipe5": "-",
+     "ADDITIVES": "V"
+    },
+    "honey_azurecap": {
+     "ADDITIVES": "V"
+    },
+    "honey_crispels": {
+     "ADDITIVES": "V"
+    },
+    "pancakes": {
+     "ADDITIVES": "V"
+    },
+    "miner_stew": {
+     "ADDITIVES": "V"
+    }
+   }
   }
  },
  "rooms": {
@@ -15094,76 +15241,24 @@
       "Fresh": "24"
      },
      "stuffed_crab": {
-      "Price": "80",
-      "Received_XP": "",
-      "Duration": "1440",
-      "Hunger": "-25",
-      "Hunger_Resistance": "15",
-      "Immunity": "5",
-      "Pain_Resistance": "10",
-      "Pain_Change": "-0.05",
-      "MoraleSituational": "4",
-      "MoraleDiet": "5",
-      "max_mp": "",
-      "MP_Restoration": "5",
-      "Fatigue_Change": "-0.02",
-      "Fatigue_Gain": "15",
-      "DishGroup": "gourmet"
+      "Price": "60",
+      "Received_XP": ""
      },
      "fish_herbs": {
-      "Price": "80",
-      "Received_XP": "",
-      "Duration": "1440",
-      "Immunity": "4",
-      "Pain_Resistance": "7",
-      "MoraleSituational": "2",
-      "Fatigue_Gain": "15",
-      "Fatigue": "-3",
-      "DishGroup": "hearty"
+      "Price": "35",
+      "Received_XP": ""
      },
      "mussel_stew": {
-      "Price": "80",
-      "Received_XP": "",
-      "Duration": "1440",
-      "Immunity": "4",
-      "Sanity_Change": "0.05",
-      "Morale_Change": "0.05",
-      "MoraleSituational": "8",
-      "SanitySituational": "8",
-      "Healing_Received": "5",
-      "Fatigue_Change": "-0.01",
-      "MP_Restoration": "6",
-      "Cooldown_Reduction": "-10",
-      "DishGroup": "gourmet"
+      "Price": "38",
+      "Received_XP": ""
      },
      "fish_broth": {
-      "Price": "50",
-      "Received_XP": "",
-      "Duration": "1080",
-      "Immunity": "3",
-      "Healing_Received": "",
-      "Fortitude": "",
-      "DishGroup": "hearty",
-      "Fatigue": "-2",
-      "Fatigue_Gain": "10",
-      "MP_Restoration": "4",
-      "MoraleSituational": "1",
-      "Pain_Resistance": "5"
+      "Price": "24",
+      "Received_XP": ""
      },
      "fish_vegs": {
-      "Price": "110",
-      "Received_XP": "",
-      "Duration": "1800",
-      "Hunger": "-25",
-      "Pain_Resistance": "10",
-      "MoraleDiet": "3",
-      "MoraleSituational": "3",
-      "Health_Restoration": "",
-      "MP_Restoration": "6",
-      "Fatigue": "-3",
-      "Fatigue_Gain": "20",
-      "Pain_Change": "-0.02",
-      "DishGroup": "hearty"
+      "Price": "40",
+      "Received_XP": ""
      },
      "treatise_pyro1": {
       "Price": "75"
@@ -15347,450 +15442,6 @@
       "Healing_Received": "",
       "Fatigue_Gain": "5",
       "Fortitude": ""
-     },
-     "grill_stick": {
-      "DishGroup": "hearty",
-      "Price": "15",
-      "Duration": "360",
-      "Hunger": "-15",
-      "Hunger_Resistance": "5",
-      "MP_Restoration": ""
-     },
-     "fish_stick": {
-      "DishGroup": "hearty",
-      "Price": "16",
-      "Duration": "360",
-      "Hunger_Resistance": "",
-      "Immunity": "1",
-      "MP_Restoration": "",
-      "Fatigue_Change": "5"
-     },
-     "potatoes_mushrooms": {
-      "DishGroup": "hearty",
-      "Price": "20",
-      "Duration": "720",
-      "Hunger_Resistance": "5",
-      "max_mp": "2",
-      "MP_Restoration": "",
-      "Fatigue_Gain": "10"
-     },
-     "omelette_vegs": {
-      "Price": "20",
-      "Duration": "720",
-      "Hunger_Resistance": "7",
-      "Immunity": "1",
-      "max_mp": "",
-      "MP_Restoration": "2",
-      "Fatigue_Gain": "7",
-      "DishGroup": "hearty"
-     },
-     "omelette_meat": {
-      "DishGroup": "hearty",
-      "Price": "20",
-      "Duration": "720",
-      "Hunger": "-20",
-      "Hunger_Resistance": "10",
-      "MoraleDiet": "1",
-      "max_mp": "",
-      "MP_Restoration": "",
-      "Fatigue_Gain": "5",
-      "Fortitude": "3"
-     },
-     "daytaler_stew": {
-      "Duration": "1080",
-      "Price": "50",
-      "Hunger": "-25",
-      "Pain_Resistance": "5",
-      "MoraleDiet": "1",
-      "Healing_Received": "",
-      "Fatigue": "-5",
-      "Fatigue_Gain": "5",
-      "DishGroup": "hearty"
-     },
-     "miner_stew": {
-      "DishGroup": "hearty",
-      "Price": "50",
-      "Duration": "1080",
-      "Hunger_Resistance": "5",
-      "Healing_Received": "",
-      "Fatigue": "-3",
-      "MP_Restoration": "4",
-      "max_mp": "4",
-      "Fortitude": ""
-     },
-     "rockeater_flesh": {
-      "Price": "5"
-     },
-     "rockeater_flesh_raw": {
-      "Price": "5"
-     },
-     "salt": {
-      "Price": "15"
-     },
-     "hunter_drumsticks": {
-      "Price": "80",
-      "Duration": "1440",
-      "Hunger": "-30",
-      "Pain_Resistance": "7",
-      "MoraleDiet": "2",
-      "Fatigue": "-7",
-      "Fatigue_Gain": "10",
-      "Fortitude": "7",
-      "Bleeding_Resistance": "",
-      "Rending_Resistance": "",
-      "DishGroup": "hearty",
-      "MP_Restoration": ""
-     },
-     "meatballs": {
-      "DishGroup": "hearty",
-      "Price": "80",
-      "Duration": "1440",
-      "Hunger": "-28",
-      "Hunger_Resistance": "10",
-      "MP_Restoration": "5",
-      "max_mp": "7",
-      "Fatigue_Gain": "20",
-      "CRTD": ""
-     },
-     "roast_vegs": {
-      "Price": "110",
-      "Duration": "1800",
-      "Hunger": "-30",
-      "Pain_Resistance": "10",
-      "max_hp": "4",
-      "MP_Restoration": "",
-      "Fatigue": "-8",
-      "Fatigue_Gain": "15",
-      "CRTD": "",
-      "Fortitude": "10",
-      "DishGroup": "hearty"
-     },
-     "crockpot_stew": {
-      "Price": "110",
-      "Duration": "1800",
-      "Hunger": "-28",
-      "Hunger_Resistance": "15",
-      "Thirsty": "",
-      "Healing_Received": "",
-      "max_mp": "10",
-      "MP_Restoration": "6",
-      "Fatigue": "-5",
-      "Fatigue_Change": "-0.01",
-      "Fatigue_Gain": "25",
-      "FMB": "",
-      "Fortitude": "",
-      "DishGroup": "hearty"
-     },
-     "garlic_cheese": {
-      "Price": "80",
-      "Duration": "1440",
-      "Hunger": "-25",
-      "Immunity": "4",
-      "Toxicity_Resistance": "10",
-      "MoraleDiet": "4",
-      "Pain_Resistance": "5",
-      "Health_Restoration": "",
-      "MP_Restoration": "5",
-      "Fatigue_Gain": "15",
-      "Unholy_Resistance": "10",
-      "DishGroup": "gourmet"
-     },
-     "basket_stew": {
-      "Price": "90",
-      "Duration": "1440",
-      "Hunger": "-27",
-      "Hunger_Resistance": "15",
-      "Toxicity_Resistance": "10",
-      "MoraleDiet": "4",
-      "Healing_Received": "10",
-      "Fatigue": "-4",
-      "Fatigue_Gain": "15",
-      "FMB": "-4",
-      "Fortitude": "",
-      "DishGroup": "gourmet"
-     },
-     "fondue": {
-      "Price": "90",
-      "Duration": "1440",
-      "Hunger": "-25",
-      "Hunger_Resistance": "15",
-      "MoraleDiet": "4",
-      "MoraleSituational": "8",
-      "SanitySituational": "8",
-      "Health_Restoration": "10",
-      "MP_Restoration": "10",
-      "Fatigue_Gain": "15",
-      "Fatigue_Change": "-0.01",
-      "Fortitude": "",
-      "DishGroup": "gourmet"
-     },
-     "honey_glazed_ham": {
-      "Price": "125",
-      "Duration": "1800",
-      "Hunger": "-30",
-      "Hunger_Resistance": "25",
-      "max_hp": "5",
-      "Healing_Received": "5",
-      "MP_Restoration": "",
-      "Fatigue": "-10",
-      "Weapon_Damage": "",
-      "Fatigue_Gain": "15",
-      "Fortitude": "5",
-      "Knockback_Resistance": "10",
-      "Bleeding_Resistance": "",
-      "Pain_Resistance": "5",
-      "DishGroup": "gourmet"
-     },
-     "harpy_omelette": {
-      "Price": "125",
-      "Duration": "1800",
-      "Hunger": "-25",
-      "Hunger_Resistance": "20",
-      "Toxicity_Resistance": "",
-      "MoraleDiet": "5",
-      "max_hp": "5",
-      "MP_Restoration": "5",
-      "Fatigue": "-4",
-      "Fatigue_Gain": "20",
-      "Stun_Resistance": "",
-      "DishGroup": "gourmet"
-     },
-     "apples_liver": {
-      "Price": "175",
-      "Duration": "1800",
-      "Hunger": "-27",
-      "Hunger_Resistance": "20",
-      "Fatigue": "-5",
-      "Weapon_Damage": "7",
-      "CRTD": "7",
-      "DishGroup": "gourmet"
-     },
-     "glazed_wolf_tongue": {
-      "Price": "125",
-      "Duration": "1800",
-      "MoraleDiet": "4",
-      "Fortitude": "",
-      "Bleeding_Resistance": "",
-      "Knockback_Resistance": "",
-      "VSN": "1",
-      "Hit_Chance": "4",
-      "DishGroup": "gourmet"
-     },
-     "truffle_salad": {
-      "Price": "125",
-      "Duration": "1800",
-      "Hunger": "-18",
-      "Hunger_Resistance": "",
-      "Immunity": "10",
-      "Toxicity_Change": "-0.03",
-      "Toxicity_Resistance": "15",
-      "Pain_Resistance": "5",
-      "MoraleDiet": "5",
-      "MoraleSituational": "5",
-      "Health_Restoration": "10",
-      "Healing_Received": "15",
-      "FMB": "",
-      "Nature_Resistance": "10",
-      "DishGroup": "gourmet"
-     },
-     "truffle_steak": {
-      "Price": "175",
-      "Duration": "1800",
-      "Hunger": "-33",
-      "Hunger_Resistance": "25",
-      "Pain_Resistance": "5",
-      "Immunity": "4",
-      "Healing_Received": "",
-      "Hunger_Change": "-0.02",
-      "MP_Restoration": "",
-      "Fatigue": "-10",
-      "Fatigue_Gain": "15",
-      "Weapon_Damage": "",
-      "FMB": "",
-      "Stun_Resistance": "10",
-      "Physical_Resistance": "8",
-      "Fortitude": "10",
-      "DishGroup": "gourmet"
-     },
-     "jibean_roast": {
-      "Price": "175",
-      "Duration": "1800",
-      "Hunger": "-33",
-      "Hunger_Resistance": "25",
-      "Pain_Resistance": "10",
-      "SanitySituational": "",
-      "Healing_Received": "",
-      "MP_Restoration": "",
-      "Cooldown_Reduction": "",
-      "Fatigue_Gain": "15",
-      "Fortitude": "5",
-      "Knockback_Resistance": "10",
-      "Magic_Resistance": "10",
-      "DishGroup": "gourmet"
-     },
-     "honey_azurecap": {
-      "Price": "175",
-      "Duration": "1800",
-      "Immunity": "5",
-      "Toxicity_Change": "",
-      "MoraleDiet": "5",
-      "SanitySituational": "5",
-      "MP_turn": "2",
-      "Fatigue_Gain": "15",
-      "MP_Restoration": "5",
-      "Magic_Power": "10",
-      "DishGroup": "gourmet"
-     },
-     "rassolnik": {
-      "Price": "125",
-      "Duration": "1800",
-      "Hunger": "-28",
-      "Thirsty": "-5",
-      "MoraleDiet": "5",
-      "Healing_Received": "",
-      "Fatigue_Gain": "20",
-      "Cooldown_Reduction": "",
-      "Fortitude": "",
-      "MP_Restoration": "5",
-      "Fatigue_Change": "-0.01",
-      "Bleeding_Resistance": "10",
-      "Rending_Resistance": "10",
-      "DishGroup": "gourmet"
-     },
-     "salad_mushrooms": {
-      "Duration": "360",
-      "Immunity": "4",
-      "Toxicity_Change": "",
-      "MoraleDiet": "",
-      "Toxicity_Resistance": "10",
-      "Health_Restoration": "3",
-      "DishGroup": "healthy"
-     },
-     "salad_greens": {
-      "Price": "20",
-      "Duration": "720",
-      "Immunity": "5",
-      "Toxicity_Change": "",
-      "Toxicity_Resistance": "10",
-      "Health_Restoration": "4",
-      "DishGroup": "healthy"
-     },
-     "salad_vegs": {
-      "Price": "35",
-      "Duration": "1080",
-      "Hunger": "-11",
-      "Hunger_Resistance": "",
-      "Immunity": "7",
-      "Toxicity_Change": "",
-      "Toxicity_Resistance": "10",
-      "MoraleDiet": "2",
-      "Health_Restoration": "5",
-      "Healing_Received": "5",
-      "DishGroup": "healthy"
-     },
-     "salad_roots": {
-      "Price": "50",
-      "Duration": "1440",
-      "Immunity": "8",
-      "Toxicity_Change": "",
-      "Toxicity_Resistance": "10",
-      "MoraleDiet": "2",
-      "Health_Restoration": "5",
-      "Healing_Received": "10",
-      "Nature_Resistance": "",
-      "DishGroup": "healthy"
-     },
-     "salad_fruits": {
-      "Price": "50",
-      "Duration": "1440",
-      "Immunity": "8",
-      "Toxicity_Change": "-0.02",
-      "Toxicity_Resistance": "15",
-      "MoraleDiet": "3",
-      "MoraleSituational": "3",
-      "Health_Restoration": "5",
-      "Fatigue_Gain": "5",
-      "DishGroup": "healthy"
-     },
-     "pickled_cabbage": {
-      "Price": "80",
-      "Duration": "1800",
-      "Toxicity_Change": "",
-      "Pain_Resistance": "",
-      "MoraleDiet": "3",
-      "Health_Restoration": "7",
-      "Bleeding_Resistance": "5",
-      "DishGroup": "healthy"
-     },
-     "mannshire_salad": {
-      "Price": "80",
-      "Duration": "1800",
-      "Thirsty": "-6",
-      "Immunity": "10",
-      "Toxicity_Resistance": "20",
-      "Health_Restoration": "5",
-      "Fatigue_Gain": "10",
-      "Pain_Resistance": "5",
-      "DishGroup": "healthy"
-     },
-     "pancakes": {
-      "Price": "20",
-      "Duration": "720",
-      "MoraleDiet": "1",
-      "MoraleSituational": "4",
-      "SanitySituational": "4",
-      "Morale_Change": "0.03",
-      "Sanity_Change": "0.03",
-      "MP_Restoration": "3",
-      "max_mp": "",
-      "Fatigue_Gain": "5",
-      "DishGroup": "healthy"
-     },
-     "fruit_pottage": {
-      "Price": "35",
-      "Duration": "1080",
-      "Hunger": "-15",
-      "Thirsty": "-5",
-      "Immunity": "3",
-      "MoraleDiet": "2",
-      "SanitySituational": "6",
-      "MoraleSituational": "6",
-      "Morale_Change": "0.05",
-      "Sanity_Change": "0.05",
-      "DishGroup": "healthy",
-      "Fatigue_Gain": "10",
-      "MP_Restoration": "4"
-     },
-     "riquemanger": {
-      "Price": "50",
-      "Duration": "1440",
-      "Hunger": "-22",
-      "Thirsty": "-5",
-      "Immunity": "3",
-      "MoraleSituational": "8",
-      "SanitySituational": "8",
-      "Morale_Change": "0.05",
-      "Sanity_Change": "0.05",
-      "MP_Restoration": "6",
-      "max_mp": "",
-      "Fatigue_Change": "-0.01",
-      "DishGroup": "healthy"
-     },
-     "honey_crispels": {
-      "Price": "80",
-      "Duration": "1800",
-      "Immunity": "3",
-      "Pain_Change": "-0.01",
-      "SanitySituational": "10",
-      "MoraleSituational": "10",
-      "MoraleDiet": "4",
-      "Sanity_Change": "0.07",
-      "Morale_Change": "0.07",
-      "Healing_Received": "",
-      "max_mp": "",
-      "MP_Restoration": "8",
-      "Fatigue_Change": "-0.01",
-      "DishGroup": "healthy"
      }
     }
    }
