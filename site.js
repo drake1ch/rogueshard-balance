@@ -156,11 +156,45 @@
   let current = null;   // текст, который сейчас у редактора
   let note = null;      // сообщение при открытии (слияние, ошибка)
 
+  // Редактор держит документ в памяти и при каждом сохранении отдаёт его целиком. Хранилище же
+  // (черновик и база в IndexedDB) общее для всех вкладок, и после отправки в нём может лежать
+  // больше, чем знает эта вкладка: правки другой вкладки, слитые правки из репозитория. Записать
+  // документ вкладки как есть - значит откатить всё это (15.12.2026: отправка из вкладки, открытой
+  // до двух прошлых отправок, вернула 94 ячейки к старым значениям). Поэтому вкладка помнит, от
+  // чего считает свои правки:
+  //   seenStore - текст хранилища, которому документ редактора равен (null - такого нет);
+  //   seenDoc   - сам документ редактора при прошлом сохранении (до первого - при загрузке).
+  // Пока хранилище равно seenStore, документ пишется как есть. Иначе в хранилище переносятся
+  // только отличия документа от seenDoc (трёхстороннее слияние).
+  let seenStore = null;
+  let seenDoc = null;
+  let warned = false;
+  const truth = async () => (await big.get(KEY.draft)) || (await big.get(KEY.base));
+  const deepEq = (a, b) => {
+    if (a === b) return true;
+    if (!isObj(a) || !isObj(b)) return JSON.stringify(a) === JSON.stringify(b);
+    const ka = Object.keys(a);
+    return ka.length === Object.keys(b).length && ka.every((k) => k in b && deepEq(a[k], b[k]));
+  };
+  // Другие вкладки узнают о записи: у них меняется кнопка и появляется подсказка.
+  const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('rogueshard-balance') : null;
+  const tell = () => { try { channel && channel.postMessage('changed'); } catch { /* fine */ } };
+  if (channel) channel.onmessage = async () => {
+    dirty = !!(await big.get(KEY.draft));
+    showState();
+    if (!warned) {
+      warned = true;
+      siteToast('Правки изменились в другой вкладке редактора. Сохранённое здесь их не затрёт, а чтобы увидеть их, обновите страницу.');
+    }
+  };
+
   async function getBalance() {
     try {
       const remote = await remoteFile();
       const r = await rebase(remote);
       current = r.text;
+      seenStore = current;
+      seenDoc = null;
       if (r.conflicts.length)
         note = 'Пока вы правили, файл в репозитории поменялся там же, где и у вас: ' + r.conflicts.slice(0, 8).join(', ')
           + (r.conflicts.length > 8 ? ' и ещё ' + (r.conflicts.length - 8) : '') + '. Оставлены ваши значения.';
@@ -168,6 +202,8 @@
     } catch (err) {
       // Нет сети: работаем с тем, что есть в браузере.
       current = (await big.get(KEY.draft)) || (await big.get(KEY.base));
+      seenStore = current;
+      seenDoc = null;
       note = 'Не удалось получить файл из репозитория (' + err.message + '). ' + (current ? 'Открыт сохранённый в браузере.' : '');
       if (!current) return reply('null');
     }
@@ -177,9 +213,21 @@
   async function postBalance(body) {
     current = body;
     const base = await big.get(KEY.base);
-    if (base && same(JSON.parse(body), JSON.parse(base))) { await big.del(KEY.draft); dirty = false; }
-    else { await big.set(KEY.draft, body); dirty = true; }
+    const now = (await big.get(KEY.draft)) || base;
+    let text = body;
+    if (now && now !== seenStore) {
+      // В хранилище не то, что знает редактор: перенести туда только правки этой вкладки.
+      const from = seenDoc || seenStore;
+      text = from ? pretty(merge3(JSON.parse(from), JSON.parse(body), JSON.parse(now), '', [])) : body;
+      seenStore = null;
+    } else {
+      seenStore = body;
+    }
+    seenDoc = body;
+    if (base && same(JSON.parse(text), JSON.parse(base))) { await big.del(KEY.draft); dirty = false; }
+    else { await big.set(KEY.draft, text); dirty = true; }
     showState();
+    tell();
     return reply({ ok: true });
   }
 
@@ -258,6 +306,17 @@
         siteToast('Отправлено в репозиторий.');
         break;
       }
+      tell();
+      // В репозитории теперь может быть больше, чем показывает редактор (правки другой вкладки,
+      // чужие правки, слитые при отправке). Несохранённого здесь уже нет - страницу можно обновить.
+      try {
+        const sent = await truth();
+        const shown = seenDoc || seenStore;
+        if (!dirty && sent && shown && !deepEq(JSON.parse(sent), JSON.parse(shown))) {
+          siteToast('В репозитории есть правки, которых нет на этой странице. Страница сейчас обновится и покажет их.');
+          setTimeout(() => location.reload(), 3000);
+        }
+      } catch { /* отправка уже прошла: сравнение не должно выдать её за ошибку */ }
     } catch (err) {
       if (err.status === 401 || err.status === 403 || err.status === 404) {
         store.del(KEY.token);
@@ -285,5 +344,14 @@
       if (note) siteToast(note);
       showState();
     }, 300);
+    // Документ редактора сразу после загрузки, в том виде, в каком он его сохраняет (tidyDoc
+    // из balance.js): от него считаются правки вкладки до первого сохранения.
+    const seen = setInterval(() => {
+      try {
+        if (typeof B === 'undefined' || !B.doc || typeof tidyDoc !== 'function') return;
+        clearInterval(seen);
+        if (seenDoc === null) seenDoc = pretty(tidyDoc(B.doc));
+      } catch { clearInterval(seen); }
+    }, 100);
   });
 })();
