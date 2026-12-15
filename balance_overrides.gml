@@ -17680,38 +17680,10 @@
       "add": false,
       "items": [
        {
-        "c": "dish",
-        "n": [
-         8,
-         10
-        ]
-       },
-       {
-        "c": "alcohol",
-        "n": [
-         4,
-         6
-        ]
-       },
-       {
         "c": "pastry",
         "n": [
-         4,
-         6
-        ]
-       },
-       {
-        "c": "dairy",
-        "n": [
-         3,
-         5
-        ]
-       },
-       {
-        "c": "fruit",
-        "n": [
-         3,
-         6
+         2,
+         4
         ]
        }
       ],
@@ -17730,22 +17702,8 @@
        {
         "i": "o_inv_bread",
         "n": [
-         1,
-         1
-        ]
-       },
-       {
-        "i": "o_inv_silver_plate",
-        "n": [
          0,
-         1
-        ]
-       },
-       {
-        "i": "o_inv_golden_plate",
-        "n": [
-         0,
-         1
+         0
         ]
        },
        {
@@ -17761,6 +17719,13 @@
          1,
          2
         ]
+       },
+       {
+        "i": "o_inv_baguette",
+        "n": [
+         1,
+         1
+        ]
        }
       ],
       "t": "obj"
@@ -17771,8 +17736,8 @@
        {
         "i": "o_inv_maen_bread",
         "n": [
-         0,
-         1
+         1,
+         2
         ]
        }
       ],
@@ -17796,7 +17761,143 @@
        1
       ]
      }
-    }
+    },
+    "stock": [
+     {
+      "t": "inherited"
+     },
+     {
+      "add": false,
+      "items": [],
+      "t": "cat"
+     },
+     {
+      "add": false,
+      "items": [
+       {
+        "i": "o_inv_wineskin",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_ale",
+        "n": [
+         3,
+         6
+        ]
+       },
+       {
+        "i": "o_inv_bread",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_clay_plate",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_wooden_plate",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_wooden_bowl",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_lentil_soup",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_potatoes_mushrooms",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_daytaler_stew",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_miner_stew",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_roast_vegs",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_basket_stew",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_salad_greens",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_salad_roots",
+        "n": [
+         1,
+         1
+        ]
+       }
+      ],
+      "t": "obj"
+     },
+     {
+      "add": true,
+      "items": [
+       {
+        "i": "o_inv_maen_bread",
+        "n": [
+         1,
+         2
+        ]
+       }
+      ],
+      "t": "obj"
+     },
+     {
+      "items": [
+       "o_inv_recipe_daytaler_stew",
+       "o_inv_recipe_basket_stew",
+       "o_inv_recipe_miner_stew",
+       "o_inv_recipe_roast_vegs"
+      ],
+      "t": "single"
+     }
+    ]
    },
    "o_npc_innkeeper_daughter_gq": {
     "create": {
@@ -17808,7 +17909,99 @@
        1
       ]
      }
-    }
+    },
+    "stock": [
+     {
+      "t": "inherited"
+     },
+     {
+      "add": false,
+      "items": [],
+      "t": "cat"
+     },
+     {
+      "add": false,
+      "items": [
+       {
+        "i": "o_inv_wineskin",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_ale",
+        "n": [
+         2,
+         3
+        ]
+       },
+       {
+        "i": "o_inv_clay_plate",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_wooden_plate",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_wooden_bowl",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_bread",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_potatoes_mushrooms",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_daytaler_stew",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_lentil_soup",
+        "n": [
+         1,
+         1
+        ]
+       }
+      ],
+      "t": "obj"
+     },
+     {
+      "add": true,
+      "items": [
+       {
+        "i": "o_inv_maen_bread",
+        "n": [
+         1,
+         1
+        ]
+       }
+      ],
+      "t": "obj"
+     }
+    ]
    },
    "o_npc_innkeeper_brynn_ch": {
     "create": {
@@ -17820,7 +18013,152 @@
        1
       ]
      }
-    }
+    },
+    "stock": [
+     {
+      "t": "inherited"
+     },
+     {
+      "add": false,
+      "items": [
+       {
+        "c": "fish",
+        "n": [
+         3,
+         5
+        ]
+       }
+      ],
+      "t": "cat"
+     },
+     {
+      "add": false,
+      "items": [
+       {
+        "i": "o_inv_wineskin",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_ale",
+        "n": [
+         2,
+         4
+        ]
+       },
+       {
+        "i": "o_inv_bread",
+        "n": [
+         1,
+         3
+        ]
+       },
+       {
+        "i": "o_inv_salt",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_clay_plate",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_wooden_plate",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_wooden_bowl",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_fried_eggs",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": {
+         "one_of": [
+          "o_inv_lentil_soup",
+          "o_inv_mushroom_stew",
+          "o_inv_peasant_soup"
+         ]
+        },
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_fish_stick",
+        "n": [
+         1,
+         3
+        ]
+       },
+       {
+        "i": "o_inv_fish_broth",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_fish_herbs",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_stuffed_crab",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_mussel_stew",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_salad_mushrooms",
+        "n": [
+         0,
+         2
+        ]
+       }
+      ],
+      "t": "obj"
+     },
+     {
+      "items": [
+       "o_inv_recipe_fish_herbs",
+       "o_inv_recipe_fish_broth",
+       "o_inv_recipe_fish_vegs",
+       "o_inv_recipe_stuffed_crab",
+       "o_inv_recipe_mussel_stew"
+      ],
+      "t": "single"
+     }
+    ]
    },
    "o_npc_inn_hostess_ch": {
     "create": {
@@ -17832,7 +18170,80 @@
        1
       ]
      }
-    }
+    },
+    "stock": [
+     {
+      "t": "inherited"
+     },
+     {
+      "t": "cat",
+      "items": [
+       {
+        "c": "fish",
+        "n": [
+         1,
+         2
+        ]
+       }
+      ],
+      "add": false
+     },
+     {
+      "t": "obj",
+      "items": [
+       {
+        "i": "o_inv_bread",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_clay_plate",
+        "n": [
+         1,
+         3
+        ]
+       },
+       {
+        "i": "o_inv_ale",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_fried_eggs",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_fish_stick",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_fish_broth",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_peasant_soup",
+        "n": [
+         1,
+         1
+        ]
+       }
+      ],
+      "add": true
+     }
+    ]
    },
    "o_npc_innkeeper_brynn_ot": {
     "create": {
@@ -17844,7 +18255,165 @@
        1
       ]
      }
-    }
+    },
+    "stock": [
+     {
+      "t": "inherited"
+     },
+     {
+      "add": false,
+      "items": [],
+      "t": "cat"
+     },
+     {
+      "add": false,
+      "items": [
+       {
+        "i": "o_inv_wineskin",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_ale",
+        "n": [
+         2,
+         4
+        ]
+       },
+       {
+        "i": "o_inv_bread",
+        "n": [
+         2,
+         3
+        ]
+       },
+       {
+        "i": "o_inv_clay_plate",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_wooden_plate",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_wooden_bowl",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_mead",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_grill_stick",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_potatoes_mushrooms",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_omelette_meat",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_omelette_vegs",
+        "n": [
+         0,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_hunter_drumsticks",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_meatballs",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_crockpot_stew",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_garlic_cheese",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_salad_vegs",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_pancakes",
+        "n": [
+         1,
+         2
+        ]
+       }
+      ],
+      "t": "obj"
+     },
+     {
+      "add": true,
+      "items": [
+       {
+        "i": "o_inv_maen_bread",
+        "n": [
+         0,
+         0
+        ]
+       }
+      ],
+      "t": "obj"
+     },
+     {
+      "items": [
+       "o_inv_recipe_garlic_cheese",
+       "o_inv_recipe_omelette_meat",
+       "o_inv_recipe_omelette_vegs",
+       "o_inv_recipe_hunter_drumsticks",
+       "o_inv_recipe_crockpot_stew"
+      ],
+      "t": "single"
+     }
+    ]
    },
    "o_npc_innkeeper_wife_ot": {
     "create": {
@@ -17856,7 +18425,99 @@
        1
       ]
      }
-    }
+    },
+    "stock": [
+     {
+      "t": "inherited"
+     },
+     {
+      "add": false,
+      "items": [],
+      "t": "cat"
+     },
+     {
+      "add": false,
+      "items": [
+       {
+        "i": "o_inv_wineskin",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_ale",
+        "n": [
+         2,
+         4
+        ]
+       },
+       {
+        "i": "o_inv_clay_plate",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_wooden_plate",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_wooden_bowl",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_grill_stick",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_omelette_meat",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_omelette_vegs",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_bread",
+        "n": [
+         1,
+         1
+        ]
+       }
+      ],
+      "t": "obj"
+     },
+     {
+      "add": true,
+      "items": [
+       {
+        "i": "o_inv_maen_bread",
+        "n": [
+         0,
+         0
+        ]
+       }
+      ],
+      "t": "obj"
+     }
+    ]
    },
    "o_npc_merchant01d": {
     "create": {
