@@ -189,6 +189,17 @@ function mergeSharedTables() {
   setTimeout(() => toast('Shared by both modes now: the Dungeons edits of ' + merged.join(', ') + ' moved into the shared tables'), 0);
 }
 
+// The grid's box ends at the bottom of the window, wherever the header above it ends. The box
+// scrolls both ways and its horizontal bar sits on its bottom edge: with a fixed height
+// (100vh - 210px) a taller header - the Items tab's two-line note on Normal and its three rows of
+// column groups - pushed that edge below the window, and the bar was out of sight (15.12.2026).
+function fitWrap(wrap) {
+  if (!wrap || !wrap.isConnected) return;
+  const top = wrap.getBoundingClientRect().top + window.scrollY;
+  wrap.style.maxHeight = Math.max(240, window.innerHeight - top - 14) + 'px';
+}
+window.addEventListener('resize', () => fitWrap(document.querySelector('.bal-wrap')));
+
 // A line under a table's title. A table split by mode (mobs with their loot and skills, chests,
 // items) says in both modes where an edit goes (04.12.2026, the user's request): the Dungeons take
 // the normal game's values as their base. A shared table says so while the switch is on Dungeons.
@@ -723,6 +734,8 @@ function renderTable(spec, openKey) {
 
   const wrap = el('div', { class: 'bal-wrap' });
   view.append(wrap);
+  fitWrap(wrap);
+  requestAnimationFrame(() => fitWrap(wrap));   // once more after the header has wrapped
   wrap.addEventListener('mouseover', (e) => {
     const th = e.target.closest('.bal-thumb');
     if (th && th.firstChild) showPreview(name, th.closest('tr').dataset.key, th);
