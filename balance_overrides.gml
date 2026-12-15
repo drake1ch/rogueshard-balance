@@ -10837,7 +10837,7 @@
      "Healing_Received": "2"
     },
     "Antique Copper Ring": {
-     "Price": "45",
+     "Price": "40",
      "MaxDuration": "25",
      "max_hp": "1",
      "Health_Restoration": "2",
@@ -10848,8 +10848,8 @@
      "Price": "10",
      "MaxDuration": "20",
      "FMB": "",
-     "Nature_Resistance": "2",
-     "Magic_Resistance": "2",
+     "Nature_Resistance": "3",
+     "Magic_Resistance": "3",
      "Rending_Resistance": ""
     },
     "Bronze Amethyst Ring": {
@@ -10860,38 +10860,38 @@
      "Healing_Received": "3",
      "Received_XP": "",
      "Bleeding_Resistance": "3",
-     "Fatigue_Gain": ""
+     "Fatigue_Gain": "",
+     "tags": "special exc"
     },
     "Brass Signet": {
      "Tier": "2",
-     "Price": "25",
+     "Price": "30",
      "MaxDuration": "25",
      "FMB": "",
-     "Fortitude": "2",
-     "Nature_Resistance": "3",
-     "Magic_Resistance": "3",
+     "Fortitude": "3",
+     "Nature_Resistance": "5",
+     "Magic_Resistance": "5",
      "Rending_Resistance": ""
     },
     "Steel Signet": {
      "Tier": "2",
-     "Price": "45",
+     "Price": "40",
      "MaxDuration": "25",
      "PRR": "",
      "Block_Power": "",
-     "FMB": "-1",
-     "Hit_Chance": "1",
+     "FMB": "-2",
      "Armor_Piercing": "",
-     "CRT": "1"
+     "CRT": "2"
     },
     "Brass Agate Ring": {
-     "Price": "75",
+     "Price": "125",
      "MaxDuration": "30",
-     "Crit_Avoid": "2",
      "FMB": "",
-     "Fortitude": "4",
+     "Fortitude": "5",
      "Physical_Resistance": "",
-     "Nature_Resistance": "4",
-     "Magic_Resistance": "4"
+     "Nature_Resistance": "5",
+     "Magic_Resistance": "5",
+     "Hit_Chance": "1"
     },
     "Silver Ring": {
      "Price": "35",
@@ -10900,99 +10900,109 @@
      "max_hp": "",
      "Bleeding_Resistance": "",
      "Nature_Resistance": "4",
-     "Magic_Resistance": "4"
+     "Magic_Resistance": "4",
+     "tags": "special exc"
     },
     "Exquisite Silver Ring": {
      "Tier": "4",
-     "Price": "250",
+     "Price": "450",
      "MaxDuration": "35",
-     "Crit_Avoid": "3",
+     "Crit_Avoid": "5",
      "Fortitude": "5",
      "max_hp": "",
      "Bleeding_Resistance": "",
-     "Pain_Resistance": "4",
-     "Physical_Resistance": "1",
-     "Nature_Resistance": "6",
-     "Magic_Resistance": "6"
+     "Nature_Resistance": "7",
+     "Magic_Resistance": "7",
+     "Hit_Chance": "2"
     },
     "Silver Jade Ring": {
      "Tier": "4",
-     "Price": "550",
+     "Price": "500",
      "MaxDuration": "35",
-     "Damage_Received": "-1",
      "max_hp": "4",
      "Health_Restoration": "3",
-     "Healing_Received": "3",
-     "Bleeding_Resistance": "6"
+     "Healing_Received": "4",
+     "Bleeding_Resistance": "5",
+     "Hit_Chance": "2"
     },
     "Berserk Ring": {
-     "Tier": "2",
-     "Price": "50",
-     "MaxDuration": "25",
+     "Tier": "1",
+     "Price": "20",
+     "MaxDuration": "20",
      "FMB": "-1",
      "Armor_Damage": "",
      "CRT": "1",
-     "CRTD": "2",
+     "CRTD": "",
      "Damage_Received": ""
     },
     "Silver Amethyst Ring": {
      "Tier": "3",
-     "Price": "180",
+     "Price": "150",
      "MaxDuration": "30",
      "FMB": "",
      "max_hp": "3",
      "Health_Restoration": "2",
      "Healing_Received": "3",
      "Received_XP": "",
-     "Bleeding_Resistance": "4"
+     "Bleeding_Resistance": "",
+     "Hit_Chance": "1"
     },
     "Silver Aquamarine Ring": {
      "Tier": "3",
-     "Price": "105",
+     "Price": "150",
      "MaxDuration": "30",
-     "MP_Restoration": "1",
+     "MP_Restoration": "2",
      "Abilities_Energy_Cost": "-3",
      "max_hp": "",
      "Bleeding_Resistance": "",
-     "Magic_Resistance": ""
+     "Magic_Resistance": "",
+     "MP": "4",
+     "FMB": "-2"
     },
     "Silver Topaz Ring": {
      "Tier": "3",
-     "Price": "250",
+     "Price": "150",
      "MaxDuration": "30",
      "FMB": "-2",
      "CRT": "2",
-     "CRTD": "3",
      "Bleeding_Resistance": "",
-     "Nature_Resistance": ""
+     "Nature_Resistance": "",
+     "Hit_Chance": "",
+     "Cooldown_Reduction": "-3"
     },
     "Silver Emerald Ring": {
      "Price": "1000",
      "MaxDuration": "40",
      "FMB": "",
-     "Damage_Received": "-2",
-     "Health_Restoration": "4"
+     "Health_Restoration": "4",
+     "max_hp": "5",
+     "Bleeding_Resistance": "5",
+     "Pain_Resistance": "5",
+     "Hit_Chance": "3"
     },
     "Silver Sapphire Ring": {
-     "Price": "630",
+     "Price": "1000",
      "MaxDuration": "40",
-     "MP": "10",
+     "MP": "8",
      "Abilities_Energy_Cost": "-5",
-     "Manasteal": "1",
+     "Manasteal": "5",
      "Bleeding_Resistance": "",
      "Fatigue_Gain": "5",
-     "Magic_Resistance": ""
+     "Magic_Resistance": "",
+     "MP_Restoration": "4",
+     "FMB": "-4"
     },
     "Silver Ruby Ring": {
      "Tier": "4",
      "MaxDuration": "35",
-     "FMB": "-4",
+     "FMB": "-3",
      "Hit_Chance": "",
      "CRT": "3",
      "CRTD": "5",
-     "Cooldown_Reduction": "-2",
+     "Cooldown_Reduction": "-5",
      "Bleeding_Resistance": "",
-     "Nature_Resistance": ""
+     "Nature_Resistance": "",
+     "Price": "475"
     },
     "Gold Ring": {
      "Price": "50",
@@ -11029,12 +11039,13 @@
     "Gold Aquamarine Ring": {
      "Price": "300",
      "MaxDuration": "35",
-     "MP": "7",
-     "MP_Restoration": "2",
+     "MP": "6",
+     "MP_Restoration": "3",
      "Abilities_Energy_Cost": "-4",
      "Magic_Power": "",
      "Miracle_Power": "",
-     "Fatigue_Gain": "3"
+     "Fatigue_Gain": "3",
+     "FMB": "-3"
     },
     "Gold Ruby Ring": {
      "Price": "600",
@@ -11044,21 +11055,21 @@
      "CRTD": "5",
      "MP": "",
      "Magic_Power": "",
-     "Cooldown_Reduction": "-2"
+     "Cooldown_Reduction": "-2",
+     "tags": "special exc"
     },
     "Gold Diamond Ring": {
-     "Price": "1200",
+     "Price": "1000",
      "MaxDuration": "40",
-     "FMB": "-1",
-     "Hit_Chance": "5",
-     "Weapon_Damage": "2",
+     "FMB": "-4",
      "CRT": "4",
-     "CRTD": "6",
+     "CRTD": "5",
      "MP": "",
      "MP_Restoration": "",
      "Spells_Energy_Cost": "",
      "Magic_Power": "",
-     "Cooldown_Reduction": "-4"
+     "Cooldown_Reduction": "-5",
+     "Damage_Received": "-3"
     },
     "Gold Sapphire Ring": {
      "Price": "900",
@@ -11080,52 +11091,55 @@
      "CRT": "6",
      "CRTD": "8",
      "MP": "",
-     "Magic_Power": ""
+     "Magic_Power": "",
+     "tags": "special exc"
     },
     "Silver Insert Gold Ring": {
-     "Price": "25",
-     "MP": "3",
+     "Price": "40",
+     "MP": "2",
      "MP_Restoration": "1",
      "Magic_Power": "",
      "max_hp": "",
-     "Bleeding_Resistance": ""
+     "Bleeding_Resistance": "",
+     "FMB": "-1"
     },
     "Morion Ring": {
      "Tier": "5",
-     "Price": "800",
+     "Price": "900",
      "MaxDuration": "40",
-     "Crit_Avoid": "4",
+     "Crit_Avoid": "5",
      "Weapon_Damage": "",
-     "Fortitude": "7",
+     "Fortitude": "5",
      "Magic_Power": "",
      "max_hp": "",
      "Damage_Returned": "5",
-     "Stun_Resistance": "3",
-     "Pain_Resistance": "6",
-     "Physical_Resistance": "2",
-     "Nature_Resistance": "8",
-     "Magic_Resistance": "8",
-     "Unholy_Resistance": "8"
+     "Nature_Resistance": "10",
+     "Magic_Resistance": "10",
+     "Unholy_Resistance": "5",
+     "Hit_Chance": "3"
     },
     "Copper Chain": {
      "MaxDuration": "20",
-     "max_hp": "1"
+     "max_hp": "1",
+     "Health_Restoration": "2"
     },
     "Crude Amulet": {
      "MaxDuration": "20",
      "PRR": "",
      "EVS": "",
-     "Physical_Resistance": "3",
-     "Nature_Resistance": "3"
+     "Nature_Resistance": "5",
+     "Magic_Resistance": "5",
+     "Price": "15"
     },
     "Amber Amulet": {
-     "Price": "100",
+     "Price": "90",
      "MaxDuration": "25",
      "max_hp": "2",
-     "Health_Restoration": "2",
+     "Health_Restoration": "3",
      "Healing_Received": "5",
      "Bleeding_Resistance": "3",
-     "Stun_Resistance": ""
+     "Stun_Resistance": "",
+     "Hit_Chance": "1"
     },
     "Hilda Amulet": {
      "MaxDuration": "25",
@@ -11140,25 +11154,25 @@
      "Rending_Resistance": ""
     },
     "Silver Aquamarine Amulet": {
-     "Price": "210",
+     "Price": "350",
      "MaxDuration": "30",
      "Fortitude": "",
-     "MP": "10",
-     "MP_Restoration": "2",
+     "MP": "7",
+     "MP_Restoration": "4",
      "Abilities_Energy_Cost": "-5",
-     "max_hp": ""
+     "max_hp": "",
+     "FMB": "-3"
     },
     "Runic Amulet": {
-     "Price": "300",
+     "Price": "325",
      "MaxDuration": "30",
      "PRR": "",
      "EVS": "",
-     "Crit_Avoid": "4",
      "FMB": "",
-     "Fortitude": "6",
-     "Physical_Resistance": "4",
-     "Nature_Resistance": "6",
-     "Magic_Resistance": "6"
+     "Physical_Resistance": "5",
+     "Nature_Resistance": "5",
+     "Magic_Resistance": "5",
+     "Hit_Chance": "2"
     },
     "Silver Amethyst Amulet": {
      "Tier": "3",
@@ -11167,59 +11181,61 @@
      "Crit_Avoid": "",
      "Fortitude": "",
      "max_hp": "4",
-     "Health_Restoration": "3",
+     "Health_Restoration": "4",
      "Healing_Received": "5",
      "Received_XP": "",
-     "Bleeding_Resistance": "5"
+     "Bleeding_Resistance": "5",
+     "Hit_Chance": "2"
     },
     "Warding Hand Amulet": {
-     "Price": "777",
-     "MaxDuration": "44",
+     "Price": "2500",
+     "MaxDuration": "45",
      "PRR": "5",
      "EVS": "5",
      "Crit_Avoid": "10",
      "Damage_Received": "",
-     "Fortitude": "7",
-     "Knockback_Resistance": "5",
-     "Pain_Resistance": "15",
-     "Physical_Resistance": "5",
-     "Nature_Resistance": "5",
-     "Magic_Resistance": "5",
-     "Unholy_Resistance": "10"
+     "Pain_Resistance": "10",
+     "Physical_Resistance": "10",
+     "Nature_Resistance": "10",
+     "Magic_Resistance": "10",
+     "Unholy_Resistance": "",
+     "Hit_Chance": "5",
+     "Tier": "5"
     },
     "Silver Emerald Amulet": {
      "Price": "2200",
      "MaxDuration": "50",
      "Crit_Avoid": "",
-     "Damage_Received": "-5",
      "Fortitude": "",
      "Health_Restoration": "5",
      "Bleeding_Resistance": "10",
-     "tags": "aldor"
+     "tags": "aldor",
+     "Pain_Resistance": "10",
+     "Hit_Chance": "4"
     },
     "Crescent Amulet": {
      "Price": "1300",
      "MaxDuration": "30",
      "Crit_Avoid": "",
      "Fortitude": "",
-     "MP": "20",
-     "MP_Restoration": "4",
+     "MP": "15",
+     "MP_Restoration": "8",
      "Abilities_Energy_Cost": "-10",
      "VSN": "",
      "max_hp": "",
-     "Manasteal": "3",
+     "Manasteal": "5",
      "Fatigue_Gain": "10",
-     "tags": "elven aldor"
+     "FMB": "-5"
     },
     "Lucky Talisman": {
-     "Price": "85",
-     "Fortitude": "4",
+     "Price": "90",
      "MP": "",
      "Miscast_Chance": "",
      "Miracle_Chance": "",
      "Physical_Resistance": "3",
      "Nature_Resistance": "5",
-     "Magic_Resistance": "5"
+     "Magic_Resistance": "5",
+     "Hit_Chance": "1"
     },
     "Hexer Talisman": {
      "rarity": "Unique",
@@ -11250,14 +11266,15 @@
      "Tier": "4",
      "Price": "1100",
      "MaxDuration": "35",
-     "Damage_Received": "-3",
      "MP": "",
      "Magic_Power": "",
      "Miracle_Chance": "",
      "max_hp": "7",
-     "Health_Restoration": "4",
+     "Health_Restoration": "5",
      "Healing_Received": "7",
-     "Bleeding_Resistance": "7"
+     "Bleeding_Resistance": "7",
+     "Hit_Chance": "3",
+     "Pain_Resistance": "5"
     },
     "Phylactery Talisman": {
      "Tier": "4",
@@ -11280,13 +11297,14 @@
      "Magic_Resistance": "6"
     },
     "Sapphire Talisman": {
-     "Price": "600",
-     "MP": "15",
-     "MP_Restoration": "3",
+     "Price": "1100",
+     "MP": "10",
+     "MP_Restoration": "6",
      "Abilities_Energy_Cost": "-7",
      "Magic_Power": "",
      "Miracle_Chance": "",
-     "Fatigue_Gain": "5"
+     "Fatigue_Gain": "5",
+     "FMB": "-4"
     },
     "Venemist Talisman": {
      "Magic_Power": "10",
@@ -11298,18 +11316,17 @@
      "Magic_Resistance": "6"
     },
     "Gold Diamond Talisman": {
-     "Price": "2400",
+     "Price": "2200",
      "FMB": "-5",
-     "Hit_Chance": "5",
-     "Weapon_Damage": "3",
+     "Weapon_Damage": "4",
      "CRT": "5",
      "CRTD": "10",
      "MP": "",
      "MP_Restoration": "",
      "Magic_Power": "",
      "Miracle_Chance": "",
-     "Cooldown_Reduction": "-5",
-     "VSN": "1"
+     "Damage_Received": "-4",
+     "Armor_Piercing": "10"
     },
     "Gold Sapphire Talisman": {
      "Price": "1900",
@@ -11338,15 +11355,17 @@
      "Magic_Resistance": "8"
     },
     "Fang Pendant": {
-     "Price": "30",
+     "Price": "20",
      "MaxDuration": "20",
-     "Hit_Chance": "1"
+     "FMB": "-1"
     },
     "Bow Pendant": {
      "Price": "90",
      "MaxDuration": "25",
      "FMB": "-2",
-     "CRT": "2"
+     "CRT": "2",
+     "Hit_Chance": "",
+     "Armor_Piercing": "3"
     },
     "Trophies Necklace": {
      "Price": "100",
@@ -11354,7 +11373,8 @@
      "FMB": "-2",
      "Hit_Chance": "",
      "CRT": "2",
-     "CRTD": "5"
+     "CRTD": "5",
+     "tags": "special exc"
     },
     "Jorgrim Pendant": {
      "Price": "150",
@@ -11368,38 +11388,36 @@
     },
     "Pearl Necklace": {
      "Tier": "4",
-     "Price": "800",
+     "Price": "1000",
      "MaxDuration": "35",
-     "Crit_Avoid": "6",
-     "Hit_Chance": "",
-     "Fortitude": "8",
+     "Hit_Chance": "3",
      "Cooldown_Reduction": "",
-     "Knockback_Resistance": "4",
-     "Pain_Resistance": "6",
-     "Physical_Resistance": "5",
-     "Nature_Resistance": "8",
-     "Magic_Resistance": "8"
+     "Physical_Resistance": "7",
+     "Nature_Resistance": "7",
+     "Magic_Resistance": "7",
+     "Damage_Returned": "5"
     },
     "Lazurite Pendant": {
      "Tier": "2",
-     "Price": "80",
+     "Price": "90",
      "MaxDuration": "25",
-     "MP": "7",
-     "MP_Restoration": "1",
-     "Abilities_Energy_Cost": "-3",
+     "MP_Restoration": "2",
      "Skills_Energy_Cost": "",
-     "Nature_Resistance": ""
+     "Nature_Resistance": "",
+     "FMB": "-2"
     },
     "Carved Topaz Pendant": {
      "Tier": "3",
-     "Price": "400",
+     "Price": "325",
      "MaxDuration": "30",
      "FMB": "-3",
      "CRT": "3",
      "CRTD": "5",
      "MP_Restoration": "",
      "Skills_Energy_Cost": "",
-     "Cooldown_Reduction": ""
+     "Cooldown_Reduction": "",
+     "Hit_Chance": "",
+     "Armor_Piercing": "5"
     },
     "Pagan Pendant": {
      "Crit_Avoid": "",
@@ -11415,31 +11433,32 @@
     },
     "Ruby Pendant": {
      "Tier": "4",
-     "Price": "1300",
+     "Price": "1100",
      "MaxDuration": "35",
      "FMB": "-4",
      "CRT": "4",
      "CRTD": "7",
      "MP_Restoration": "",
      "Skills_Energy_Cost": "",
-     "Cooldown_Reduction": "-3",
-     "Bleeding_Resistance": ""
+     "Cooldown_Reduction": "",
+     "Bleeding_Resistance": "",
+     "Hit_Chance": "",
+     "Armor_Piercing": "7",
+     "Damage_Received": "-4"
     },
     "Everflaming Pendant": {
-     "Price": "1800",
+     "Price": "2125",
      "MaxDuration": "40",
-     "Crit_Avoid": "8",
+     "Crit_Avoid": "10",
      "CRT": "",
-     "Fortitude": "10",
+     "Fortitude": "",
      "Cooldown_Reduction": "",
      "Damage_Returned": "10",
-     "Knockback_Resistance": "5",
-     "Stun_Resistance": "5",
-     "Pain_Resistance": "8",
-     "Physical_Resistance": "6",
+     "Physical_Resistance": "10",
      "Nature_Resistance": "10",
      "Magic_Resistance": "10",
-     "Fire_Resistance": "15"
+     "Fire_Resistance": "",
+     "Hit_Chance": "4"
     },
     "Worn Cloak": {
      "EVS": "",
