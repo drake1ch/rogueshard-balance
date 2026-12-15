@@ -17726,6 +17726,125 @@
          1,
          1
         ]
+       },
+       {
+        "i": "o_inv_fondue",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_honey_glazed_ham",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_harpy_omelette",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_truffle_steak",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_truffle_salad",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_rassolnik",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_honey_azurecap",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_jibean_roast",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_glazed_wolf_tongue",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_apples_liver",
+        "n": [
+         0,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_pickled_cabbage",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_mannshire_salad",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_fruit_pottage",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_riquemanger",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_honey_crispels",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_wine1",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_wine2",
+        "n": [
+         1,
+         1
+        ]
        }
       ],
       "t": "obj"
@@ -17745,7 +17864,13 @@
      },
      {
       "items": [
-       "o_inv_recipe_jibean_roast"
+       "o_inv_recipe_fruit_pottage",
+       "o_inv_recipe_honey_crispels",
+       "o_inv_recipe_riquemanger",
+       "o_inv_recipe_pickled_cabbage",
+       "o_inv_recipe_mannshire_salad",
+       "o_inv_recipe_honey_glazed_ham",
+       "o_inv_recipe_harpy_omelette"
       ],
       "t": "single"
      }
@@ -17845,13 +17970,6 @@
         ]
        },
        {
-        "i": "o_inv_roast_vegs",
-        "n": [
-         1,
-         1
-        ]
-       },
-       {
         "i": "o_inv_basket_stew",
         "n": [
          1,
@@ -17867,6 +17985,27 @@
        },
        {
         "i": "o_inv_salad_roots",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "i": "o_inv_wine",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_mead",
+        "n": [
+         1,
+         2
+        ]
+       },
+       {
+        "i": "o_inv_crockpot_stew",
         "n": [
          1,
          1
@@ -17893,7 +18032,7 @@
        "o_inv_recipe_daytaler_stew",
        "o_inv_recipe_basket_stew",
        "o_inv_recipe_miner_stew",
-       "o_inv_recipe_roast_vegs"
+       "o_inv_recipe_crockpot_stew"
       ],
       "t": "single"
      }
@@ -18360,13 +18499,6 @@
         ]
        },
        {
-        "i": "o_inv_crockpot_stew",
-        "n": [
-         1,
-         1
-        ]
-       },
-       {
         "i": "o_inv_garlic_cheese",
         "n": [
          1,
@@ -18385,6 +18517,13 @@
         "n": [
          1,
          2
+        ]
+       },
+       {
+        "i": "o_inv_roast_vegs",
+        "n": [
+         1,
+         1
         ]
        }
       ],
@@ -18409,7 +18548,7 @@
        "o_inv_recipe_omelette_meat",
        "o_inv_recipe_omelette_vegs",
        "o_inv_recipe_hunter_drumsticks",
-       "o_inv_recipe_crockpot_stew"
+       "o_inv_recipe_roast_vegs"
       ],
       "t": "single"
      }
