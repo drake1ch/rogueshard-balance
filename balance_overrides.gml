@@ -15098,20 +15098,48 @@
       "Received_XP": ""
      },
      "fish_herbs": {
-      "Price": "35",
-      "Received_XP": ""
+      "Price": "80",
+      "Received_XP": "",
+      "Duration": "1440",
+      "Immunity": "4",
+      "Pain_Resistance": "7",
+      "MoraleSituational": "2",
+      "Fatigue_Gain": "15",
+      "Fatigue": "-3",
+      "DishGroup": "hearty"
      },
      "mussel_stew": {
       "Price": "38",
       "Received_XP": ""
      },
      "fish_broth": {
-      "Price": "24",
-      "Received_XP": ""
+      "Price": "50",
+      "Received_XP": "",
+      "Duration": "1080",
+      "Immunity": "3",
+      "Healing_Received": "",
+      "Fortitude": "",
+      "DishGroup": "hearty",
+      "Fatigue": "-2",
+      "Fatigue_Gain": "10",
+      "MP_Restoration": "4",
+      "MoraleSituational": "1",
+      "Pain_Resistance": "5"
      },
      "fish_vegs": {
-      "Price": "40",
-      "Received_XP": ""
+      "Price": "110",
+      "Received_XP": "",
+      "Duration": "1800",
+      "Hunger": "-25",
+      "Pain_Resistance": "10",
+      "MoraleDiet": "3",
+      "MoraleSituational": "3",
+      "Health_Restoration": "",
+      "MP_Restoration": "6",
+      "Fatigue": "-3",
+      "Fatigue_Gain": "20",
+      "Pain_Change": "-0.02",
+      "DishGroup": "hearty"
      },
      "treatise_pyro1": {
       "Price": "75"
@@ -15250,6 +15278,184 @@
      },
      "truffle_cooked": {
       "Price": "25"
+     },
+     "baguette": {
+      "Price": "15"
+     },
+     "fried_eggs": {
+      "Price": "10",
+      "Duration": "",
+      "Hunger_Resistance": "",
+      "Hunger": "-12",
+      "max_mp": "",
+      "Fatigue": "",
+      "DishGroup": "hearty"
+     },
+     "peasant_soup": {
+      "Price": "11",
+      "Duration": "",
+      "Hunger": "-12",
+      "Healing_Received": "",
+      "Fortitude": "",
+      "DishGroup": "hearty"
+     },
+     "lentil_soup": {
+      "DishGroup": "hearty",
+      "Price": "15",
+      "Duration": "360",
+      "Hunger": "-15",
+      "MoraleDiet": "",
+      "SanitySituational": "",
+      "Healing_Received": "",
+      "Hunger_Resistance": "5",
+      "Fortitude": ""
+     },
+     "skilly": {
+      "DishGroup": "hearty"
+     },
+     "mushroom_stew": {
+      "DishGroup": "hearty",
+      "Price": "15",
+      "Duration": "360",
+      "Hunger": "-15",
+      "Thirsty": "-8",
+      "Immunity": "",
+      "Healing_Received": "",
+      "Fatigue_Gain": "5",
+      "Fortitude": ""
+     },
+     "grill_stick": {
+      "DishGroup": "hearty",
+      "Price": "15",
+      "Duration": "360",
+      "Hunger": "-15",
+      "Hunger_Resistance": "5",
+      "MP_Restoration": ""
+     },
+     "fish_stick": {
+      "DishGroup": "hearty",
+      "Price": "16",
+      "Duration": "360",
+      "Hunger_Resistance": "",
+      "Immunity": "1",
+      "MP_Restoration": "",
+      "Fatigue_Change": "5"
+     },
+     "potatoes_mushrooms": {
+      "DishGroup": "hearty",
+      "Price": "20",
+      "Duration": "720",
+      "Hunger_Resistance": "5",
+      "max_mp": "2",
+      "MP_Restoration": "",
+      "Fatigue_Gain": "10"
+     },
+     "omelette_vegs": {
+      "Price": "20",
+      "Duration": "720",
+      "Hunger_Resistance": "7",
+      "Immunity": "1",
+      "max_mp": "",
+      "MP_Restoration": "2",
+      "Fatigue_Gain": "7",
+      "DishGroup": "hearty"
+     },
+     "omelette_meat": {
+      "DishGroup": "hearty",
+      "Price": "20",
+      "Duration": "720",
+      "Hunger": "-20",
+      "Hunger_Resistance": "10",
+      "MoraleDiet": "1",
+      "max_mp": "",
+      "MP_Restoration": "",
+      "Fatigue_Gain": "5",
+      "Fortitude": "3"
+     },
+     "daytaler_stew": {
+      "Duration": "1080",
+      "Price": "50",
+      "Hunger": "-25",
+      "Pain_Resistance": "5",
+      "MoraleDiet": "1",
+      "Healing_Received": "",
+      "Fatigue": "-5",
+      "Fatigue_Gain": "5",
+      "DishGroup": "hearty"
+     },
+     "miner_stew": {
+      "DishGroup": "hearty",
+      "Price": "50",
+      "Duration": "1080",
+      "Hunger_Resistance": "5",
+      "Healing_Received": "",
+      "Fatigue": "-3",
+      "MP_Restoration": "4",
+      "max_mp": "4",
+      "Fortitude": ""
+     },
+     "rockeater_flesh": {
+      "Price": "5"
+     },
+     "rockeater_flesh_raw": {
+      "Price": "5"
+     },
+     "salt": {
+      "Price": "15"
+     },
+     "hunter_drumsticks": {
+      "Price": "80",
+      "Duration": "1440",
+      "Hunger": "-30",
+      "Pain_Resistance": "7",
+      "MoraleDiet": "2",
+      "Fatigue": "-7",
+      "Fatigue_Gain": "10",
+      "Fortitude": "7",
+      "Bleeding_Resistance": "",
+      "Rending_Resistance": "",
+      "DishGroup": "hearty",
+      "MP_Restoration": ""
+     },
+     "meatballs": {
+      "DishGroup": "hearty",
+      "Price": "80",
+      "Duration": "1440",
+      "Hunger": "-28",
+      "Hunger_Resistance": "10",
+      "MP_Restoration": "5",
+      "max_mp": "7",
+      "Fatigue_Gain": "20",
+      "CRTD": ""
+     },
+     "roast_vegs": {
+      "Price": "110",
+      "Duration": "1800",
+      "Hunger": "-30",
+      "Pain_Resistance": "10",
+      "max_hp": "4",
+      "MP_Restoration": "",
+      "Fatigue": "-8",
+      "Fatigue_Gain": "15",
+      "CRTD": "",
+      "Fortitude": "10",
+      "DishGroup": "hearty"
+     },
+     "crockpot_stew": {
+      "Price": "110",
+      "Duration": "1800",
+      "Hunger": "-28",
+      "Hunger_Resistance": "15",
+      "Thirsty": "",
+      "Healing_Received": "",
+      "max_mp": "10",
+      "MP_Restoration": "6",
+      "Fatigue": "-5",
+      "Fatigue_Change": "-0.01",
+      "Fatigue_Gain": "25",
+      "FMB": "",
+      "Fortitude": "",
+      "DishGroup": "hearty"
      }
     }
    }
