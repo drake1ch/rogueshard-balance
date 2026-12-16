@@ -14655,6 +14655,9 @@
      "MP_Restoration": "8",
      "Fatigue_Change": "-0.01",
      "DishGroup": "healthy"
+    },
+    "spice_jibei": {
+     "Price": "50"
     }
    },
    "rows": [
