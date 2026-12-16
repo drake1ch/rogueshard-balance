@@ -11055,8 +11055,7 @@
      "CRTD": "5",
      "MP": "",
      "Magic_Power": "",
-     "Cooldown_Reduction": "-2",
-     "tags": "special exc"
+     "Cooldown_Reduction": "-2"
     },
     "Gold Diamond Ring": {
      "Price": "1000",
@@ -13585,10 +13584,12 @@
      "Duration": "360"
     },
     "truffle": {
-     "Duration": "360"
+     "Duration": "360",
+     "Price": "50"
     },
     "truffle_cooked": {
-     "Duration": "360"
+     "Duration": "360",
+     "Price": "25"
     },
     "spidervine": {
      "Duration": "360"
@@ -13980,61 +13981,106 @@
      "EffPrice": "375"
     },
     "recipe_crockpot_stew": {
-     "Price": "110"
+     "Price": "55"
     },
     "recipe_basket_stew": {
-     "Price": "150"
+     "Price": "45"
     },
     "recipe_fondue": {
-     "Price": "110"
+     "Price": "45"
     },
     "recipe_roast_vegs": {
-     "Price": "110"
+     "Price": "55"
     },
     "recipe_honey_glazed_ham": {
-     "Price": "150"
+     "Price": "100"
     },
     "recipe_jibean_roast": {
-     "Price": "150"
+     "Price": "100"
     },
     "recipe_meatballs": {
-     "Price": "90"
+     "Price": "40"
     },
     "recipe_hunter_drumsticks": {
-     "Price": "90"
+     "Price": "40"
     },
     "recipe_omelette_meat": {
-     "Price": "90"
+     "Price": "10"
     },
     "recipe_harpy_omelette": {
-     "Price": "150"
+     "Price": "100"
     },
     "recipe_stuffed_crab": {
-     "Price": "110"
+     "Price": "40"
     },
     "recipe_fish_herbs": {
-     "Price": "90"
+     "Price": "40"
     },
     "recipe_fish_vegs": {
-     "Price": "90"
+     "Price": "55"
     },
     "recipe_garlic_cheese": {
-     "Price": "90"
+     "Price": "40"
     },
     "recipe_honey_crispels": {
-     "Price": "110"
+     "Price": "40"
     },
     "recipe_apples_liver": {
-     "Price": "150"
+     "Price": "100"
     },
     "recipe_truffle_salad": {
-     "Price": "150"
+     "Price": "100"
     },
     "recipe_truffle_steak": {
-     "Price": "150"
+     "Price": "100"
     },
     "recipe_honey_azurecap": {
-     "Price": "150"
+     "Price": "100"
+    },
+    "recipe_mussel_stew": {
+     "Price": "40"
+    },
+    "recipe_fish_broth": {
+     "Price": "25"
+    },
+    "recipe_daytaler_stew": {
+     "Price": "25"
+    },
+    "recipe_omelette_vegs": {
+     "Price": "10"
+    },
+    "recipe_salad_roots": {
+     "Price": "25"
+    },
+    "recipe_potatoes_mushrooms": {
+     "Price": "10"
+    },
+    "recipe_pickled_cabbage": {
+     "Price": "40"
+    },
+    "recipe_mannshire_salad": {
+     "Price": "40"
+    },
+    "recipe_fruit_pottage": {
+     "Price": "20"
+    },
+    "recipe_pancakes": {
+     "Price": "10"
+    },
+    "recipe_riquemanger": {
+     "Price": "50"
+    },
+    "recipe_rassolnik": {
+     "Price": "100"
+    },
+    "recipe_glazed_wolf_tongue": {
+     "Price": "100"
+    },
+    "recipe_miner_stew": {
+     "Price": "25"
+    },
+    "spice_sentia": {
+     "Price": "50"
     }
    },
    "rows": [
@@ -15317,7 +15363,8 @@
       "Fatigue_Change": "-0.01",
       "MP_Restoration": "6",
       "Cooldown_Reduction": "-10",
-      "DishGroup": "gourmet"
+      "DishGroup": "gourmet",
+      "Fortitude": ""
      },
      "fish_broth": {
       "Price": "50",
@@ -16103,6 +16150,9 @@
       "MP_Restoration": "8",
       "Fatigue_Change": "-0.01",
       "DishGroup": "healthy"
+     },
+     "spice_sentia": {
+      "Price": "50"
      }
     }
    }
@@ -19181,6 +19231,13 @@
         "n": [
          0,
          2
+        ]
+       },
+       {
+        "i": "o_inv_fish_vegs",
+        "n": [
+         1,
+         1
         ]
        }
       ],
