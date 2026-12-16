@@ -2752,7 +2752,7 @@
       "Left_Leg": "2",
       "Right_Leg": "2",
       "IP": "95",
-      "Morale": "110",
+      "Morale": "20",
       "Threat_Time": "10",
       "Bodypart_Damage": "25",
       "Armor_Piercing": "25",
