@@ -16299,7 +16299,8 @@
       "Hunger_Resistance": "",
       "Immunity": "1",
       "MP_Restoration": "",
-      "Fatigue_Change": "5"
+      "Fatigue_Change": "",
+      "Fatigue_Gain": "5"
      },
      "potatoes_mushrooms": {
       "DishGroup": "hearty",
