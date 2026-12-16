@@ -13847,7 +13847,7 @@
      "Hunger_Resistance": "",
      "Immunity": "1",
      "MP_Restoration": "",
-     "Fatigue_Change": "5"
+     "Fatigue_Gain": "5"
     },
     "fried_eggs": {
      "Price": "10",
