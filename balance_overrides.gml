@@ -15674,6 +15674,27 @@
      },
      "deadBodyCave4": {
       "tierMod": "3"
+     },
+     "villageRich": {
+      "slot7_chance": "",
+      "slot7": "",
+      "eq1": "",
+      "eq1_tags": "",
+      "eq1_rarity": "",
+      "eq1_dur": "",
+      "eq1_chance": "",
+      "eq2": "",
+      "eq2_tags": "",
+      "eq2_rarity": "",
+      "eq2_dur": "",
+      "eq2_chance": ""
+     },
+     "villageGeneric": {
+      "eq2": "",
+      "eq2_tags": "",
+      "eq2_rarity": "",
+      "eq2_dur": "",
+      "eq2_chance": ""
      }
     }
    },
@@ -18254,29 +18275,29 @@
        {
         "i": "o_inv_spice_skadia",
         "n": [
-         1,
-         1
+         2,
+         2
         ]
        },
        {
         "i": "o_inv_spice_nistra",
         "n": [
-         1,
-         1
+         2,
+         2
         ]
        },
        {
         "i": "o_inv_spice_sentia",
         "n": [
-         1,
-         1
+         2,
+         2
         ]
        },
        {
         "i": "o_inv_spice_jibei",
         "n": [
-         1,
-         1
+         2,
+         2
         ]
        },
        {
@@ -18326,6 +18347,13 @@
         "n": [
          4,
          6
+        ]
+       },
+       {
+        "i": "o_inv_crab",
+        "n": [
+         2,
+         2
         ]
        }
       ],
@@ -18743,8 +18771,8 @@
        {
         "i": "o_inv_thyme",
         "n": [
-         1,
-         2
+         2,
+         3
         ]
        },
        {
@@ -18757,15 +18785,29 @@
        {
         "i": "o_inv_carrot",
         "n": [
-         2,
-         3
+         4,
+         4
         ]
        },
        {
         "i": "o_inv_cabbage",
         "n": [
-         1,
-         2
+         2,
+         3
+        ]
+       },
+       {
+        "i": "o_inv_potato",
+        "n": [
+         6,
+         8
+        ]
+       },
+       {
+        "i": "o_inv_beet",
+        "n": [
+         4,
+         4
         ]
        }
       ],
@@ -18818,15 +18860,15 @@
        {
         "i": "o_inv_garlic",
         "n": [
-         2,
-         4
+         3,
+         5
         ]
        },
        {
         "i": "o_inv_onion",
         "n": [
-         2,
-         4
+         3,
+         5
         ]
        },
        {
@@ -18846,7 +18888,7 @@
        {
         "i": "o_inv_carrot",
         "n": [
-         3,
+         4,
          4
         ]
        },
@@ -18855,6 +18897,13 @@
         "n": [
          2,
          3
+        ]
+       },
+       {
+        "i": "o_inv_beet",
+        "n": [
+         4,
+         4
         ]
        }
       ],
