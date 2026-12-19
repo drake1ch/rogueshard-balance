@@ -4292,7 +4292,7 @@
     },
     "Baselard": {
      "Subtype": "",
-     "Price": "1000",
+     "Price": "1100",
      "MaxDuration": "60",
      "Piercing_Damage": "18",
      "Hit_Chance": "",
@@ -4327,16 +4327,18 @@
     },
     "Decorated Dagger": {
      "Subtype": "",
-     "Price": "3500",
+     "Price": "7000",
      "MaxDuration": "65",
-     "Armor_Piercing": "15",
-     "FMB": "-5",
-     "Hit_Chance": "-5",
-     "CRT": "9",
+     "Armor_Piercing": "20",
+     "Hit_Chance": "-10",
+     "CRT": "10",
      "CRTD": "20",
      "Bleeding_Chance": "",
      "Abilities_Energy_Cost": "",
-     "Skills_Energy_Cost": "-10"
+     "Skills_Energy_Cost": "-10",
+     "Piercing_Damage": "22",
+     "Cooldown_Reduction": "-10",
+     "Tier": "5"
     },
     "Stiletto": {
      "Subtype": "",
@@ -4445,7 +4447,8 @@
      "Bleeding_Chance": "",
      "Skills_Energy_Cost": "5",
      "Miscast_Chance": "",
-     "Manasteal": ""
+     "Manasteal": "",
+     "tags": "special exc"
     },
     "Parrying Dagger": {
      "Subtype": "",
@@ -11211,7 +11214,7 @@
      "Hit_Chance": "4"
     },
     "Crescent Amulet": {
-     "Price": "1300",
+     "Price": "2200",
      "MaxDuration": "30",
      "Crit_Avoid": "",
      "Fortitude": "",
@@ -14659,6 +14662,15 @@
     },
     "spice_jibei": {
      "Price": "50"
+    },
+    "redfishalt_raw": {
+     "tags": "special"
+    },
+    "redfishalt": {
+     "tags": "special"
+    },
+    "redfishalt_salted": {
+     "tags": "special"
     }
    },
    "rows": [
@@ -19286,49 +19298,49 @@
        {
         "i": "o_inv_truffle_steak",
         "n": [
-         0,
+         1,
          1
         ]
        },
        {
         "i": "o_inv_truffle_salad",
         "n": [
-         0,
+         1,
          1
         ]
        },
        {
         "i": "o_inv_rassolnik",
         "n": [
-         0,
+         1,
          1
         ]
        },
        {
         "i": "o_inv_honey_azurecap",
         "n": [
-         0,
+         1,
          1
         ]
        },
        {
         "i": "o_inv_jibean_roast",
         "n": [
-         0,
+         1,
          1
         ]
        },
        {
         "i": "o_inv_glazed_wolf_tongue",
         "n": [
-         0,
+         1,
          1
         ]
        },
        {
         "i": "o_inv_apples_liver",
         "n": [
-         0,
+         1,
          1
         ]
        },
