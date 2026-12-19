@@ -8853,11 +8853,11 @@
      "DEF": "",
      "EVS": "15",
      "FMB": "-2",
-     "Hit_Chance": "2",
      "Skills_Energy_Cost": "",
      "Bleeding_Resistance": "",
      "Fatigue_Gain": "",
-     "Physical_Resistance": ""
+     "Physical_Resistance": "",
+     "tags": "special exc"
     },
     "Linen Shirt": {
      "Price": "20",
@@ -14803,10 +14803,12 @@
      "Recipe4": "mushroom"
     },
     "grill_stick": {
-     "Recipe1": "stick_oak, plank"
+     "Recipe1": "stick_oak, plank",
+     "CAT": "soup"
     },
     "fish_stick": {
-     "Recipe1": "stick_oak, plank"
+     "Recipe1": "stick_oak, plank",
+     "CAT": "soup"
     },
     "fish_broth": {
      "Recipe4": "leek, onion, rhubarb, seaweed",
@@ -14820,26 +14822,31 @@
     },
     "fish_herbs": {
      "Recipe3": "leek, onion, seaweed",
-     "Recipe4": "wine, wine1"
+     "Recipe4": "wine, wine1",
+     "CAT": "soup"
     },
     "hunter_drumsticks": {
      "Recipe1": "chicken_raw, chicken, chicken_salted",
-     "Recipe4": "leek, onion, garlic"
+     "Recipe4": "leek, onion, garlic",
+     "CAT": "soup"
     },
     "meatballs": {
      "Recipe2": "chicken_raw, chicken, chicken_salted",
      "Recipe5": "leek, onion, garlic",
      "Recipe4": "bread, baguette",
-     "Recipe3": "tendermeat, tendermeat_raw, tendermeat_salted"
+     "Recipe3": "tendermeat, tendermeat_raw, tendermeat_salted",
+     "CAT": "soup"
     },
     "fish_vegs": {
      "Recipe2": "redfish_raw, redfish, redfish_salted",
-     "Recipe5": "citrus"
+     "Recipe5": "citrus",
+     "CAT": "soup"
     },
     "roast_vegs": {
      "Recipe3": "carrot",
      "Recipe4": "potato, potato_fried",
-     "Recipe5": "tomato"
+     "Recipe5": "tomato",
+     "CAT": "side"
     },
     "crockpot_stew": {
      "Recipe3": "carrot",
@@ -14853,91 +14860,133 @@
     },
     "basket_stew": {
      "Recipe3": "bread, maen_bread",
-     "Recipe4": "tomato, carrot"
+     "Recipe4": "tomato, carrot",
+     "CAT": "side"
     },
     "stuffed_crab": {
      "Recipe3": "cheese, goatcheese",
      "Recipe4": "potato, potato_fried",
-     "Recipe5": "egg, wildegg"
+     "Recipe5": "egg, wildegg",
+     "CAT": "side"
     },
     "fondue": {
      "Recipe2": "cheese",
      "Recipe5": "bread, baguette",
-     "Recipe3": "goatcheese"
+     "Recipe3": "goatcheese",
+     "CAT": "side"
     },
     "honey_glazed_ham": {
      "Recipe2": "meat_fat, meat_fat_raw, meat_fat_salted",
-     "Recipe5": "wine, wine1"
+     "Recipe5": "wine, wine1",
+     "CAT": "side"
     },
     "glazed_wolf_tongue": {
-     "Recipe5": "honey"
+     "Recipe5": "honey",
+     "CAT": "side"
     },
     "truffle_steak": {
      "Recipe2": "meat_fat, meat_fat_raw, meat_fat_salted",
-     "Recipe5": "wine, wine1"
+     "Recipe5": "wine, wine1",
+     "CAT": "side"
     },
     "jibean_roast": {
      "Recipe2": "meat_fat, meat_fat_raw, meat_fat_salted",
      "Recipe4": "citrus",
-     "Recipe5": "-"
+     "Recipe5": "-",
+     "CAT": "side"
     },
     "rassolnik": {
      "Recipe2": "moose_kidney_salted, moose_kidney",
      "Recipe3": "cabbage",
-     "Recipe5": "tomato, carrot"
+     "Recipe5": "tomato, carrot",
+     "CAT": "side"
     },
     "salad_greens": {
      "Recipe3": "leek, onion",
-     "Recipe2": "cabbage"
+     "Recipe2": "cabbage",
+     "CAT": "main"
     },
     "salad_vegs": {
      "Recipe2": "tomato, beet, carrot",
      "Recipe3": "white_radish",
-     "Recipe4": "leek, onion, garlic"
+     "Recipe4": "leek, onion, garlic",
+     "CAT": "main"
     },
     "salad_roots": {
      "Recipe4": "leek",
      "Recipe3": "beet",
-     "Recipe2": "carrot"
+     "Recipe2": "carrot",
+     "CAT": "main"
     },
     "salad_fruits": {
      "Recipe1": "apple, pear",
      "Recipe2": "apple, pear",
      "Recipe3": "apple, pear",
      "Recipe5": "berry",
-     "ADDITIVES": "V"
+     "ADDITIVES": "V",
+     "CAT": "main"
     },
     "pickled_cabbage": {
      "Recipe5": "honey",
      "Recipe4": "carrot",
-     "Recipe2": "cabbage"
+     "Recipe2": "cabbage",
+     "CAT": "main"
     },
     "mannshire_salad": {
      "Recipe3": "apple, pear",
      "Recipe4": "berry",
      "Recipe5": "honey",
-     "ADDITIVES": "V"
+     "ADDITIVES": "V",
+     "CAT": "main"
     },
     "fruit_pottage": {
      "Recipe3": "berry",
-     "ADDITIVES": "V"
+     "ADDITIVES": "V",
+     "CAT": "main"
     },
     "riquemanger": {
      "Recipe3": "apple",
      "Recipe5": "-",
-     "ADDITIVES": "V"
+     "ADDITIVES": "V",
+     "CAT": "main"
     },
     "honey_azurecap": {
      "ADDITIVES": "V"
     },
     "honey_crispels": {
-     "ADDITIVES": "V"
+     "ADDITIVES": "V",
+     "CAT": "main"
     },
     "pancakes": {
-     "ADDITIVES": "V"
+     "ADDITIVES": "V",
+     "CAT": "main"
     },
     "miner_stew": {
      "ADDITIVES": "V"
+    },
+    "mussel_stew": {
+     "CAT": "side"
+    },
+    "fried_eggs": {
+     "CAT": "soup"
+    },
+    "omelette_meat": {
+     "CAT": "soup"
+    },
+    "omelette_vegs": {
+     "CAT": "soup"
+    },
+    "harpy_omelette": {
+     "CAT": "side"
+    },
+    "potatoes_mushrooms": {
+     "CAT": "soup"
+    },
+    "apples_liver": {
+     "CAT": "side"
+    },
+    "salad_mushrooms": {
+     "CAT": "main"
     }
    }
   }
