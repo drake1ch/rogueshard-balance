@@ -11052,7 +11052,8 @@
      "CRTD": "5",
      "MP": "",
      "Magic_Power": "",
-     "Cooldown_Reduction": "-2"
+     "Cooldown_Reduction": "-2",
+     "tags": "special exc"
     },
     "Gold Diamond Ring": {
      "Price": "1000",
