@@ -8864,7 +8864,6 @@
      "MaxDuration": "30",
      "EVS": "15",
      "FMB": "-2",
-     "Hit_Chance": "2",
      "Skills_Energy_Cost": "",
      "Fatigue_Gain": "",
      "Physical_Resistance": ""
@@ -8875,9 +8874,7 @@
      "DEF": "2",
      "EVS": "15",
      "FMB": "-2",
-     "Hit_Chance": "2",
      "CRT": "2",
-     "Damage_Received": "-2",
      "Skills_Energy_Cost": "",
      "Fatigue_Gain": "5",
      "Physical_Resistance": ""
@@ -8888,7 +8885,7 @@
      "DEF": "2",
      "EVS": "15",
      "FMB": "-2",
-     "Hit_Chance": "2",
+     "Hit_Chance": "",
      "CRT": "2",
      "Damage_Received": "-4",
      "Skills_Energy_Cost": "",
@@ -8903,7 +8900,6 @@
      "DEF": "2",
      "EVS": "15",
      "FMB": "-2",
-     "Hit_Chance": "2",
      "CRT": "2",
      "CRTD": "5",
      "CTA": "",
@@ -8919,7 +8915,6 @@
      "DEF": "4",
      "EVS": "20",
      "FMB": "-3",
-     "Hit_Chance": "3",
      "CRT": "3",
      "CRTD": "7",
      "Skills_Energy_Cost": "",
@@ -8933,11 +8928,10 @@
      "DEF": "5",
      "EVS": "25",
      "FMB": "-4",
-     "Hit_Chance": "4",
      "CRT": "4",
      "CRTD": "10",
      "CTA": "",
-     "Damage_Received": "-5",
+     "Damage_Received": "-3",
      "Skills_Energy_Cost": "-5",
      "Fatigue_Gain": "5",
      "Physical_Resistance": ""
@@ -9021,7 +9015,6 @@
      "DEF": "6",
      "EVS": "30",
      "FMB": "-5",
-     "Hit_Chance": "5",
      "Weapon_Damage": "5",
      "CRT": "7",
      "CRTD": "15",
@@ -9143,7 +9136,6 @@
      "PRR": "",
      "EVS": "30",
      "FMB": "-5",
-     "Hit_Chance": "5",
      "CRT": "5",
      "CRTD": "10",
      "Skills_Energy_Cost": "-5",
@@ -9221,7 +9213,6 @@
      "Block_Recovery": "",
      "EVS": "30",
      "FMB": "-5",
-     "Hit_Chance": "5",
      "Weapon_Damage": "10",
      "CRT": "10",
      "CRTD": "15",
@@ -9848,7 +9839,6 @@
      "EVS": "35",
      "Crit_Avoid": "",
      "FMB": "-5",
-     "Hit_Chance": "5",
      "CRT": "5",
      "CRTD": "10",
      "Damage_Received": "-10",
@@ -10137,7 +10127,7 @@
     },
     "Peasant Shoes": {
      "Price": "30",
-     "EVS": "3",
+     "EVS": "2",
      "CTA": "",
      "Bleeding_Resistance": "5",
      "Physical_Resistance": "5",
@@ -10146,7 +10136,7 @@
     "Hide Boots": {
      "Price": "400",
      "DEF": "5",
-     "EVS": "4",
+     "EVS": "3",
      "FMB": "-2",
      "CTA": "",
      "Bleeding_Resistance": "7",
@@ -10155,7 +10145,7 @@
     },
     "Tanned Boots": {
      "Price": "900",
-     "EVS": "5",
+     "EVS": "4",
      "FMB": "-3",
      "Bleeding_Resistance": "10",
      "Knockback_Resistance": "10",
@@ -10166,7 +10156,6 @@
      "Price": "2600",
      "MaxDuration": "150",
      "DEF": "8",
-     "EVS": "7",
      "FMB": "-4",
      "CTA": "",
      "MP_Restoration": "",
@@ -10179,7 +10168,7 @@
     "Elven Boots": {
      "Price": "2600",
      "MaxDuration": "150",
-     "EVS": "7",
+     "EVS": "5",
      "FMB": "",
      "CTA": "5",
      "Skills_Energy_Cost": "",
@@ -10194,7 +10183,7 @@
      "Price": "5200",
      "MaxDuration": "175",
      "DEF": "9",
-     "EVS": "10",
+     "EVS": "7",
      "CTA": "7",
      "MP_Restoration": "2",
      "Cooldown_Reduction": "-5",
@@ -10209,7 +10198,6 @@
      "Price": "6000",
      "MaxDuration": "175",
      "DEF": "10",
-     "EVS": "10",
      "FMB": "-5",
      "MP": "3",
      "MP_Restoration": "5",
@@ -10227,7 +10215,7 @@
      "id": "boots08",
      "Price": "5200",
      "MaxDuration": "175",
-     "EVS": "10",
+     "EVS": "7",
      "FMB": "-5",
      "CTA": "",
      "Abilities_Energy_Cost": "-10",
@@ -10242,7 +10230,7 @@
      "rarity": "Unique",
      "Price": "6000",
      "Block_Recovery": "",
-     "EVS": "12",
+     "EVS": "9",
      "Weapon_Damage": "5",
      "CTA": "10",
      "Cooldown_Reduction": "-7",
@@ -15862,7 +15850,7 @@
       "Avoiding_Chance": "100"
      },
      "Manticore": {
-      "HP": "3500",
+      "HP": "3250",
       "Head_DEF": "15",
       "Body_DEF": "15",
       "Arms_DEF": "15",
@@ -15872,7 +15860,9 @@
       "Arcane_Damage": "7",
       "Unholy_Damage": "7",
       "Sacred_Damage": "7",
-      "Armor_Piercing": "40"
+      "Armor_Piercing": "40",
+      "Crit_Avoid": "50",
+      "Hit_Chance": "120"
      },
      "Skeleton Manticore": {
       "HP": "35",
@@ -21322,6 +21312,187 @@
       "Repair_Prices_Base": 1
      }
     }
+   },
+   "o_npc_fence_brynn": {
+    "create": {
+     "settings": {
+      "Equipment_Tier_Max_Base": 2,
+      "Selling_Prices": 1.3,
+      "Durability_Range_Min": 70,
+      "Durability_Range_Max": 95,
+      "Equipment_Uncommon_Chance": 0,
+      "Equipment_Rare_Chance": 100
+     }
+    },
+    "stock": [
+     {
+      "t": "inherited"
+     },
+     {
+      "t": "cat",
+      "items": [
+       {
+        "c": "Chest",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "Head",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "Legs",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "Arms",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "Waist",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "shield",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "Ring",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "Amulet",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "sword",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "axe",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "mace",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "dagger",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "2hsword",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "spear",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "2hmace",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "2haxe",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "2hStaff",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "bow",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "crossbow",
+        "n": [
+         1,
+         1
+        ]
+       },
+       {
+        "c": "sling",
+        "n": [
+         1,
+         1
+        ]
+       }
+      ],
+      "add": false
+     },
+     {
+      "t": "obj",
+      "items": [],
+      "add": false
+     },
+     {
+      "t": "tier",
+      "mode": "rep",
+      "by": {
+       "hatred": 1,
+       "resentment": 1,
+       "indifference": 2,
+       "benevolence": 3,
+       "amity": 4,
+       "respect": 5
+      },
+      "min_only": false
+     }
+    ]
    }
   },
   "enemies": {
