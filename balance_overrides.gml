@@ -11194,7 +11194,8 @@
      "Magic_Resistance": "10",
      "Unholy_Resistance": "",
      "Hit_Chance": "5",
-     "Tier": "5"
+     "Tier": "5",
+     "Damage_Returned": "10"
     },
     "Silver Emerald Amulet": {
      "Price": "2200",
