@@ -14675,6 +14675,66 @@
     },
     "salt": {
      "Price": "15"
+    },
+    "treatise_pyro1": {
+     "Price": "75"
+    },
+    "treatise_geo1": {
+     "Price": "75"
+    },
+    "treatise_electro1": {
+     "Price": "75"
+    },
+    "treatise_magic1": {
+     "Price": "75"
+    },
+    "treatise_arcane1": {
+     "Price": "75"
+    },
+    "treatise_sword1": {
+     "Price": "75"
+    },
+    "treatise_axe1": {
+     "Price": "75"
+    },
+    "treatise_mace1": {
+     "Price": "75"
+    },
+    "treatise_dagger1": {
+     "Price": "75"
+    },
+    "treatise_gsword1": {
+     "Price": "75"
+    },
+    "treatise_shield1": {
+     "Price": "75"
+    },
+    "treatise_staff1": {
+     "Price": "75"
+    },
+    "treatise_ranged1": {
+     "Price": "75"
+    },
+    "treatise_combat1": {
+     "Price": "75"
+    },
+    "treatise_athletics1": {
+     "Price": "75"
+    },
+    "treatise_dualwield1": {
+     "Price": "75"
+    },
+    "treatise_armor1": {
+     "Price": "75"
+    },
+    "treatise_polearms1": {
+     "Price": "75"
+    },
+    "treatise_greataxes1": {
+     "Price": "75"
+    },
+    "treatise_greatmaces1": {
+     "Price": "75"
     }
    },
    "rows": [
@@ -46293,6 +46353,54 @@
      "set": 0
     }
    ]
+  },
+  "o_skeleton_monk": {
+   "skills": [
+    {
+     "kind": "active",
+     "id": "Darkbolt",
+     "set": 0
+    },
+    {
+     "kind": "active",
+     "id": "Curse",
+     "set": 0
+    }
+   ]
+  },
+  "o_archivist": {
+   "skills": [
+    {
+     "kind": "active",
+     "id": "Darkbolt",
+     "set": 0
+    },
+    {
+     "kind": "active",
+     "id": "Death_Touch",
+     "set": 0
+    },
+    {
+     "kind": "active",
+     "id": "Sign_of_Darkness",
+     "set": 0
+    },
+    {
+     "kind": "active",
+     "id": "Curse",
+     "set": 0
+    },
+    {
+     "kind": "active",
+     "id": "Seal_of_Power",
+     "set": 0
+    },
+    {
+     "kind": "active",
+     "id": "Curse_of_Weakness",
+     "set": 0
+    }
+   ]
   }
  },
  "traders": {
@@ -56009,6 +56117,206 @@
      "Restock_Time": 168
     }
    }
+  },
+  "o_npc_printergsMS": {
+   "create": {
+    "settings": {
+     "Book_BP": 0.2,
+     "Treatise_BP": 0
+    }
+   }
+  },
+  "o_npc_veg_traderOT": {
+   "stock": [
+    {
+     "t": "inherited"
+    },
+    {
+     "t": "cat",
+     "items": [
+      {
+       "c": "vegetable",
+       "n": [
+        8,
+        12
+       ]
+      },
+      {
+       "c": "fruit",
+       "n": [
+        4,
+        8
+       ]
+      },
+      {
+       "c": "berry",
+       "n": [
+        4,
+        6
+       ]
+      },
+      {
+       "c": "mushroom",
+       "n": [
+        4,
+        6
+       ]
+      }
+     ],
+     "add": false
+    },
+    {
+     "t": "obj",
+     "items": [
+      {
+       "i": "o_inv_leek",
+       "n": [
+        2,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_tomato",
+       "n": [
+        3,
+        5
+       ]
+      },
+      {
+       "i": "o_inv_garlic",
+       "n": [
+        2,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_onion",
+       "n": [
+        2,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_thyme",
+       "n": [
+        1,
+        2
+       ]
+      },
+      {
+       "i": "o_inv_rhubarb",
+       "n": [
+        1,
+        2
+       ]
+      },
+      {
+       "i": "o_inv_carrot",
+       "n": [
+        4,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_cabbage",
+       "n": [
+        2,
+        3
+       ]
+      }
+     ],
+     "add": false
+    }
+   ]
+  },
+  "o_npc_veg_trader01MS": {
+   "stock": [
+    {
+     "t": "inherited"
+    },
+    {
+     "t": "cat",
+     "items": [
+      {
+       "c": "vegetable",
+       "n": [
+        8,
+        14
+       ]
+      },
+      {
+       "c": "mushroom",
+       "n": [
+        8,
+        12
+       ]
+      }
+     ],
+     "add": false
+    },
+    {
+     "t": "obj",
+     "items": [
+      {
+       "i": "o_inv_leek",
+       "n": [
+        2,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_potato",
+       "n": [
+        5,
+        8
+       ]
+      },
+      {
+       "i": "o_inv_garlic",
+       "n": [
+        2,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_onion",
+       "n": [
+        2,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_thyme",
+       "n": [
+        1,
+        2
+       ]
+      },
+      {
+       "i": "o_inv_rhubarb",
+       "n": [
+        1,
+        2
+       ]
+      },
+      {
+       "i": "o_inv_carrot",
+       "n": [
+        4,
+        4
+       ]
+      },
+      {
+       "i": "o_inv_cabbage",
+       "n": [
+        2,
+        3
+       ]
+      }
+     ],
+     "add": false
+    }
+   ]
   }
  }
 }
