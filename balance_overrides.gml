@@ -2164,7 +2164,9 @@
     },
     "Rock Eater Queen": {
      "XP": "450",
-     "Stagger_Immunity": ""
+     "Stagger_Immunity": "",
+     "HP": "1000",
+     "MP": "250"
     },
     "Bat Flock": {
      "Morale": "125"
@@ -2224,13 +2226,12 @@
      "Right_Hand": ""
     },
     "Crawler Broodmother": {
-     "Hit_Chance": "82",
      "EVS": "24",
      "Crit_Avoid": "",
      "CRTD": "35",
      "CTA": "12",
      "FMB": "20",
-     "Cooldown_Reduction": "",
+     "Cooldown_Reduction": "-60",
      "Fortitude": "",
      "Health_Restoration": "100",
      "Healing_Received": "",
@@ -2244,7 +2245,14 @@
      "Natural_Resistance": "20",
      "Magical_Resistance": "20",
      "Poison_Resistance": "66",
-     "Caustic_Resistance": "40"
+     "Caustic_Resistance": "40",
+     "HP": "350",
+     "Head_DEF": "15",
+     "Body_DEF": "15",
+     "Arms_DEF": "15",
+     "Legs_DEF": "15",
+     "Avoiding_Chance": "100",
+     "IP": "130"
     },
     "Bear": {
      "Left_Leg": "2",
@@ -2828,18 +2836,18 @@
     },
     "Heirloom Sword": {
      "Subtype": "",
-     "Price": "3250",
-     "Armor_Piercing": "15",
-     "Slashing_Damage": "25",
-     "FMB": "-4",
-     "Hit_Chance": "4",
-     "CTA": "10",
+     "Price": "6500",
+     "Armor_Piercing": "20",
+     "Slashing_Damage": "27",
+     "Hit_Chance": "3",
+     "CTA": "15",
      "PRR": "10",
      "Block_Power": "10",
      "Bleeding_Chance": "15",
-     "Skills_Energy_Cost": "20",
+     "Skills_Energy_Cost": "25",
      "Spells_Energy_Cost": "",
-     "Magic_Power": ""
+     "Magic_Power": "",
+     "Tier": "5"
     },
     "Knightly Sword": {
      "Subtype": "",
@@ -2856,14 +2864,12 @@
      "MaxDuration": "125",
      "Slashing_Damage": "24",
      "Sacred_Damage": "3",
-     "FMB": "-3",
-     "Hit_Chance": "3",
-     "CTA": "14",
+     "CTA": "9",
      "PRR": "14",
      "Block_Power": "14",
-     "Block_Recovery": "3",
-     "Skills_Energy_Cost": "20",
-     "Fatigue_Gain": ""
+     "Skills_Energy_Cost": "30",
+     "Fatigue_Gain": "",
+     "Cooldown_Reduction": "-5"
     },
     "Homemade Blade": {
      "Subtype": "",
@@ -13340,7 +13346,7 @@
      "Faction": "Rockeaters",
      "Dungeon": "Cave",
      "Enemy1": "o_rockeater_worker",
-     "Enemy2": "",
+     "Enemy2": "o_rockeater_worker",
      "Enemy3": "",
      "Enemy4": "",
      "Name": ""
@@ -14163,7 +14169,7 @@
      "Price": "25"
     },
     "spice_sentia": {
-     "Price": "50"
+     "Price": "40"
     },
     "stuffed_crab": {
      "Price": "80",
@@ -14649,7 +14655,7 @@
      "DishGroup": "healthy"
     },
     "spice_jibei": {
-     "Price": "50"
+     "Price": "40"
     },
     "redfishalt_raw": {
      "tags": "special"
@@ -14659,6 +14665,15 @@
     },
     "redfishalt_salted": {
      "tags": "special"
+    },
+    "spice_skadia": {
+     "Price": "40"
+    },
+    "spice_nistra": {
+     "Price": "40"
+    },
+    "salt": {
+     "Price": "15"
     }
    },
    "rows": [
@@ -16802,8 +16817,38 @@
       "Fatigue_Change": "-0.01",
       "DishGroup": "healthy"
      },
-     "spice_sentia": {
-      "Price": "50"
+     "mirror": {
+      "tier": "5"
+     },
+     "ornate_agraphe": {
+      "tier": "5"
+     },
+     "golden_plate": {
+      "tier": "5"
+     },
+     "ornate_disk": {
+      "tier": "5"
+     },
+     "candelabrum": {
+      "tier": "5"
+     },
+     "chalice_water": {
+      "tier": "5"
+     },
+     "chalice": {
+      "tier": "5"
+     },
+     "elven_silk": {
+      "tier": "5"
+     },
+     "jade_figurine": {
+      "tier": "3"
+     },
+     "bronze_eagle": {
+      "tier": "2"
+     },
+     "ruby": {
+      "tier": "5"
      }
     }
    }
@@ -18685,6 +18730,13 @@
         "n": [
          6,
          10
+        ]
+       },
+       {
+        "c": "Ring",
+        "n": [
+         50,
+         50
         ]
        }
       ],
